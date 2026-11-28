@@ -12,7 +12,7 @@ Scoring (data-driven from 7-year backtest, 1,586 trades):
   - 1-year RS vs SPY                           10%  very long duration RS
 
 Hard filters: above 200MA · 50MA > 200MA · RSI < 68 · prior 4wk return < 15%
-Quality gates: composite score ≥ 60 · 6M RS vs SPY ≥ +40%
+Quality gates: composite score ≥ 60 · 6M RS vs SPY between +40% and +150%
 
 Output: 1 pick/week · stop -10% · target +30% · avg exit ~68 days · EV +55% at 1yr
 """
@@ -31,6 +31,7 @@ warnings.filterwarnings('ignore')
 TOP_N          = 1         # single best setup per week
 MIN_SCORE      = 60        # minimum composite score (0-100)
 MIN_RS6M       = 0.40      # minimum 6M RS vs SPY (+40%) — backtest optimal
+MAX_RS6M       = 1.50      # maximum 6M RS vs SPY (+150%) — exclude parabolic outliers
 MIN_VOLUME     = 500_000
 MIN_PRICE      = 15
 STOP_PCT       = 0.10      # 10% stop
@@ -341,7 +342,7 @@ def select_top_n(candidates, n=TOP_N):
         if c['score'] < MIN_SCORE:
             continue
         rs6m_raw = (c.get('rs_6m') or 0) / 100  # stored as %, compare as decimal
-        if rs6m_raw < MIN_RS6M:
+        if rs6m_raw < MIN_RS6M or rs6m_raw > MAX_RS6M:
             continue
         sec = c.get('sector', 'Unknown')
         if sector_count.get(sec, 0) >= MAX_SECTOR:
