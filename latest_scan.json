@@ -1,37 +1,35 @@
 {
-  "generated_at": "2026-11-30T15:45:32",
+  "generated_at": "2026-11-30T16:30:25",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 23.43,
-    "vix_chg": -0.38,
+    "vix": 22.72,
+    "vix_chg": -1.09,
     "futures_pct": 0,
-    "futures_price": 7323.5,
-    "spy_price": 731.15,
+    "futures_price": 7355.8,
+    "spy_price": 731.19,
     "spy_premkt": 0.39,
-    "spy_rsi": 42.0
+    "spy_rsi": 42.1
   },
   "cross": {
     "10Y Yield": {
-      "price": 4.98,
-      "pct": 0.89
+      "price": 4.97,
+      "pct": 0.77
     },
     "Bitcoin": {
-      "price": 58826.75,
-      "pct": -1.89
+      "price": 58771.55,
+      "pct": -1.98
     }
   },
   "sectors": {
-    "Tech": 1.11,
-    "Financials": -0.38,
-    "Energy": 1.01,
-    "Healthcare": -0.42,
-    "Comms": 0.42,
-    "Industrials": 0.43
+    "Tech": 1.21,
+    "Financials": -0.48,
+    "Energy": 1.29,
+    "Healthcare": -0.86,
+    "Comms": 0.85,
+    "Industrials": 0.54
   },
-  "catalysts": [
-    "Jobs / unemployment data"
-  ],
+  "catalysts": [],
   "go_signals": [],
   "watch_signals": [],
   "all_results": [
@@ -46,7 +44,7 @@
     {
       "ticker": "TSLA",
       "direction": "NO TRADE",
-      "conviction": 0.8,
+      "conviction": 1.1,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
       "has_0dte": true
@@ -54,7 +52,7 @@
     {
       "ticker": "META",
       "direction": "NO TRADE",
-      "conviction": 2.7,
+      "conviction": 0.0,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
       "has_0dte": true
@@ -62,15 +60,15 @@
     {
       "ticker": "AMZN",
       "direction": "NO TRADE",
-      "conviction": 2.5,
+      "conviction": 1.1,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
       "has_0dte": true
     },
     {
       "ticker": "MU",
       "direction": "NO TRADE",
-      "conviction": 0.8,
+      "conviction": 0.5,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
@@ -102,7 +100,7 @@
     {
       "ticker": "QQQ",
       "direction": "NO TRADE",
-      "conviction": 1.4,
+      "conviction": 0.7,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
