@@ -1,50 +1,36 @@
 {
-  "generated_at": "2026-11-27T16:32:19",
+  "generated_at": "2026-11-30T15:45:32",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 25.48,
-    "vix_chg": -1.32,
-    "futures_pct": 1.1,
-    "futures_price": 7274.8,
-    "spy_price": 725.44,
-    "spy_premkt": 1.22,
-    "spy_rsi": 46.6
+    "vix": 23.43,
+    "vix_chg": -0.38,
+    "futures_pct": 0,
+    "futures_price": 7323.5,
+    "spy_price": 731.15,
+    "spy_premkt": 0.39,
+    "spy_rsi": 42.0
   },
   "cross": {
     "10Y Yield": {
-      "price": 4.92,
-      "pct": 1.4
-    },
-    "DXY": {
-      "price": 104.02,
-      "pct": 0.34
-    },
-    "Oil (WTI)": {
-      "price": 83.45,
-      "pct": -0.27
-    },
-    "Gold": {
-      "price": 3647.8,
-      "pct": 3.17
+      "price": 4.98,
+      "pct": 0.89
     },
     "Bitcoin": {
-      "price": 59967.29,
-      "pct": -0.87
+      "price": 58826.75,
+      "pct": -1.89
     }
   },
   "sectors": {
-    "Tech": 1.79,
-    "Financials": 1.19,
-    "Energy": 1.54,
-    "Healthcare": 0.04,
-    "Comms": 1.83,
-    "Industrials": 1.31
+    "Tech": 1.11,
+    "Financials": -0.38,
+    "Energy": 1.01,
+    "Healthcare": -0.42,
+    "Comms": 0.42,
+    "Industrials": 0.43
   },
   "catalysts": [
-    "Fed rate decision / FOMC",
-    "PCE inflation data",
-    "GDP release"
+    "Jobs / unemployment data"
   ],
   "go_signals": [],
   "watch_signals": [],
@@ -52,122 +38,122 @@
     {
       "ticker": "NVDA",
       "direction": "NO TRADE",
-      "conviction": 1.7,
+      "conviction": 1.4,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
     },
     {
       "ticker": "TSLA",
       "direction": "NO TRADE",
-      "conviction": 2.9,
+      "conviction": 0.8,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
       "has_0dte": true
     },
     {
       "ticker": "META",
       "direction": "NO TRADE",
-      "conviction": 2.8,
+      "conviction": 2.7,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
+      "has_0dte": true
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "NO TRADE",
+      "conviction": 2.5,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
     },
     {
-      "ticker": "AMZN",
-      "direction": "CALL",
-      "conviction": 4.3,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f VIX BACKWARDATION",
-      "has_0dte": true
-    },
-    {
       "ticker": "MU",
       "direction": "NO TRADE",
-      "conviction": 2.8,
+      "conviction": 0.8,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
     },
     {
       "ticker": "NFLX",
-      "direction": "NO TRADE",
-      "conviction": 3.6,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "MSTR",
-      "direction": "NO TRADE",
-      "conviction": 2.3,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "HOOD",
-      "direction": "NO TRADE",
-      "conviction": 1.9,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "QQQ",
       "direction": "NO TRADE",
-      "conviction": 2.6,
+      "conviction": 1.4,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
     },
     {
       "ticker": "PLTR",
-      "direction": "NO TRADE",
-      "conviction": 2.8,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "CRWD",
-      "direction": "NO TRADE",
-      "conviction": 2.2,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "ARM",
-      "direction": "NO TRADE",
-      "conviction": 1.9,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "COIN",
-      "direction": "NO TRADE",
-      "conviction": 2.3,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "SMCI",
-      "direction": "NO TRADE",
-      "conviction": 2.3,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "UVXY",
-      "direction": "NO TRADE",
-      "conviction": 1.9,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     }
   ]
 }
