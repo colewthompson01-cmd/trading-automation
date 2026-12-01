@@ -1,3 +1,96 @@
+# The five-name sleeve
+
+He already holds the index. This section is only the active book: $5,000, five names (six for the industry rule), asked to beat SPY on its own compound return. A smaller drawdown was not the test. The rules were written in `research/satellite_preregister.py` before this run. Ten of them were scored. The bar was: higher compound return than SPY out of sample, the same in both 2016–2019 and 2020–2026, a t-statistic on the holding-period excess that clears a 10-test bar of 2.81, enough holds to compute that statistic, and more money after tax than SPY. None cleared it.
+
+The one that finished ahead on the dollars is monthly industry momentum. From January 2016 through 30 November 2026, $5,000 in that sleeve became about $42,600 before tax and about $24,600 after tax. The same $5,000 in SPY became about $21,700 before tax and about $18,400 after tax. The sleeve's worst decline was 33%, against 34% for SPY. It beat SPY in both halves of the window. It lagged SPY in 5 of the 11 years and in 48% of the months. The t-statistic on the monthly excess is 1.14. From 2004 through 2015 the same rule compounded at 6.4% against SPY's 7.3%. A lead that shows up in one decade, misses the previous one, and is one standard error wide is not an edge this file will certify. The stock list also cannot include a company that has been removed from the S&P 500, because the sector label comes from today's Wikipedia page. That bias points the same way as the result.
+
+Expressing that same sleeve with 105-day, 0.70-delta calls, priced by Black-Scholes, lost money. $5,000 became about $520. The pricing is a model, not a quote. The detail is below.
+
+## What was frozen
+
+Universe. A name can be bought only if it was in the S&P 500 on the signal date. Membership is the free point-in-time file that runs from 1996 through August 2026 (the Clenow history plus later updates). Price at least $5. Twenty-day average dollar volume at least $10 million. Signal on the period's last close, buy the next session's open. Slippage 10 bp a side on stocks, 1 bp on SPY. If the price series ends during a hold, the position exits at the last close.
+
+Prices. Yahoo for every name it still has. A free daily file of S&P prices that includes delisted names fills the rest, through 2024. Of 737 names that left the index, 519 have a price and 218 do not. The missing 30% are the hole. They are mostly the bankruptcies and the take-unders Yahoo dropped. A loser strategy that cannot see them is biased up. The reversal tests still include the 519.
+
+Sector labels exist only for names on the current Wikipedia table. Real estate and communication services are left out, because those sector ETFs were not in the original nine. Industry momentum, the breakout rule, and the fresh-cross rule therefore cannot pick a company that has since been removed. Reversal, insider, earnings, and upgrade rules can, when a price exists.
+
+"Oversold quality" was not tested. A current profit margin or a current ROE is a look into the future. No fundamental ratio enters a signal.
+
+Tax. A hold of 365 days or less is taxed at 29%. Longer holds, and SPY's final sale, are taxed at 20%. Dividends sit inside the adjusted price and get taxed when the shares are sold. That is harsher on a book that turns over every month than on SPY, which is the direction that matters for this account. The pass rule uses that after-tax wealth, not the pre-tax number alone.
+
+The call test is not one of the ten. After the share results, the sleeve with the highest out-of-sample pre-tax compound return is replayed with calls. The option rules were fixed first. The choice of which sleeve gets them was not.
+
+## The ten sleeves, 2016–2026
+
+SPY, restarted at $5,000 on the same dates, compounded at 14.4% and fell 34%. That is the same SPY path as the ETF study.
+
+| Sleeve | What it holds | CAGR | vs SPY | Worst decline | Months ahead | t | After-tax wealth |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Industry momentum | 3 stocks in each of the 2 leading sectors | 21.7% | +7.3 | −33% | 52% | 1.14 | $24,588 |
+| 5-year losers, held a year | 5 worst 5-year returns | 13.7% | −0.7 | −67% | 50% | 0.16 | $14,928 |
+| Sector just crossed its 200-day | up to 5 stocks in that sector | 13.2% | −1.2 | −32% | 43% | −0.18 | $13,355 |
+| 3-year losers, quarterly | 5 worst 3-year returns | 8.3% | −6.1 | −70% | 44% | 0.09 | $9,158 |
+| Breakout | near a high, heavy volume, sector up | 7.6% | −6.8 | −21% | 45% | −1.40 | $8,952 |
+| Closest to the 52-week high | George and Hwang, top 5 | 6.9% | −7.5 | −29% | 45% | −1.62 | $8,118 |
+| Earnings beat after a decline | drift only, announcement day skipped | 5.8% | −8.6 | −56% | 43% | −1.23 | $7,843 |
+| Upgrade after a decline | analyst "up", stock down over 6 months | 4.5% | −9.9 | −59% | 47% | −0.63 | $7,110 |
+| 52-week low back above the 50-day | still below the 200-day | −1.4% | −15.8 | −62% | 42% | −2.07 | $3,529 |
+| Insider cluster after a 20% drop | two open-market buyers, SEC Form 4 | −3.5% | −17.9 | −69% | 43% | −1.74 | $3,368 |
+| SPY | the sleeve's alternative | 14.4% |  | −34% |  |  | $18,372 |
+
+Hit rate is the share of holding periods the sleeve beat SPY. For the monthly rules that is months. For the loser books it is quarters or years, which is why a 50% hit rate there is ten coin flips, not 130.
+
+## Turnarounds
+
+Long-term losers did not beat the index in a five-name book. The quarterly three-year loser list compounded at 8.3% and fell 70%. The annual five-year list, which is the De Bondt and Thaler horizon, compounded at 13.7% and fell 67%. Its average closed trade lagged SPY. The years that look like a reversal edge are lumpy: +82% in 2016, −44% in 2020, +164% in the partial year 2026. In-sample, that annual book did beat SPY (13.4% against 7.3%), which is the old result, in a window that includes the rebound from 2008. It did not survive the later window as a five-name sleeve. The 218 removed names with no price would have made a loser book worse, not better, if they could have been held.
+
+A 52-week low that has climbed back through its 50-day average, while the 50-day is still under the 200-day, lost money out of sample (−1.4% a year) and was reliably behind SPY after 2019 (t = −2.7 on that slice). That is a falling knife with a moving-average costume.
+
+Insider clusters are real filings, not a scraped headline. Form 4 open-market purchases from 2006 through the first quarter of 2026, two distinct owners within ten calendar days, and only after the stock was already down 20% over six months. The buy is the next open after the filing, not the transaction date. One hundred twenty-two trades out of sample. They beat SPY 35% of the time. The average trade lagged SPY by 3.4 percentage points (t = −3.5). The famous insider result is not this rule. This rule, which is the one that matches "buying after a decline," lost.
+
+Earnings beats on beaten-down names were measured as the drift only. The announcement bar is observed and then skipped. The buy is the following open, held 60 trading days, and only if the prior six months were negative and the reported surprise was positive. Fifty-eight thousand earnings rows were available, mostly for names Yahoo still quotes, so this one is more survivor-biased than the loser books. Two hundred twenty-five out-of-sample trades beat SPY 38% of the time. The sleeve compounded at 5.8%. The in-sample sleeve did beat SPY (9.4% against 7.3%). The later window did not.
+
+Analyst upgrades are the same shape. Action "up" in the free feed, stock down over six months, top five, held a month. The feed is long for the names that still trade (about 189,000 rows) and thin for names that do not. Five hundred fifty-three out-of-sample trades, ahead of SPY on 48% of them, sleeve compound return 4.5%.
+
+## Breakouts
+
+George and Hwang's nearness to the 52-week high, cut down to the five closest names in the S&P 500 and rebalanced every month, compounded at 6.9%. The academic result is a broad top third, held for months, long against a short book. Five names refreshed every month is a different bet, and it lagged. The average trade was slightly behind SPY.
+
+The breakout rule (within 2% of the 252-day high, volume over 1.5 times the prior 50-day average, stock above its 50-day, sector ETF above its 200-day and up on the month) was in the market about three quarters of the time, with about three names when it was in. Compound return 7.6%. The average trade matched SPY. The milder 21% decline is the cash, not a better crash.
+
+A sector ETF that has just crossed above its 200-day, with up to five stocks in it ranked by three-month return, compounded at 13.2% because the sleeve was invested only 40% of the time. The trades themselves were ahead of SPY by about 1.9 percentage points on average, and that trade-level t-statistic is 2.8 on 258 trades. Those trades overlap, and the pre-registered test was the sleeve, which trailed. A rule that is right on the entries and in cash the rest of the time does not beat an index he already holds. It is not adopted.
+
+## Industry momentum, the one that led on dollars
+
+Once a month, after the last close:
+
+1. Rank XLB, XLE, XLF, XLI, XLK, XLP, XLU, XLV, and XLY by total return over the past 126 trading days.
+2. Keep the top two.
+3. In each, among S&P 500 members with a price of at least $5 and $10 million of average daily dollar volume, keep the three stocks with the highest 126-day return.
+4. Buy them in equal weight at the next session's open. Sell whatever is no longer on the list.
+
+Six names when both sectors have three that qualify. Four hundred seventy round trips in the out-of-sample window. Fifty-three percent of trades were up. Forty-four percent of trades beat SPY over the same hold. The average trade beat SPY by 1.3 percentage points (t = 1.7 on the trades). The sleeve beat SPY in 67 of 130 months. The years it lagged were 2017, 2019, 2023, 2024, and 2025. The years it led include 2018 (+7% against −5%), 2020 (+37% against +18%), 2022 (+14% against −18%), and the partial year through November 2026. The worst month versus SPY was about −16 percentage points. The best was about +36.
+
+After tax the gap shrinks, because almost every hold is short-term. $24,600 against $18,400 is a real difference in this path and a 34% larger ending account, not a double. In 2016–2019 the after-tax gap was $8,124 against $7,939. Nearly all of the after-tax lead is 2020 onward.
+
+What would make this stop. A decade like 2004–2015, which this same rule already lost. A market where the leading sector's stocks mean-revert inside a month, which is what the 52-week-high book just did. A sector map that includes the companies later removed, which this test cannot see. More than one rule being tried at once: this was the best of ten, and the best of ten is allowed to look lucky. The t-statistic says the monthly excess is compatible with a true edge of zero.
+
+If he runs it anyway, the check is one evening a month, six tickets the next morning, and the $5,000 is the whole sleeve. It will feel wrong in a year the index is narrow and the leaders are not in the two sectors the six-month return picked. 2019 and 2023 were those years. It does not replace the index hold, and it does not come with a smaller decline.
+
+## Calls instead of shares
+
+The industry-momentum entries were replayed with calls. Target 105 calendar days to expiration, strike set so the Black-Scholes delta is 0.70, volatility equal to the higher of the stock's 63-day realized vol and VIX, plus three volatility points. Exit when the share book would sell, or when 21 days of life remain, whichever is sooner. Five percent of the premium each side, plus $0.65 a contract. No dividend, no early exercise.
+
+Of 786 name-slots, 430 were skipped because one contract cost more than that name's slice of $5,000. A 0.70-delta call on a expensive stock is a four-figure contract. The sleeve that actually traded was the cheaper names, not the book the shares held. Three hundred fifty-six calls were opened. Forty percent finished higher. The average call lost 1.5% of the premium paid. $5,000 became about $520, about −19% a year.
+
+Two things are piled on top of each other. The contract size does not fit a $5,000 six-name sleeve, so the winners the share book actually owned were often unaffordable. And a one-month hold of a three-month call, after a 10-point round-trip haircut and an IV markup, does not keep the stock's monthly gain. A tighter spread than 5% would change the number. It would not make one contract of a $400 stock fit in an $800 slot. Shares are the expression that matched the signal. Calls, at this size, are a different and worse portfolio.
+
+## What this does not claim
+
+The 218 missing delistings are still missing. Industry momentum never had to hold them, which is the kinder test for a momentum rule and was not a choice made after seeing the 22%. The earnings and upgrade feeds are mostly surviving names. Insider filings stop at the first quarter of 2026 because the later quarterly files were not posted yet. None of those limits created a passing result. The sleeve that led on dollars failed the significance bar that was written down to stop exactly this kind of lead from being called an edge.
+
+---
+
 # What a $14,500 taxable account can actually run
 
 Nothing in the pre-registered set beat buy-and-hold SPY on the rule written down before the run. From January 2016 through 30 November 2026, $14,500 in SPY became about $63,000 before tax and about $53,100 after a final long-term tax bill. The worst decline on that path was about 32%. The strategy with the biggest compound return, a weekly 200-day filter on TQQQ, made much more and fell 66%. Its monthly edge over SPY did not clear the multiple-testing bar, and a 66% decline is outside the risk this account was willing to take as a core holding.
