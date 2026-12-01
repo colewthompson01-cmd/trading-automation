@@ -1,0 +1,189 @@
+# What a $14,500 taxable account can actually run
+
+Nothing in the pre-registered set beat buy-and-hold SPY on the rule written down before the run. From January 2016 through 30 November 2026, $14,500 in SPY became about $63,000 before tax and about $53,100 after a final long-term tax bill. The worst decline on that path was about 32%. The strategy with the biggest compound return, a weekly 200-day filter on TQQQ, made much more and fell 66%. Its monthly edge over SPY did not clear the multiple-testing bar, and a 66% decline is outside the risk this account was willing to take as a core holding.
+
+The useful ranking is short. Holding the S&P 500 is the strategy the evidence supports. A weekly 200-day filter on that same index is the best crash-reducer that still made real money: about 11% a year before tax, a 16% decline, and it was in cash for the worst of March 2020 and the second half of 2022. After tax, most of that calmer path's advantage shrinks, because the filter sells winners. A 4% sleeve in TQQQ, on only while the Nasdaq-100 is above its own 200-day average, raised terminal wealth by a few thousand dollars and made the account's worst decline slightly worse. It did not clear the bar. Selling defined-risk put spreads at a 2% loss cap added about $21 a spread and lost to SPY after tax.
+
+This is a sibling of the swing-scanner audit. That study's SPY path was about 9.2% a year in 2018–2022 and about 19.4% a year from 2023. This engine, on a different fill convention, gets 9.2% and 19.4% on those same windows. The Sunday stock screen is still not the thing to trade.
+
+## The bar, written first
+
+Rules, costs, windows, and the pass/fail test are in `research/preregister.py`. They were fixed before this run. The result file records a hash of that file. A variant was not added after the numbers came back.
+
+A strategy is a confirmed edge only if all of the following hold on January 2016 through the last day of data, 30 November 2026:
+
+- Monthly Sharpe, excess of T-bills, above SPY's.
+- Worst decline at least 5 percentage points shallower than SPY's.
+- Compound return no more than 3 percentage points below SPY's.
+- Both 2016–2019 and 2020–2026 have a positive Sharpe, and neither drawdown is more than 10 points worse than SPY's in that slice.
+- The t-statistic on monthly (strategy minus SPY) clears a two-sided 5% Bonferroni bar across the 15 tests. That critical value is 2.94. The mean excess has to be positive.
+- Decisions are weekly or monthly, or a daily check after the close with a trade the next morning. A strategy that needs a screen during the day, or a trade every night, is measured and cannot be the recommendation.
+- Worst decline no deeper than 40%. That is the core-holding cap.
+- After the tax model below, terminal wealth is at least 90% of SPY's after-tax wealth, or the after-tax decline is at least 10 points shallower and the after-tax compound return is within 2 points of SPY's.
+
+Each window starts in cash at $14,500. The in-sample window, 2003 through 2015, is description. It is not a second chance to pass. 2018–2022 and 2023–2026 are reported so they sit next to the swing audit. They are not a second test either.
+
+Fills for indicator rules are the next session's open. The signal uses the close. Calendar rules (turn of the month, the overnight, the weekend) are known before the open they trade. Fidelity stock and ETF commissions are $0. Slippage is 1 bp a side on equity ETFs, 2 bp on GLD, DBC, and VNQ, and 5 bp on TQQQ. Bills are the 13-week yield, with no extra spread. The option approximation pays 15% of the modeled credit, at least $0.05 a share, plus $0.65 a leg to open.
+
+Tax is a model, not a return. Short-term gains, T-bill interest, bond-fund distributions, REIT distributions, commodity-fund distributions, and covered-call ETF distributions are taxed at 29% (24% federal plus 5% state). Long-term gains and qualified equity dividends are taxed at 20% (15% plus 5%). A lot held more than 365 days is long-term. Losses offset gains and carry forward. Dividends are taxed in the year they are paid, including when they are reinvested. After-tax compound return uses wealth after selling everything at the end, so a buy-and-hold does not get to hide its tax forever. The drawdown and the Sharpe on the after-tax book use the mark-to-market path, including the tax paid at each year-end, and they leave the final sale out. That final bill is real, and it is not a crash he would have lived through in the middle of the decade. If his bracket is higher than 24%, every high-turnover rule looks worse than it does here. Holding SPY looks better.
+
+Pre-tax SPY in the test window compounded at 14.42%. The dividend-adjusted close, over the same dates, compounded at 14.40%. That check is the engine agreeing with the total-return index. It is not a tuned tolerance.
+
+## What was worth testing, and what has faded
+
+The constraint that matters is the account, not the journal. Taxable, about $14,500, a day job, options approval for long options and defined-risk spreads, and the pattern-day-trader rule under $25,000. A rule has to be checkable after the close. These are the ideas that survive that filter, and what the later evidence did to them.
+
+**Trend on a broad ETF.** Faber’s 10-month average, and the 200-day average that practitioners use for the same job, are old and simple. In the published samples they cut deep bear markets and sometimes raised the compound return. After the papers, the crash-cutting persisted (2008, and again 2022). The return advantage did not, because the years in between were a bull market and the filter’s errors are late re-entries. Dual momentum (Antonacci), which holds the stronger of US and international stocks only when that winner also beats T-bills, otherwise bonds, had its best advertisement in the decade that included 2008. Time-series momentum across stocks, bonds, and gold is the same idea spread over more than one market (Moskowitz, Ooi, Pedersen).
+
+**Cross-sectional momentum.** Jegadeesh and Titman, 1993, is one of the few stock anomalies that kept replicating. It also crashes when last year’s losers snap back. A $14,500 account should not run a long/short stock book. The retail version is a monthly sort of sector ETFs. The individual-stock version was already the swing screen, and that screen lost to SPY on a universe biased in its favor.
+
+**Short-term pullbacks.** Connors’ RSI(2): buy the index when the 2-day RSI closes under 5 and the index is above its 200-day average, sell when the RSI closes back above 65. Internal bar strength is the same idea with the position of the close inside the day’s range. Both were published around 2008–2009, so the whole modern sample is after publication. Short-term reversal in individual stocks faded once trading got cheap and fast. The index version is slower and still shows up in blogs. The question is whether the per-trade average is large enough, after tax, to beat just holding the index.
+
+**Post-earnings drift.** Ball and Brown, Bernard and Thomas. For large stocks it is largely gone: prices take the surprise on the announcement, and the multi-week drift that a retail account could have bought has not been there in any reliable way since the mid-2000s (Martineau). What remains is mostly an overnight gap, which is the part a next-morning order pays rather than earns. Point-in-time surprise files are not in the free data. This study does not pretend to test it.
+
+**Calendar.** The turn of the month (the last session and the first three of the new month) is the calendar effect that kept showing up after the January effect died. The overnight premium is real in the research: for long stretches, almost all of the index’s return accrued between the close and the next open. A Friday-close to Monday-open version is the only slice of that a person with a job could do without a daily order. Daily overnight trading is reported because the anomaly is famous. It is disqualified on lifestyle before the numbers, and the numbers do not rescue it.
+
+**Sector rotation.** Top three of the nine original SPDR sectors by 12-month return, skipping the most recent month, and only if that return is positive. XLRE and XLC are left out because they listed later. Adding them would mean changing the menu after the fact.
+
+**Volatility risk premium.** Implied volatility is usually higher than the volatility that follows. Cboe’s PUT index is a monthly at-the-money cash-secured SPX put, collateralized with T-bills. BXM is a covered call against the S&P 500. Both are published, rule-based, and not a fit to this file. They are also the wrong size: one SPX put is hundreds of thousands of dollars of notional, and one SPY cash-secured put is about 100 times a $700 share. The retail products are the funds. PUTW, the put-write ETF originally on this list, has no quote on the free feed. PBP, the Invesco S&P 500 BuyWrite fund listed since December 2007, takes that slot. It is a covered-call fund. XYLD is the other long covered-call fund. The account-sized test is separate and labeled as an approximation: once a month, if VIX is in contango and between 12 and 35, sell a put about 3% out of the money and buy one far enough below it that the most the spread can lose is 2% of the account. At $14,500 that width is $2. Both legs are priced with Black-Scholes at VIX as the volatility, no skew, held 21 trading days, cash settlement. Real puts are richer than that because of skew, so the credit here is probably too small. The losses use the real SPY path. A bad result from the approximation does not, by itself, kill the premium. PUT, BXM, PBP, and XYLD are the evidence.
+
+**Leveraged ETFs with a trend filter.** TQQQ only while QQQ is above its 200-day average, checked once a week, otherwise T-bills. And the same idea as a 4% sleeve next to a 96% SPY core, which is the size at which a 50% drop in the sleeve costs about 2% of the account. This is not an academic anomaly. It is leverage plus a slow filter, and the live history of TQQQ starts in 2010, inside one long Nasdaq bull market.
+
+Left out on purpose, before the run: individual-stock momentum and the swing score, 0DTE and the opening-range list, naked short options, anything that has to be watched intraday, sell-in-May, the January effect, a search over RSI cutoffs or moving-average lengths, and value or low-volatility stock sorts. Value had a lost decade and then a violent 2022. Low volatility got crowded. Neither is an aggressive-growth book for this account, and both need a stock universe this data set does not have without survivorship.
+
+## How the test is built
+
+Prices are split-adjusted daily bars from Yahoo, starting in 1999 where the fund exists. Signals use dividend-adjusted closes. Fills use the raw open, and the dividend is cash on the ex-date, reinvested into the fund that paid it. That is why the SPY path matches the adjusted close. A current S&P member list is not used. The funds are the ones in the rule, including the ones that spent years going sideways or down (DBC, VNQ, EFA, TQQQ itself in 2022).
+
+The out-of-sample window is 4 January 2016 through 30 November 2026, 131 months. In-sample is 2 January 2003 through 31 December 2015, and it starts later for a fund that did not exist yet. TQQQ’s in-sample number is diluted by cash before February 2010. XYLD’s is diluted by cash before June 2013. Those two in-sample figures are not evidence of anything.
+
+For every timing rule, the table also has a constant mix: the same average fraction in SPY, the rest in T-bills, rebalanced monthly. A calmer line that is just “held less stock” loses to that mix. Sharpe of a constant stock/bill mix stays near SPY’s Sharpe, because return and volatility scale together. A higher Sharpe than that mix is the timing claim. A higher compound return with a similar worst decline is the practical claim.
+
+`python3 -m research.selftest` checks the fill timing, the tax rates, the dividend, the monthly signal, and the verdict rule without using this sample. `python3 -m research.run_research` rebuilds `research_output/edge_metrics.json`.
+
+## Ranked results, 2016–2026
+
+Pre-tax. Sharpe is monthly and excess of T-bills. “t vs SPY” is the t-statistic on the monthly difference. The bar is 2.94.
+
+| Strategy | CAGR | Sharpe | Worst decline | In the market | t vs SPY | $14,500 became |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| SPY, buy and hold | 14.4% | 0.84 | −32.0% | 100% |  | $62,974 |
+| 50% SPY / 50% bills | 8.5% | 0.84 | −16.8% | 50% |  | $35,437 |
+| 60% SPY / 40% IEF | 9.2% | 0.75 | −22.5% | 100% |  | $37,980 |
+| 96% SPY, 4% timed TQQQ | 15.6% | 0.86 | −33.7% | 99% | +2.49 | $70,150 |
+| 70% SPY, 30% GTAA | 12.0% | 0.85 | −24.5% | 90% | −2.37 | $50,083 |
+| Put-spread overlay (model) | 14.7% | 0.85 | −32.1% | 99% | +0.41 | $64,575 |
+| TQQQ, weekly 200-day | 35.6% | 0.84 | −65.5% | 81% | +2.43 | $401,564 |
+| Weekly 200-day on SPY | 11.3% | 0.81 | −15.8% | 83% | −1.16 | $46,548 |
+| Sector momentum, top 3 | 12.7% | 0.77 | −28.4% | 98% | −0.64 | $53,606 |
+| Five-asset trend (GTAA) | 6.0% | 0.62 | −7.8% | 68% | −2.39 | $27,390 |
+| Four-asset time-series momentum | 6.2% | 0.57 | −17.6% | 71% | −2.31 | $27,941 |
+| XYLD, buy and hold | 7.8% | 0.53 | −34.0% | 100% | −2.80 | $33,032 |
+| Dual momentum (GEM) | 8.5% | 0.51 | −32.1% | 100% | −2.16 | $35,381 |
+| IBS pullback | 6.1% | 0.51 | −14.3% | 26% | −2.02 | $27,617 |
+| Turn of the month | 5.6% | 0.50 | −11.3% | 19% | −2.16 | $26,173 |
+| PBP, buy and hold | 6.8% | 0.48 | −30.6% | 100% | −2.97 | $29,808 |
+| RSI(2) pullback | 4.1% | 0.35 | −11.2% | 7% | −2.40 | $22,466 |
+| Friday close to Monday open | 1.8% | −0.04 | −23.1% | 21% | −2.95 | $17,515 |
+
+Same window, after the tax model, wealth if he sold on the last day:
+
+| Strategy | After-tax CAGR | After-tax worst decline | After-tax wealth | Tax paid along the way and at the end |
+| --- | ---: | ---: | ---: | ---: |
+| TQQQ, weekly 200-day | 30.0% | −65.5% | $252,789 | $70,781 |
+| 96% SPY, 4% timed TQQQ | 13.2% | −33.7% | $56,121 | $10,940 |
+| SPY, buy and hold | 12.6% | −32.4% | $53,112 | $9,695 |
+| Put-spread overlay (model) | 12.4% | −32.1% | $51,902 | $9,776 |
+| 70% SPY, 30% GTAA | 10.0% | −24.5% | $41,053 | $6,841 |
+| Sector momentum | 9.9% | −28.4% | $40,483 | $8,362 |
+| Weekly 200-day on SPY | 9.0% | −20.6% | $37,174 | $6,622 |
+| 60/40 | 7.6% | −23.3% | $32,100 | $4,690 |
+| 50% SPY / 50% bills | 6.9% | −16.8% | $30,117 | $4,257 |
+| Dual momentum | 6.7% | −32.1% | $29,390 | $4,346 |
+| XYLD | 5.4% | −35.8% | $25,803 | $6,383 |
+| PBP | 5.1% | −32.4% | $24,973 | $4,352 |
+| Five-asset trend | 4.7% | −10.9% | $23,835 | $2,783 |
+
+None of the 15 cleared the bar. The closest positive t-statistics, +2.49 and +2.43 on the two TQQQ rules, are ordinary results once 15 rules are on trial. PBP, the weekend trade, and XYLD were significantly behind SPY, with t-statistics from −2.80 to −2.97.
+
+## What each rule did
+
+**Holding SPY.** This is the baseline and the winner on after-tax wealth among every rule whose worst decline stayed above −40%. The path was a good decade for US large caps, not a law. In-sample, 2003–2015, the same hold compounded at 8.7% and fell 55%. 2018 was −5%, 2022 was −19%, 2020 was +18% with the −32% decline inside the year. 2023 through late 2026 did the heavy lifting (about 19% a year from 2023, the same regime the swing audit measured). A planning number that treats 14% as normal is reading one window. The risk he is paid to hold is a decline of about a third, and sometimes half.
+
+**Weekly 200-day average on SPY.** Fourteen round trips in eleven years, about eight months in each trade, half of them winners, profit factor about 8.9 because the winners were the long uptrends. Worst decline −15.8%, against −27% for a constant mix that was 83% SPY the whole time, and against −32% for full SPY. Compound return 11.3%, which is below that constant mix (12.5%) and below full SPY. Sharpe 0.81 against SPY’s 0.84. The filter earned its keep on the crash and gave it back on the re-entry. It was long on 19 February 2020, in cash on 23 March and 1 April, and long again on 1 June. 2020 still made 15%, against SPY’s 18%. It was long on 3 January 2022, in cash by 30 June, and still in cash on 3 January 2023. 2022 was −12% instead of −19%. 2019 was +13% against SPY’s +31%, and 2023 was +13% against +27%. Those two late entries are the whole cost. After tax the wealth is $37,174 against $53,112, and the worst decline on the after-tax path is −21% because the year-end tax checks land in the curve. Return per unit of worst decline still beats holding, and it beats “sell half and sit in bills” (that half-and-half book made 8.5% before tax and 6.9% after, with a −17% decline). It does not beat holding on the pre-registered Sharpe test, and the t-statistic versus SPY is −1.2.
+
+**Five-asset trend.** SPY, EFA, IEF, DBC, VNQ, each 20% when that fund’s month-end price is above its own 10-month average, otherwise that slice in T-bills. Worst decline −7.8%. 2020 made +3%, 2022 made −5%. On 23 March 2020 the book was 20% intermediate Treasuries and the rest cash. In October 2022 it was all cash. That is the Faber property, and it showed up again out of sample. The compound return was 6.0%. A constant 68% in SPY, which is this book’s average exposure, made 10.6% with a −22% decline. An equal-weight hold of the same five funds, no timing, made 8.2% with a −26% decline. The timing cut the decline and it also cut the return, including against “just own the five and don’t trade.” Sharpe 0.62. Fine as a low-drama allocation. It is not an aggressive-growth book, and the t-statistic versus SPY is −2.4.
+
+**70% SPY plus 30% of that five-asset trend.** Sharpe 0.85 against SPY’s 0.84, decline −24% against −32%, compound return 12.0%. A constant 90% SPY made 13.3% with a −29% decline, so the satellite bought about 5 points of crash reduction for about 1.3 points of return. After tax the wealth is $41,053. The t-statistic versus SPY is −2.4 because the return really is lower. This is a diluted index with a small diversifier, and the tax bill for moving the satellite around eats the smoothness.
+
+**Dual momentum.** In-sample this is the strategy that looks like the book: 10.1% a year against SPY’s 8.7%, Sharpe 0.79 against 0.57, worst decline −21% against −55%. Out of sample it made 8.5%, Sharpe 0.51, and the worst decline was −32%, the same as SPY. The monthly check was still in SPY on 23 March 2020. It moved to bonds at the next month-end, after the crash, and was back in SPY by June, after a lot of the rebound. 2022 was the same shape: still long in January, in bonds by June, decline already taken. A monthly absolute-momentum switch does not protect a crash that happens inside the month. This is the cleanest “it worked in the sample that made it famous” result in the file.
+
+**Sector momentum.** 12.7% a year, decline −28%, Sharpe 0.77. Eighty-eight holding spells, average gain about 3.6% a spell, t-statistic on those spells 2.8. That is a positive average trade. The book still trailed SPY, and it trailed an equal-weight hold of the same nine sectors (13.2% a year, Sharpe 0.80). The absolute filter did one visible thing: 2022 was +8% while SPY was −19%, which is energy, and energy was in the original nine. 2023 was +9% while SPY was +27%. Selection among sectors did not add a full-sample edge over owning them all, and owning them all did not add an edge over SPY.
+
+**Four-asset time-series momentum** (SPY, EFA, IEF, GLD, each 25% when its own 12-month return is positive). 6.2% a year, decline −18%, behind a constant mix with the same average SPY exposure. Same conclusion as the five-asset trend, with a deeper hole.
+
+**RSI(2) and IBS.** RSI(2) took 51 trades, won 73% of them, and the average trade was +0.43% (t = 1.67). IBS took 250 trades, won 63%, average trade +0.19% (t = 2.20). Both are the published shape: a high win rate and a small average. The account was in the market 7% of the time on RSI(2) and 26% on IBS, and the rest was bills, so the compound returns were 4.1% and 6.1%. A constant SPY weight equal to that time-in-market made less (3.2% and 5.5%) and had a much smaller worst decline (−2.4% and −8.7%), because a 7% SPY position cannot fall 11%. The pullback book is fully invested on the days it is in, so a bad dip is a real hole, and the Sharpe of both books (0.35 and 0.51) is well below the Sharpe of the tiny constant mix (0.84, the same as SPY, as scaling predicts). Every one of these trades is short-term. After tax, RSI(2) compounded at 2.9%. There is a small per-trade average. There is not a portfolio that beats holding the index, and the RSI average is compatible with noise at the usual t = 2 line. Using the signal as an add-on on top of a held index was not the pre-registered test, and it is not claimed here.
+
+**Turn of the month.** In the market about 19% of sessions: the last open of the month through the fourth session’s open. Average trade +0.31%, 63% winners, t = 1.86 on 132 trades. Compound return 5.6%. In 2016–2019 that was +0.3% a year with a negative Sharpe. The later slice looked better because the bull market’s good days were not evenly spread, and a four-day window that catches a few of them will. A constant 19% SPY holding made 4.7% with a −7% decline, against this rule’s −11% decline. The calendar slice did not beat “own a little SPY all the time” on risk, and it did not beat owning SPY.
+
+**The overnight and the weekend.** From the close to the next open, SPY compounded at about 10% a year before costs in this window. The cash session, open to close, compounded at about 4%. The old split is still there: more of the return is overnight than during the day. It is not “all of the return,” which is what the earlier papers found, and a round trip every night at 1 bp a side costs about 5 points a year. The tested overnight book, after that cost, compounded at 5.3% before tax and 3.9% after, with a −30% decline. The Friday-close to Monday-open slice compounded at 1.8% with a negative Sharpe and a t-statistic versus SPY of −2.95. The weekend is the part that failed, not a hidden version of the overnight premium. Both are short-term, every trade. Daily overnight also fails the day-job rule that was set before the run. Pattern-day-trader status does not by itself forbid a hold from the close to the next open. The return does.
+
+**Covered calls and put writes.** Cboe PUT compounded at 8.1% with a −29% decline. Cboe BXM compounded at 7.3% with a −30% decline. SPY, close to close over the same days, compounded at 14.4% with a −34% decline. The premium was positive and the worst loss was a little shallower than the index. The bull market’s upside was larger than the premium. PBP compounded at 6.8% and XYLD at 7.8%, with declines as deep as SPY’s, and both t-statistics versus SPY were past −2.8. After tax they landed near 5% a year, because those funds distribute option income and this model taxes it as ordinary. That is the taxable-account version of “sell the upside.” In a decade when the upside was the whole point, they kept the decline and gave away the return.
+
+**The $2-wide put spread.** Eighty-four spreads were opened. Sixteen months were skipped because VIX was not in contango or was outside 12–35. None were skipped for lack of credit or for the 2% cap; at this account size the width is $2 and one contract fits. Win rate 83%. Average profit about $21. Profit factor 1.28. The t-statistic on those spreads is 0.87. Across the whole window the overlay compounded 0.3 points above SPY before tax, the worst decline was the same −32%, and the t-statistic on the monthly difference was 0.41. After tax the overlay finished behind SPY ($51,902 against $53,112), because the spread’s gains are short-term and SPY’s gain is mostly deferred. The approximation is probably stingy on the credit, since it ignores put skew. A richer credit would have to be several times larger, and survive 2020 and 2022, before it would move a $14,500 account inside a 2% loss cap. One bad month that goes to the max loss costs about $200. Eighty-four months of $21 do not build a program. Cash-secured puts on SPY do not fit the account at all.
+
+**TQQQ with the weekly filter.** Compound return 35.6%, Sharpe 0.84, the same Sharpe as SPY, worst decline −66%. The t-statistic versus SPY is +2.43, under 2.94. A constant 81% in TQQQ, no filter, compounded at 30.9% and fell 73%. The filter added some return and cut a little off an enormous decline. It did not turn leverage into a moderate investment. The in-sample figure (7% a year) is not a fair prior, because the fund did not exist for the first half of that window. The out-of-sample decade is the test, and it includes 2017 at +115%, 2022 at −35%, and a mark-to-market hole of 66% even with the filter. After tax, $14,500 became about $253,000, and the tax on the way was about $71,000. That wealth is the Nasdaq bull market with three-times daily reset, not a repeatable edge this study can certify. It fails the −40% core cap on its face.
+
+**The 4% TQQQ sleeve.** This is the version that respects a small risk budget. Compound return 15.6% against SPY’s 14.4%, Sharpe 0.86 against 0.84, worst decline −33.7% against −32.0%. After tax, $56,121 against $53,112. The extra wealth is real in this path and about the size of a few good contributions. The decline is worse, not better. The t-statistic is +2.49. A weekly check can also be late: TQQQ can drop far more than 50% in the days between Friday closes, and a 50% drop was the assumption behind the 4% cap. The sleeve is the most aggressive thing in the file that does not take over the account. It is also a failed test under the rule that was set first.
+
+## What to do on Sunday
+
+**Hold the index.** Buy a broad S&P 500 ETF in the Fidelity account. SPY, VOO, and SPLG are the same exposure; SPLG’s share price fits a small account more easily, and fractional shares remove that issue either way. Reinvest the dividends. Put the monthly contribution into the same fund. Leave it there through a 30% decline. That last sentence is the strategy. Selling in the decline is how this baseline turns into the worst version of the timing rules, the one that realizes the loss and misses the re-entry.
+
+There is no screen to watch. Pattern-day-trader status never comes up. The option approval can sit unused. The $1,000 of “active” cash can be in the same ETF, or in the settlement fund if that is what makes the contribution easy. It does not have a job as a trading float in this evidence.
+
+What this window produced: about 14% a year before tax, a 32% decline, and about 13% a year if the whole gain is taxed at long-term rates at the end, with dividends taxed along the way. What the prior window produced, 2003–2015: about 9% a year and a 55% decline. Use both. A future decade can look like either, or like neither. The test says this beat the alternatives that were specified. It does not say the next ten years pay 14%.
+
+**The weekly rule, if a 32% decline would cause a sale anyway.** Check once, after the last close of the week. That is Friday, or Thursday when Friday is a holiday. On any chart of SPY, read the close and the 200-day simple average.
+
+- Close above the average, and the account is in bills: buy SPY at the next session’s open.
+- Close below the average, and the account is in SPY: sell at the next session’s open, and leave the proceeds in T-bills (SGOV, BIL, or the settlement fund).
+- Close on the same side as the current position: do nothing. Do not rebalance. Do not refresh the order.
+
+In this test that fired 14 times in eleven years. Most Fridays the action is to close the chart. Costs were 1 bp a side and did not matter. The result to expect, if the next decade rhymes with 2016–2026, is something near 11% a year before tax, a decline nearer 16% than 32%, and a tax bill that pulls the after-tax result down toward 9% because the sales are often inside a year. 2019 and 2023 are the years this rule feels stupid. 2020 and 2022 are the years it feels obvious. Both are in the average.
+
+**The 4% Nasdaq sleeve, only as a recorded speculation, not as a passed test.** Same weekly check, on QQQ rather than SPY. Ninety-six percent of the account stays in SPY and is not sold. Four percent is TQQQ while QQQ’s close is above QQQ’s 200-day average, and in T-bills otherwise. Put the weights back to 96/4 when the signal flips. In this sample that was worth about three thousand dollars of after-tax wealth and about two extra points of decline. Treat a loss of that entire 4% as possible between two weekly checks. Skip it if that would be annoying rather than acceptable. The test did not confirm it.
+
+Skip the rest. Do not sell cash-secured puts against SPY. Do not buy the covered-call ETFs in this taxable account as a growth plan. Do not trade the RSI(2) or the turn-of-the-month as a replacement for holding. Do not trade the Friday-to-Monday gap. Do not take the Sunday swing email as a position. The earlier audit already measured that screen; this study did not reopen it.
+
+## Time, cash, and the day job
+
+Holding the index takes the time required to send the monthly contribution. The weekly 200-day check takes a few minutes after the close, and a ticket the next morning only when the line has been crossed. The TQQQ sleeve is that same check plus one extra ticker. None of these are day trades. None of them require the account during the workday.
+
+The 1–2% risk limit fits a single option spread or a single stock with a stop. It does not fit “the whole account may only move 2%.” An index hold moves with the index. The tested ideas that stay inside a 2% loss per trade are the pullback books, sized as the whole account only while they are in a trade, and the $2 put spread. The pullbacks did not beat holding. The spread’s average profit was about twenty dollars.
+
+## What would make the hold stop paying, and what would make the weekly rule worse
+
+The hold stops paying in a long bear market, a lost decade, or a stretch where US large caps give back the premium the last ten years piled up. That is the risk in the 55% in-sample decline and the 32% out-of-sample decline. The operational failure is selling during it. A rule that is not written down before the decline gets rewritten at the bottom.
+
+The weekly 200-day rule gets worse when the market falls hard and recovers before the average can catch up, which already happened on the way out of 2020 and on the way into 2023, and when it crosses the average several times in a sideways year. Each cross is a short-term tax event. A higher tax bracket than 24% raises that cost directly. The rule would also fail its own job if the account is checked monthly instead of weekly during a crash as fast as March 2020: the weekly version was already in cash by 23 March; a month-end version of dual momentum was not. Checking more often than weekly was not the test. The 200-day length was not searched. A different length that wins on this file would be a new experiment.
+
+The TQQQ sleeve stops looking clever when the Nasdaq chops, when a crash happens between two Fridays, or when daily-reset leverage grinds in a flat market. The 2010–2026 life of that fund is one of the better trending stretches US growth stocks have had. The filter removed some of 2022 and it did not remove the possibility of a 66% hole in the part of the account that is actually in the fund.
+
+The put-spread approximation would start to matter only if the credit were much larger than this model, the loss cap stayed at 2%, and the edge survived a down year after tax. The published PUT index, which is the generous institutional version of the same idea, did not beat SPY in this window. A fatter credit does not fix a decade in which the index itself was the better side of the trade.
+
+Sector momentum and dual momentum would need the next decade to look like their in-sample decades, with long leadership trends and crashes slow enough for a monthly signal. This out-of-sample decade did not cooperate, and the instruction is not to wait for a variant that would have.
+
+## What this does not settle
+
+The tax model is a flat 24% federal plus 5% state, with qualified dividends and long-term gains at 15% plus 5%. It ignores the 3.8% net investment income tax, wash-sale adjustments, and the exact character of every ETF distribution. Covered-call distributions are taxed as ordinary here on purpose. A return of capital would make those funds look a bit better and would not close a 7-point gap to SPY.
+
+The option spread is a model. There are no historical option quotes in the test. Skew is ignored, early assignment is ignored, and SPY options are American. The Cboe indexes are the real-world record of systematic index option selling, and they are the ones to believe. They lagged.
+
+TQQQ does not have a 2008. A synthetic 3x path through that year was not built, because financing, the daily reset, and the fund’s expense are easy to get wrong in the direction that flatters the filter. The live fund’s own −66% decline is enough to keep it off the core.
+
+The constant-mix comparisons use the strategy’s average exposure over the whole out-of-sample window, including the future of that window. They are a benchmark for reading the result. They are not a strategy, and they were not given a seat in the 15-test bar.
+
+Fifteen rules are a lot, and they are correlated. Bonferroni is a hard bar on purpose. Dropping it would let the 4% TQQQ sleeve through on a t-statistic of 2.5, with a worse decline than SPY and one bull market underneath. That is not the standard this file set.
+
+A later decade can pay a trend follower, a put seller, or a sector rotator better than it pays the index. The honest use of this study is to require that decade to show up in the data before it is traded, and to keep the account in the index while it doesn’t.
