@@ -1,3 +1,72 @@
+# Round 3: the swing book, and the other stock anomalies
+
+None of the eight rules beat SPY. Confidence is none for every one of them. The least-bad of this round, a stricter version of the published swing screen, compounded at 11.0% from January 2016 through 30 November 2026. SPY compounded at 14.4% over the same dates. The stricter screen also lost in 2016–2019 (9.0% against 14.8%) and in 2020–2026 (9.7% against 14.1%), and it finished behind after tax ($11,600 against $18,400). There is no scanner script, because nothing in this round is a candidate to trade.
+
+The strongest dollar result anywhere in this file is still the monthly industry-momentum sleeve from the section below: 21.7% against 14.4%, t = 1.14, and a loss to SPY in the prior decade. That one was not retested here. It remains unconfirmed.
+
+## What was frozen
+
+Eight rules, written in `research/sleeve2_preregister.py` before the run. The bar is the same shape as the sleeve study, with the critical value recomputed for eight tests: a two-sided 5% Bonferroni t-statistic of 2.73 on monthly sleeve-minus-SPY. A pass also needs a higher compound return than SPY out of sample, the same in both halves, at least 20 months, and more money after tax. A rule that beats SPY on the point estimate in both halves and after tax, but misses the t-statistic, would have been called low confidence. None got that far. Drawdown is reported and is not a gate. The model has one extra gate: it also has to beat the plain swing score out of sample.
+
+Universe. In the S&P 500 on the signal date, price at least $15, 20-day average dollar volume at least $10 million. Membership is the same point-in-time file as the section below. Of 737 names that left the index, 218 still have no price. Signal on the week's or month's last close, buy the next open, 10 bp a side on stocks and 1 bp on SPY. Tax is 29% on holds of 365 days or less and 20% after that. The sector filter uses today's Wikipedia industry labels, so a removed company cannot be picked by that filter. That bias did not create a winner. This round's results lost anyway.
+
+A first pass of the swing book compounded at 69% a year in 2004–2015. That number was a bad Yahoo history, not a strategy. The symbol CBE alternates, in the raw file, between the real ~$60 stock and a thin ~$1 print. Buying the $1 open and selling the $60 open the next day is not a fill. Those bars were repaired before this table: a print more than 4x away from the last good adjusted close is replaced with that close when the volume-weighted price over the next two weeks still agrees with the old level. A split that moves only the raw price is left alone. A delisting that stays, including Mylan's last print and First Republic's, is left alone. 2,185 bars were replaced. The rules were not changed. SPY's out-of-sample compound return is still 14.4%, which is the check that the repair did not touch the benchmark.
+
+## The eight, 2016–2026
+
+$5,000 in SPY became about $21,700 before tax and $18,400 after tax, and fell 34%.
+
+| Rule | CAGR | vs SPY | Worst decline | Months ahead | t | After-tax wealth |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Swing, plus sector, rank, tightness, volume | 11.0% | −3.4 | −30% | 46% | −0.60 | $11,553 |
+| Momentum, above the 200-day, vol at or below the median | 10.6% | −3.9 | −35% | 45% | −0.81 | $11,171 |
+| Five lowest 63-day volatilities | 8.8% | −5.6 | −17% | 44% | −1.41 | $9,699 |
+| Published swing score, point-in-time universe | 8.8% | −5.6 | −35% | 48% | −1.00 | $9,806 |
+| Earnings beat of 5% or more, held 15 sessions | 8.0% | −6.4 | −42% | 42% | −1.05 | $8,993 |
+| SPY, November through April | 7.3% | −7.2 | −34% | 30% | −2.43 | $8,736 |
+| Walk-forward gradient boosting on the swing features | 6.9% | −7.5 | −42% | 43% | −0.93 | $7,903 |
+| Swing score, plus a 20-day dead-money exit and one pyramid | 3.2% | −11.2 | −49% | 42% | −1.85 | $6,210 |
+| SPY | 14.4% |  | −34% |  |  | $18,372 |
+
+## The swing book
+
+The published score still has the shape from the first audit. Out of sample, 266 round trips, 40% of them winners. The average winner was +22%. The average loser was −10%. The median trade was a stop, −10%. The 90th percentile was the +30% target. A few gaps went a little past it; the largest closed trade was +39%. That is the fat right tail. It is capped, on purpose, by the resting target. Profit factor on those trades is about 1.4. The sleeve those trades sat in compounded at 8.8%, because the winners are a 30% gain on one of five names, the hold is about 70 trading days, and SPY was rising during the same holds. A book of capped winners and full-size losers does not outrun an index that compounded at 14%.
+
+The stricter entry (top two sectors by six-month ETF return, 6-month relative strength in the top 20% of members that day, within 20% of the 252-day high, a 20-day high-low range no wider than 25% of price, and volume at least 1.2 times the prior 50-day average) raised the sleeve from 8.8% to 11.0% and cut the worst decline from 35% to 30%. It did not raise it past SPY. It lost the prior decade as well, −1.6% against SPY's 7.3%, so the out-of-sample gap is not a reversal of an in-sample win. It lagged in 2016, 2018, 2019, 2020, 2021, 2023, 2024, and 2025. It led in 2017, 2022, and the partial year through November 2026. The worst month against SPY was about −17 percentage points. One hundred ninety-five trades, 44% winners, the same +21% / −10% shape.
+
+The exit experiment went the other way. Selling a name that is not above its entry after 20 sessions, and adding half the original share count the day after a close 10% above the entry, with the stop left on the original entry, compounded at 3.2%. The win rate fell to 26%. The average trade was slightly negative. Cutting the names that have not moved, and adding size in front of a stop that does not move up, spends the right tail. That was the part of the original screen that was doing the work, and it was not enough work.
+
+The model is a gradient-boosting regression with the depth, the tree count, the learning rate, and the leaf size fixed in the preregister. No search. Each year it trains only on rows whose 20-session label has already ended before that year, and it ranks the names the plain swing screen would have allowed. Out of sample it compounded at 6.9%, which is behind the plain score's 8.8% and behind SPY. The extra gate fails. In-sample it compounded at 1.4% against the plain score's 7.0%. It did not find a ranking the score had missed.
+
+## The other anomalies
+
+A beat of at least 5% with a positive reaction day, bought at the next open and held 15 trading days, is the post-earnings drift without the "already fallen" filter from the last round. Seven hundred forty-six out-of-sample trades, 56% winners, average trade +0.6%. The sleeve compounded at 8.0%. The drift is a small positive number on the trades. It is not a five-name book that beats the index the money could have sat in.
+
+The five lowest-volatility names, refreshed monthly, fell only 17%. That is the low-volatility result people remember, and it is also why the compound return is 8.8%. The 2016–2019 half was 15.8% against SPY's 14.8%. From 2020 on it was 5.0% against 14.1%. The anomaly's own recent decade is the one where it lost to the index, and that is the decade in this window.
+
+Owning SPY from the first session of November through the first session of May, and bills otherwise, compounded at 7.3%. The t-statistic on the monthly gap versus owning SPY the whole time is −2.43. In this window the summer months paid. The rule is in the market about half the time, so part of the gap is cash. It is not a calendar trade for a sleeve whose alternative is the index he already holds.
+
+The price-based "quality" book — above the 200-day average, 63-day volatility at or below that day's median, top five by six-month return — compounded at 10.6%. It lost 2016–2019 by a wide margin (5.2% against 14.8%) and almost tied from 2020 (13.7% against 14.1%). Accounting quality was not used. A current profit margin would have been a look ahead.
+
+## What this round did not test
+
+Russell 1000 membership, historical short interest, accounting quality, and IPO or spinoff dates. No free point-in-time file for those was in hand, and a current fundamental snapshot would look ahead. A basket of today's crypto-linked stocks was written down as a description, not a test, and it was not run. Options were not reopened. The Black-Scholes replay in the section below turned the industry-momentum sleeve from a paper gain into about $520. A live-quote options test over February 2024–November 2026 was already Cole's result going into this round; this file does not re-derive it.
+
+## The least-bad rule, exactly
+
+This is the stricter swing screen. It lost. It is here so the test can be read, not so it can be turned on.
+
+Once a week, after the last close:
+
+1. Start from names in the S&P 500 that day, priced at $15 or more, with 20-day average dollar volume of at least $10 million.
+2. Keep a name only if the close is above the 200-day average, the 50-day is above the 200-day, 14-day RSI is under 68, the 20-session return is under 15%, and the published score is at least 60. The score is 25% the 50/200 spread, 20% six-month return versus SPY, 20% how quiet the last 20 sessions were, 15% ATR compression, 10% the RSI zone, and 10% one-year return versus SPY.
+3. Also require all of: the stock's sector ETF is one of the top two of XLB, XLE, XLF, XLI, XLK, XLP, XLU, XLV, XLY by 126-day return; six-month relative strength is in the 80th percentile or better of members that day; the close is at least 80% of the 252-day high; the 20-day high-low range is at most 25% of the price; today's volume is at least 1.2 times the prior 50-day average.
+4. Rank what remains by the published score. Hold at most five. Split whatever cash is free equally across the new names. Leave a name that is already held at its current size.
+5. Buy the next session's open. Assume 10 bp of slippage and no commission.
+6. The stop is 10% under the entry open and the target is 30% over it, both resting. A gap through the stop fills at the open. A bar that trades both the stop and the target is a stop. If neither has hit after 120 sessions, sell the next open.
+
+Checked on a Sunday, tickets on Monday's open, five names, the $5,000 is the whole sleeve. In the test that book lagged SPY in eight of the eleven years and turned $5,000 into about $15,600 before tax. The same money in SPY became about $21,700.
+
 # The five-name sleeve
 
 He already holds the index. This section is only the active book: $5,000, five names (six for the industry rule), asked to beat SPY on its own compound return. A smaller drawdown was not the test. The rules were written in `research/satellite_preregister.py` before this run. Ten of them were scored. The bar was: higher compound return than SPY out of sample, the same in both 2016–2019 and 2020–2026, a t-statistic on the holding-period excess that clears a 10-test bar of 2.81, enough holds to compute that statistic, and more money after tax than SPY. None cleared it.

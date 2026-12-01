@@ -370,6 +370,81 @@ def _asof_member(intervals: dict[str, list[tuple]], dates: pd.DatetimeIndex, tic
     return out
 
 
+def repair_crossed_prints(open_, high, low, close, adj_o, adj_c, vol) -> int:
+    """Replace bars where a second series is spliced into the symbol.
+
+    Yahoo's daily history for a few reused tickers mixes the real stock with
+    a thin, unrelated print. CBE in 2004-2008 is the clear case: most days
+    are the ~$60 stock with about a million shares, and scattered days are a
+    ~$1 print with a few tens of thousands of shares. A bar is replaced when
+    its adjusted close is more than 4x away from the last good bar and the
+    volume-weighted price of the surrounding two weeks still agrees with
+    that bar. One heavy junk print cannot outvote the liquid days around
+    it. The replacement is a copy of the last good bar, with volume set to
+    zero, so a stop cannot fill on a price the stock did not trade. A split
+    that moves the raw price and leaves the adjusted price still is not
+    touched. A gap the surrounding volume follows, including a delisting,
+    is not touched.
+    """
+    n, m = adj_c.shape
+    repaired = 0
+    for j in range(m):
+        last = -1
+        for t in range(n):
+            px = adj_c[t, j]
+            if not np.isfinite(px) or px <= 0:
+                continue
+            if last < 0:
+                last = t
+                continue
+            base = adj_c[last, j]
+            ratio = px / base if base > 0 else np.nan
+            jumped = np.isfinite(ratio) and (ratio > 4.0 or ratio < 0.25)
+            if not jumped:
+                last = t
+                continue
+            # The bar is a splice when the volume over the next two weeks
+            # still agrees with the prior bar. The vote is forward only, so
+            # a crash that the later volume follows is kept. One heavy junk
+            # print cannot outvote the liquid days that come after it.
+            lo = t
+            hi = min(n, t + 13)
+            pxs = adj_c[lo:hi, j]
+            vs = vol[lo:hi, j]
+            ok = np.isfinite(pxs) & (pxs > 0)
+            med = np.nan
+            if int(ok.sum()) >= 3:
+                vv = np.where(np.isfinite(vs[ok]), np.maximum(vs[ok], 0.0), 0.0)
+                order = np.argsort(pxs[ok])
+                ordered_px = pxs[ok][order]
+                ordered_v = vv[order]
+                total = float(ordered_v.sum())
+                if total <= 0:
+                    med = float(np.median(ordered_px))
+                else:
+                    acc = 0.0
+                    med = float(ordered_px[-1])
+                    for p, v in zip(ordered_px, ordered_v):
+                        acc += float(v)
+                        if acc >= total / 2.0:
+                            med = float(p)
+                            break
+            near_anchor = np.isfinite(med) and base > 0 and 0.5 <= med / base <= 2.0
+            far_from_neighbors = np.isfinite(med) and med > 0 and (px > 4.0 * med or px < med / 4.0)
+            if near_anchor and far_from_neighbors:
+                open_[t, j] = open_[last, j]
+                high[t, j] = high[last, j]
+                low[t, j] = low[last, j]
+                close[t, j] = close[last, j]
+                adj_o[t, j] = adj_o[last, j]
+                adj_c[t, j] = adj_c[last, j]
+                vol[t, j] = 0.0
+                repaired += 1
+                continue
+            last = t
+    return repaired
+
+
 def build_panel(refresh_yahoo: bool = False) -> tuple[Panel, dict]:
     mem = load_membership()
     sectors = load_sectors()
@@ -466,6 +541,18 @@ def build_panel(refresh_yahoo: bool = False) -> tuple[Panel, dict]:
         with np.errstate(divide="ignore", invalid="ignore"):
             f = np.where(raw_c > 0, c / raw_c, np.nan)
         sector_px[sec] = np.where(np.isfinite(c), c, np.nan), np.where(np.isfinite(o * f), o * f, o)
+
+    open_ = np.array(open_, dtype=float, copy=True)
+    high = np.array(high, dtype=float, copy=True)
+    low = np.array(low, dtype=float, copy=True)
+    close = np.array(close, dtype=float, copy=True)
+    adj_o = np.array(adj_o, dtype=float, copy=True)
+    adj_c = np.array(adj_c, dtype=float, copy=True)
+    vol = np.array(vol, dtype=float, copy=True)
+    repaired = repair_crossed_prints(open_, high, low, close, adj_o, adj_c, vol)
+    stats["repaired_bars"] = int(repaired)
+    if repaired:
+        print(f"[px] repaired {repaired} crossed prints", flush=True)
 
     panel = Panel(
         dates, have_tickers, open_, high, low, close, adj_o, adj_c, vol,

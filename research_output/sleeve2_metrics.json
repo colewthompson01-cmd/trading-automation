@@ -1,0 +1,3015 @@
+{
+  "preregister_sha256": "19b499fe3cae9c3cc426b8c97d584c506db39f6af806ea992d8dacf6729e0af0",
+  "coverage": {
+    "membership_rows": 1262,
+    "tickers_considered": 1002,
+    "yahoo_hit": 705,
+    "delisted_file_hit": 298,
+    "removed_names": 737,
+    "removed_with_price": 519,
+    "removed_missing": 218,
+    "repaired_bars": 2185
+  },
+  "critical_t": 2.7343687865331767,
+  "family": [
+    "SWING_PIT",
+    "SWING_PLUS",
+    "SWING_EXIT",
+    "PEAD_STRONG",
+    "LOW_VOL",
+    "HALLOWEEN",
+    "MOM_TREND",
+    "ML_RANK"
+  ],
+  "confirmed": [],
+  "ranking": [
+    {
+      "name": "SWING_PLUS",
+      "oos_cagr": 0.10983412744257404,
+      "spy_cagr": 0.1441705703903966,
+      "excess_t": -0.6036836033168372,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "MOM_TREND",
+      "oos_cagr": 0.1056813596607904,
+      "spy_cagr": 0.1441705703903966,
+      "excess_t": -0.8110861221201967,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "LOW_VOL",
+      "oos_cagr": 0.08804113861607687,
+      "spy_cagr": 0.1441705703903966,
+      "excess_t": -1.4068388623472212,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "SWING_PIT",
+      "oos_cagr": 0.08788636982032938,
+      "spy_cagr": 0.1441705703903966,
+      "excess_t": -0.9964800070840044,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "PEAD_STRONG",
+      "oos_cagr": 0.08049375113996526,
+      "spy_cagr": 0.1441705703903966,
+      "excess_t": -1.0496316968079684,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "HALLOWEEN",
+      "oos_cagr": 0.07264960511872975,
+      "spy_cagr": 0.1441705703903966,
+      "excess_t": -2.430456926755468,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "ML_RANK",
+      "oos_cagr": 0.0687216553480261,
+      "spy_cagr": 0.1441705703903966,
+      "excess_t": -0.925064695758599,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "SWING_EXIT",
+      "oos_cagr": 0.03183183966254455,
+      "spy_cagr": 0.1441705703903966,
+      "excess_t": -1.8453811998074396,
+      "confidence": "none",
+      "confirmed": false
+    }
+  ],
+  "verdicts": {
+    "SWING_PIT": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "OOS CAGR did not beat SPY",
+        "2016-2019 CAGR did not beat SPY",
+        "excess t -0.9964800070840044 on 130 months, bar 2.73",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "SWING_PLUS": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "OOS CAGR did not beat SPY",
+        "2016-2019 CAGR did not beat SPY",
+        "2020-end CAGR did not beat SPY",
+        "excess t -0.6036836033168372 on 130 months, bar 2.73",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "SWING_EXIT": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "OOS CAGR did not beat SPY",
+        "2016-2019 CAGR did not beat SPY",
+        "2020-end CAGR did not beat SPY",
+        "excess t -1.8453811998074396 on 130 months, bar 2.73",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "PEAD_STRONG": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "OOS CAGR did not beat SPY",
+        "2016-2019 CAGR did not beat SPY",
+        "2020-end CAGR did not beat SPY",
+        "excess t -1.0496316968079684 on 130 months, bar 2.73",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "LOW_VOL": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "OOS CAGR did not beat SPY",
+        "2020-end CAGR did not beat SPY",
+        "excess t -1.4068388623472212 on 130 months, bar 2.73",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "HALLOWEEN": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "OOS CAGR did not beat SPY",
+        "2016-2019 CAGR did not beat SPY",
+        "2020-end CAGR did not beat SPY",
+        "excess t -2.430456926755468 on 130 months, bar 2.73",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "MOM_TREND": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "OOS CAGR did not beat SPY",
+        "2016-2019 CAGR did not beat SPY",
+        "2020-end CAGR did not beat SPY",
+        "excess t -0.8110861221201967 on 130 months, bar 2.73",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "ML_RANK": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "OOS CAGR did not beat SPY",
+        "2016-2019 CAGR did not beat SPY",
+        "2020-end CAGR did not beat SPY",
+        "excess t -0.925064695758599 on 130 months, bar 2.73",
+        "after-tax wealth did not beat SPY",
+        "model did not beat the plain swing score out of sample"
+      ]
+    }
+  },
+  "results": {
+    "SWING_PIT": {
+      "IS": {
+        "start": "2004-01-02",
+        "end": "2015-12-31",
+        "cagr": 0.06981932594448259,
+        "spy_cagr": 0.0727521930868198,
+        "end_wealth": 11234.009256095593,
+        "spy_wealth": 11609.029942778498,
+        "max_dd": -0.5565548171669963,
+        "spy_dd": -0.5514595468558625,
+        "excess_t": 0.12964599278640276,
+        "n_periods": 143,
+        "lag": {
+          "periods": 143,
+          "hit_rate": 0.48951048951048953,
+          "lag_rate": 0.5104895104895105,
+          "worst_excess": -0.16194552250864946,
+          "best_excess": 0.17366398136834316,
+          "mean_excess": 0.0005661946931929099
+        },
+        "years": [
+          {
+            "year": 2004,
+            "sleeve": 0.2801659895009547,
+            "spy": 0.08544706264340785,
+            "lagged": false
+          },
+          {
+            "year": 2005,
+            "sleeve": 0.01971879053585246,
+            "spy": 0.04826737622763555,
+            "lagged": true
+          },
+          {
+            "year": 2006,
+            "sleeve": -0.12177037066008178,
+            "spy": 0.15835274930060583,
+            "lagged": true
+          },
+          {
+            "year": 2007,
+            "sleeve": 0.2136123996754553,
+            "spy": 0.05145611013185514,
+            "lagged": false
+          },
+          {
+            "year": 2008,
+            "sleeve": -0.44944025032894486,
+            "spy": -0.3676398223029763,
+            "lagged": true
+          },
+          {
+            "year": 2009,
+            "sleeve": 0.06290295675534341,
+            "spy": 0.26317634874977114,
+            "lagged": true
+          },
+          {
+            "year": 2010,
+            "sleeve": 0.07243085166516061,
+            "spy": 0.1504068928211082,
+            "lagged": true
+          },
+          {
+            "year": 2011,
+            "sleeve": -0.03459133243146073,
+            "spy": 0.018933266758854428,
+            "lagged": true
+          },
+          {
+            "year": 2012,
+            "sleeve": 0.34570636869503324,
+            "spy": 0.1597634826565386,
+            "lagged": false
+          },
+          {
+            "year": 2013,
+            "sleeve": 0.6101644468726042,
+            "spy": 0.3228313255616755,
+            "lagged": false
+          },
+          {
+            "year": 2014,
+            "sleeve": 0.1368922030851003,
+            "spy": 0.1345603926239558,
+            "lagged": false
+          },
+          {
+            "year": 2015,
+            "sleeve": 0.035546751924672604,
+            "spy": 0.01233642809141533,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 287,
+          "win_rate": 0.39372822299651566,
+          "beat_spy_rate": 0.3797909407665505,
+          "avg_ret": 0.01874356357126513,
+          "avg_excess_vs_spy": 0.0014369696787117049,
+          "excess_t": 0.16638826515253044,
+          "avg_hold_days": 71.51219512195122
+        },
+        "avg_names": 4.734856007944389,
+        "time_in_market": 0.9993379675604105,
+        "aftertax_cagr": 0.05122928729030218,
+        "aftertax_wealth": 9103.756178696953,
+        "tax_paid": 1676.182101157909,
+        "aftertax_spy": 10286.210842054903
+      },
+      "OOS": {
+        "start": "2016-01-04",
+        "end": "2026-11-30",
+        "cagr": 0.08788636982032938,
+        "spy_cagr": 0.1441705703903966,
+        "end_wealth": 12528.766798864814,
+        "spy_wealth": 21717.192256302387,
+        "max_dd": -0.34917907378274127,
+        "spy_dd": -0.3369770877421968,
+        "excess_t": -0.9964800070840044,
+        "n_periods": 130,
+        "lag": {
+          "periods": 130,
+          "hit_rate": 0.4846153846153846,
+          "lag_rate": 0.5153846153846153,
+          "worst_excess": -0.15457339163580064,
+          "best_excess": 0.09757660728370054,
+          "mean_excess": -0.0037212881258661015
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.02973341090182724,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.2018003754678448,
+            "spy": 0.2168706289629707,
+            "lagged": true
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.09545621041899921,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.2614640436223259,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.07977668071371857,
+            "spy": 0.18320696780167833,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.08651520310827898,
+            "spy": 0.28713971336183075,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.22878402815180865,
+            "spy": -0.18167280501241356,
+            "lagged": true
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.10824162473870302,
+            "spy": 0.2616528271097529,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.2794916457043706,
+            "spy": 0.24878226494601985,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.20451328133294822,
+            "spy": 0.1771430335151012,
+            "lagged": false
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.13196225620273694,
+            "spy": 0.08316860343033028,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 266,
+          "win_rate": 0.39849624060150374,
+          "beat_spy_rate": 0.3609022556390977,
+          "avg_ret": 0.02408277417845268,
+          "avg_excess_vs_spy": -0.007435857529638228,
+          "excess_t": -0.815366140030303,
+          "avg_hold_days": 70.42105263157895
+        },
+        "avg_names": 4.760481224936202,
+        "time_in_market": 0.998177178271965,
+        "aftertax_cagr": 0.06371618219431885,
+        "aftertax_wealth": 9806.210697244465,
+        "tax_paid": 1963.1001439449199,
+        "aftertax_spy": 18371.85845643505
+      },
+      "OOS_A": {
+        "start": "2016-01-04",
+        "end": "2019-12-31",
+        "cagr": 0.09427479993727728,
+        "spy_cagr": 0.1481042319756518,
+        "end_wealth": 7162.210933818714,
+        "spy_wealth": 8674.379049785173,
+        "max_dd": -0.34917907378274127,
+        "spy_dd": -0.19335607549126932,
+        "excess_t": -0.7508351667375103,
+        "n_periods": 47,
+        "lag": {
+          "periods": 47,
+          "hit_rate": 0.46808510638297873,
+          "lag_rate": 0.5319148936170213,
+          "worst_excess": -0.15457339163580064,
+          "best_excess": 0.08877441894665294,
+          "mean_excess": -0.004311804658861871
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.02973341090182724,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.2018003754678448,
+            "spy": 0.2168706289629707,
+            "lagged": true
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.09545621041899921,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.2614640436223259,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 66,
+          "win_rate": 0.5454545454545454,
+          "beat_spy_rate": 0.3787878787878788,
+          "avg_ret": 0.0326130459728712,
+          "avg_excess_vs_spy": -0.013598086156262824,
+          "excess_t": -0.8881179651940716,
+          "avg_hold_days": 105.92424242424242
+        },
+        "avg_names": 4.8389662027833005,
+        "time_in_market": 0.9950298210735586,
+        "aftertax_cagr": 0.06791281023344653,
+        "aftertax_wealth": 6498.3138388740945,
+        "tax_paid": 611.9873426387151,
+        "aftertax_spy": 7938.784884470169
+      },
+      "OOS_B": {
+        "start": "2020-01-02",
+        "end": "2026-11-30",
+        "cagr": 0.145223880972144,
+        "spy_cagr": 0.1411183236155198,
+        "end_wealth": 12762.107228287166,
+        "spy_wealth": 12449.27972284055,
+        "max_dd": -0.2732928253355428,
+        "spy_dd": -0.3368488199499675,
+        "excess_t": 0.3747874441464702,
+        "n_periods": 82,
+        "lag": {
+          "periods": 82,
+          "hit_rate": 0.5365853658536586,
+          "lag_rate": 0.4634146341463415,
+          "worst_excess": -0.10771480198111583,
+          "best_excess": 0.09748002885952856,
+          "mean_excess": 0.001793596116400659
+        },
+        "years": [
+          {
+            "year": 2020,
+            "sleeve": 0.26300260794710373,
+            "spy": 0.18361125720493554,
+            "lagged": false
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.1700136534406811,
+            "spy": 0.2870427834333702,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.10575765763135514,
+            "spy": -0.18161985171338635,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.15894456898207254,
+            "spy": 0.2615839554626054,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.3104828406983371,
+            "spy": 0.24872826090641587,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.19977367695057624,
+            "spy": 0.17711178595499733,
+            "lagged": false
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.13130839655310877,
+            "spy": 0.08315872294402116,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 201,
+          "win_rate": 0.3781094527363184,
+          "beat_spy_rate": 0.3781094527363184,
+          "avg_ret": 0.030497295009515184,
+          "avg_excess_vs_spy": 0.004294760441311371,
+          "excess_t": 0.37860912133790275,
+          "avg_hold_days": 58.35820895522388
+        },
+        "avg_names": 4.714450201496834,
+        "time_in_market": 0.9988485895221646,
+        "aftertax_cagr": 0.10594392460988522,
+        "aftertax_wealth": 10027.217670201631,
+        "tax_paid": 2053.370597687989,
+        "aftertax_spy": 10958.312630838464
+      }
+    },
+    "SWING_PLUS": {
+      "IS": {
+        "start": "2004-01-02",
+        "end": "2015-12-31",
+        "cagr": -0.01553455225232403,
+        "spy_cagr": 0.0727521930868198,
+        "end_wealth": 4143.935372840742,
+        "spy_wealth": 11609.029942778498,
+        "max_dd": -0.700980809627374,
+        "spy_dd": -0.5514595468558625,
+        "excess_t": -1.3061300753974168,
+        "n_periods": 143,
+        "lag": {
+          "periods": 143,
+          "hit_rate": 0.46853146853146854,
+          "lag_rate": 0.5314685314685315,
+          "worst_excess": -0.2159008446867533,
+          "best_excess": 0.14336764324413176,
+          "mean_excess": -0.005700310933581172
+        },
+        "years": [
+          {
+            "year": 2004,
+            "sleeve": 0.053301759827002027,
+            "spy": 0.08544706264340785,
+            "lagged": true
+          },
+          {
+            "year": 2005,
+            "sleeve": 0.2303406861475834,
+            "spy": 0.04826737622763555,
+            "lagged": false
+          },
+          {
+            "year": 2006,
+            "sleeve": -0.17992052981820172,
+            "spy": 0.15835274930060583,
+            "lagged": true
+          },
+          {
+            "year": 2007,
+            "sleeve": 0.01871960324258337,
+            "spy": 0.05145611013185514,
+            "lagged": true
+          },
+          {
+            "year": 2008,
+            "sleeve": -0.4192814566441133,
+            "spy": -0.3676398223029763,
+            "lagged": true
+          },
+          {
+            "year": 2009,
+            "sleeve": -0.18715220903405683,
+            "spy": 0.26317634874977114,
+            "lagged": true
+          },
+          {
+            "year": 2010,
+            "sleeve": 0.2216948697892991,
+            "spy": 0.1504068928211082,
+            "lagged": false
+          },
+          {
+            "year": 2011,
+            "sleeve": 0.006534471994513291,
+            "spy": 0.018933266758854428,
+            "lagged": true
+          },
+          {
+            "year": 2012,
+            "sleeve": 0.09648588015537829,
+            "spy": 0.1597634826565386,
+            "lagged": true
+          },
+          {
+            "year": 2013,
+            "sleeve": 0.38328010879193797,
+            "spy": 0.3228313255616755,
+            "lagged": false
+          },
+          {
+            "year": 2014,
+            "sleeve": 0.12809318978447348,
+            "spy": 0.1345603926239558,
+            "lagged": true
+          },
+          {
+            "year": 2015,
+            "sleeve": -0.17355277345486364,
+            "spy": 0.01233642809141533,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 161,
+          "win_rate": 0.39751552795031053,
+          "beat_spy_rate": 0.33540372670807456,
+          "avg_ret": 0.007955846314065264,
+          "avg_excess_vs_spy": -0.008858767242954936,
+          "excess_t": -0.9242281843225391,
+          "avg_hold_days": 90.83850931677019
+        },
+        "avg_names": 3.365441906653426,
+        "time_in_market": 0.949685534591195,
+        "aftertax_cagr": -0.018489182907761692,
+        "aftertax_wealth": 3997.1962152834667,
+        "tax_paid": 187.354481000131,
+        "aftertax_spy": 10286.210842054903
+      },
+      "OOS": {
+        "start": "2016-01-04",
+        "end": "2026-11-30",
+        "cagr": 0.10983412744257404,
+        "spy_cagr": 0.1441705703903966,
+        "end_wealth": 15577.686685724155,
+        "spy_wealth": 21717.192256302387,
+        "max_dd": -0.2977748202365412,
+        "spy_dd": -0.3369770877421968,
+        "excess_t": -0.6036836033168372,
+        "n_periods": 130,
+        "lag": {
+          "periods": 130,
+          "hit_rate": 0.46153846153846156,
+          "lag_rate": 0.5384615384615384,
+          "worst_excess": -0.1696585684644576,
+          "best_excess": 0.11864842630551786,
+          "mean_excess": -0.00253329306979994
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.03897648624227257,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.33693829715927137,
+            "spy": 0.2168706289629707,
+            "lagged": false
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.09606722385570776,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.0748281876660084,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.14328365647327357,
+            "spy": 0.18320696780167833,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.23412265335227622,
+            "spy": 0.28713971336183075,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.09917359100036682,
+            "spy": -0.18167280501241356,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.14864576321547762,
+            "spy": 0.2616528271097529,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.24791186972114287,
+            "spy": 0.24878226494601985,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.06582060027532743,
+            "spy": 0.1771430335151012,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.13756940918351224,
+            "spy": 0.08316860343033028,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 195,
+          "win_rate": 0.4358974358974359,
+          "beat_spy_rate": 0.39487179487179486,
+          "avg_ret": 0.035258079691726396,
+          "avg_excess_vs_spy": -0.0021897643821406675,
+          "excess_t": -0.21081695169857773,
+          "avg_hold_days": 89.46153846153847
+        },
+        "avg_names": 4.413780532263945,
+        "time_in_market": 0.998177178271965,
+        "aftertax_cagr": 0.07982806560762601,
+        "aftertax_wealth": 11553.06871876604,
+        "tax_paid": 2676.6055330171143,
+        "aftertax_spy": 18371.85845643505
+      },
+      "OOS_A": {
+        "start": "2016-01-04",
+        "end": "2019-12-31",
+        "cagr": 0.09003231920901045,
+        "spy_cagr": 0.1481042319756518,
+        "end_wealth": 7052.084217608902,
+        "spy_wealth": 8674.379049785173,
+        "max_dd": -0.24032198121313975,
+        "spy_dd": -0.19335607549126932,
+        "excess_t": -0.9968169710777455,
+        "n_periods": 47,
+        "lag": {
+          "periods": 47,
+          "hit_rate": 0.44680851063829785,
+          "lag_rate": 0.5531914893617021,
+          "worst_excess": -0.10390536928648075,
+          "best_excess": 0.08562543693913582,
+          "mean_excess": -0.005667745797696266
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.03897648624227257,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.33693829715927137,
+            "spy": 0.2168706289629707,
+            "lagged": false
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.09606722385570776,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.0748281876660084,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 57,
+          "win_rate": 0.5263157894736842,
+          "beat_spy_rate": 0.43859649122807015,
+          "avg_ret": 0.041147857506786525,
+          "avg_excess_vs_spy": -0.00209769462205469,
+          "excess_t": -0.12894035679683633,
+          "avg_hold_days": 111.15789473684211
+        },
+        "avg_names": 4.370775347912525,
+        "time_in_market": 0.9950298210735586,
+        "aftertax_cagr": 0.06600729744657707,
+        "aftertax_wealth": 6452.183381510965,
+        "tax_paid": 593.1453248425056,
+        "aftertax_spy": 7938.784884470169
+      },
+      "OOS_B": {
+        "start": "2020-01-02",
+        "end": "2026-11-30",
+        "cagr": 0.09698943957150075,
+        "spy_cagr": 0.1411183236155198,
+        "end_wealth": 9479.433729790519,
+        "spy_wealth": 12449.27972284055,
+        "max_dd": -0.3464145539631187,
+        "spy_dd": -0.3368488199499675,
+        "excess_t": -0.40372620887222604,
+        "n_periods": 82,
+        "lag": {
+          "periods": 82,
+          "hit_rate": 0.45121951219512196,
+          "lag_rate": 0.5487804878048781,
+          "worst_excess": -0.17501270654058465,
+          "best_excess": 0.11866578999543209,
+          "mean_excess": -0.0023169830961509708
+        },
+        "years": [
+          {
+            "year": 2020,
+            "sleeve": -0.009203376787183304,
+            "spy": 0.18361125720493554,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.23511708609943338,
+            "spy": 0.2870427834333702,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.09746610196215433,
+            "spy": -0.18161985171338635,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.14890144912975378,
+            "spy": 0.2615839554626054,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.24799605074190745,
+            "spy": 0.24872826090641587,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.06568449061423398,
+            "spy": 0.17711178595499733,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.13750224977031755,
+            "spy": 0.08315872294402116,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 141,
+          "win_rate": 0.40425531914893614,
+          "beat_spy_rate": 0.36879432624113473,
+          "avg_ret": 0.031478982304147564,
+          "avg_excess_vs_spy": -0.003434461481868493,
+          "excess_t": -0.2687167871468848,
+          "avg_hold_days": 76.9645390070922
+        },
+        "avg_names": 4.344847438111687,
+        "time_in_market": 0.9953943580886586,
+        "aftertax_cagr": 0.0676308857226755,
+        "aftertax_wealth": 7859.040710364553,
+        "tax_paid": 1167.7771915573521,
+        "aftertax_spy": 10958.312630838464
+      }
+    },
+    "SWING_EXIT": {
+      "IS": {
+        "start": "2004-01-02",
+        "end": "2015-12-31",
+        "cagr": 0.046193269033178996,
+        "spy_cagr": 0.0727521930868198,
+        "end_wealth": 8594.204308997701,
+        "spy_wealth": 11609.029942778498,
+        "max_dd": -0.5464139382942543,
+        "spy_dd": -0.5514595468558625,
+        "excess_t": -0.17754794092150836,
+        "n_periods": 143,
+        "lag": {
+          "periods": 143,
+          "hit_rate": 0.5104895104895105,
+          "lag_rate": 0.48951048951048953,
+          "worst_excess": -0.21015994454903075,
+          "best_excess": 0.2586395673601676,
+          "mean_excess": -0.0008747116204924003
+        },
+        "years": [
+          {
+            "year": 2004,
+            "sleeve": 0.2494104401990549,
+            "spy": 0.08544706264340785,
+            "lagged": false
+          },
+          {
+            "year": 2005,
+            "sleeve": 0.17395121475041586,
+            "spy": 0.04826737622763555,
+            "lagged": false
+          },
+          {
+            "year": 2006,
+            "sleeve": -0.042836819535585824,
+            "spy": 0.15835274930060583,
+            "lagged": true
+          },
+          {
+            "year": 2007,
+            "sleeve": 0.2203259714785908,
+            "spy": 0.05145611013185514,
+            "lagged": false
+          },
+          {
+            "year": 2008,
+            "sleeve": -0.5200529182387459,
+            "spy": -0.3676398223029763,
+            "lagged": true
+          },
+          {
+            "year": 2009,
+            "sleeve": 0.14382701148594745,
+            "spy": 0.26317634874977114,
+            "lagged": true
+          },
+          {
+            "year": 2010,
+            "sleeve": 0.1872347381747108,
+            "spy": 0.1504068928211082,
+            "lagged": false
+          },
+          {
+            "year": 2011,
+            "sleeve": -0.06272652097163511,
+            "spy": 0.018933266758854428,
+            "lagged": true
+          },
+          {
+            "year": 2012,
+            "sleeve": 0.36792626390834293,
+            "spy": 0.1597634826565386,
+            "lagged": false
+          },
+          {
+            "year": 2013,
+            "sleeve": 0.31585040892374683,
+            "spy": 0.3228313255616755,
+            "lagged": true
+          },
+          {
+            "year": 2014,
+            "sleeve": -0.04848789876242299,
+            "spy": 0.1345603926239558,
+            "lagged": true
+          },
+          {
+            "year": 2015,
+            "sleeve": -0.08159169485214102,
+            "spy": 0.01233642809141533,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 389,
+          "win_rate": 0.2776349614395887,
+          "beat_spy_rate": 0.33676092544987146,
+          "avg_ret": 0.0011909861997206291,
+          "avg_excess_vs_spy": -0.01043995491277467,
+          "excess_t": -1.677767789518119,
+          "avg_hold_days": 51.868894601542415
+        },
+        "avg_names": 4.67659715326051,
+        "time_in_market": 0.9993379675604105,
+        "aftertax_cagr": 0.03041660984868777,
+        "aftertax_wealth": 7162.307427378368,
+        "tax_paid": 1292.1331694377802,
+        "aftertax_spy": 10286.210842054903
+      },
+      "OOS": {
+        "start": "2016-01-04",
+        "end": "2026-11-30",
+        "cagr": 0.03183183966254455,
+        "spy_cagr": 0.1441705703903966,
+        "end_wealth": 7036.771056744231,
+        "spy_wealth": 21717.192256302387,
+        "max_dd": -0.4875818412784194,
+        "spy_dd": -0.3369770877421968,
+        "excess_t": -1.8453811998074396,
+        "n_periods": 130,
+        "lag": {
+          "periods": 130,
+          "hit_rate": 0.4230769230769231,
+          "lag_rate": 0.5769230769230769,
+          "worst_excess": -0.09196584692542953,
+          "best_excess": 0.17426650728361182,
+          "mean_excess": -0.008040985809220512
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": -0.02014108328693609,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.2092173722500259,
+            "spy": 0.2168706289629707,
+            "lagged": true
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.2703861487730972,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.07060752095177492,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.05547670629226564,
+            "spy": 0.18320696780167833,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.08886302808805002,
+            "spy": 0.28713971336183075,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.11052628783785112,
+            "spy": -0.18167280501241356,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.16081035633925533,
+            "spy": 0.2616528271097529,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.13375418610264656,
+            "spy": 0.24878226494601985,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.20968213866506025,
+            "spy": 0.1771430335151012,
+            "lagged": false
+          },
+          {
+            "year": 2026,
+            "sleeve": -0.0789352309415966,
+            "spy": 0.08316860343033028,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 404,
+          "win_rate": 0.2599009900990099,
+          "beat_spy_rate": 0.2698019801980198,
+          "avg_ret": -0.004498634613403191,
+          "avg_excess_vs_spy": -0.02611994858950779,
+          "excess_t": -4.698215043569862,
+          "avg_hold_days": 44.948019801980195
+        },
+        "avg_names": 4.6463725847612105,
+        "time_in_market": 0.998177178271965,
+        "aftertax_cagr": 0.020067982996027522,
+        "aftertax_wealth": 6209.681268668184,
+        "tax_paid": 634.1993230518112,
+        "aftertax_spy": 18371.85845643505
+      },
+      "OOS_A": {
+        "start": "2016-01-04",
+        "end": "2019-12-31",
+        "cagr": -0.015687742295911966,
+        "spy_cagr": 0.1481042319756518,
+        "end_wealth": 4694.364225518413,
+        "spy_wealth": 8674.379049785173,
+        "max_dd": -0.3314883645347213,
+        "spy_dd": -0.19335607549126932,
+        "excess_t": -2.358206084939914,
+        "n_periods": 47,
+        "lag": {
+          "periods": 47,
+          "hit_rate": 0.46808510638297873,
+          "lag_rate": 0.5319148936170213,
+          "worst_excess": -0.08625548422773988,
+          "best_excess": 0.05785470287315331,
+          "mean_excess": -0.013537309175290196
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": -0.02014108328693609,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.2092173722500259,
+            "spy": 0.2168706289629707,
+            "lagged": true
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.2703861487730972,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.07060752095177492,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 125,
+          "win_rate": 0.272,
+          "beat_spy_rate": 0.232,
+          "avg_ret": -0.009874193384779732,
+          "avg_excess_vs_spy": -0.03350519850743752,
+          "excess_t": -4.538510804017323,
+          "avg_hold_days": 53.72
+        },
+        "avg_names": 4.681908548707754,
+        "time_in_market": 0.9950298210735586,
+        "aftertax_cagr": -0.021476579317101563,
+        "aftertax_wealth": 4585.198714658967,
+        "tax_paid": 129.92719676225366,
+        "aftertax_spy": 7938.784884470169
+      },
+      "OOS_B": {
+        "start": "2020-01-02",
+        "end": "2026-11-30",
+        "cagr": 0.07148455664903008,
+        "spy_cagr": 0.1411183236155198,
+        "end_wealth": 8057.173955301318,
+        "spy_wealth": 12449.27972284055,
+        "max_dd": -0.293895606694767,
+        "spy_dd": -0.3368488199499675,
+        "excess_t": -0.5560893532441715,
+        "n_periods": 82,
+        "lag": {
+          "periods": 82,
+          "hit_rate": 0.4024390243902439,
+          "lag_rate": 0.5975609756097561,
+          "worst_excess": -0.09196371405223802,
+          "best_excess": 0.17369183571274172,
+          "mean_excess": -0.0033977079028226775
+        },
+        "years": [
+          {
+            "year": 2020,
+            "sleeve": 0.22439079066794476,
+            "spy": 0.18361125720493554,
+            "lagged": false
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.07242231763528051,
+            "spy": 0.2870427834333702,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.10844188933944354,
+            "spy": -0.18161985171338635,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.1615510793784487,
+            "spy": 0.2615839554626054,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.13518186258349196,
+            "spy": 0.24872826090641587,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.209771435866962,
+            "spy": 0.17711178595499733,
+            "lagged": false
+          },
+          {
+            "year": 2026,
+            "sleeve": -0.07903639955900066,
+            "spy": 0.08315872294402116,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 285,
+          "win_rate": 0.2631578947368421,
+          "beat_spy_rate": 0.2912280701754386,
+          "avg_ret": -0.0015026563485857573,
+          "avg_excess_vs_spy": -0.021828878197752158,
+          "excess_t": -3.0369233421343482,
+          "avg_hold_days": 40.04210526315789
+        },
+        "avg_names": 4.618883131836499,
+        "time_in_market": 0.9988485895221646,
+        "aftertax_cagr": 0.051464091633874,
+        "aftertax_wealth": 7072.564781858213,
+        "tax_paid": 1004.0598523720594,
+        "aftertax_spy": 10958.312630838464
+      }
+    },
+    "PEAD_STRONG": {
+      "IS": {
+        "start": "2004-01-02",
+        "end": "2015-12-31",
+        "cagr": 0.07340113825464534,
+        "spy_cagr": 0.0727521930868198,
+        "end_wealth": 11693.544651807184,
+        "spy_wealth": 11609.029942778498,
+        "max_dd": -0.43899104368009767,
+        "spy_dd": -0.5514595468558625,
+        "excess_t": 0.3444366344285734,
+        "n_periods": 143,
+        "lag": {
+          "periods": 143,
+          "hit_rate": 0.48951048951048953,
+          "lag_rate": 0.5104895104895105,
+          "worst_excess": -0.0813052295190625,
+          "best_excess": 0.16037340807423195,
+          "mean_excess": 0.0009927810841390428
+        },
+        "years": [
+          {
+            "year": 2004,
+            "sleeve": 0.3589683854007535,
+            "spy": 0.08544706264340785,
+            "lagged": false
+          },
+          {
+            "year": 2005,
+            "sleeve": 0.004000537185603115,
+            "spy": 0.04826737622763555,
+            "lagged": true
+          },
+          {
+            "year": 2006,
+            "sleeve": 0.3424473764162459,
+            "spy": 0.15835274930060583,
+            "lagged": false
+          },
+          {
+            "year": 2007,
+            "sleeve": 0.06714060781610187,
+            "spy": 0.05145611013185514,
+            "lagged": false
+          },
+          {
+            "year": 2008,
+            "sleeve": -0.20955682930296615,
+            "spy": -0.3676398223029763,
+            "lagged": false
+          },
+          {
+            "year": 2009,
+            "sleeve": 0.0690755250768833,
+            "spy": 0.26317634874977114,
+            "lagged": true
+          },
+          {
+            "year": 2010,
+            "sleeve": 0.11474317527574485,
+            "spy": 0.1504068928211082,
+            "lagged": true
+          },
+          {
+            "year": 2011,
+            "sleeve": -0.09591157462671918,
+            "spy": 0.018933266758854428,
+            "lagged": true
+          },
+          {
+            "year": 2012,
+            "sleeve": 0.10046508200796334,
+            "spy": 0.1597634826565386,
+            "lagged": true
+          },
+          {
+            "year": 2013,
+            "sleeve": 0.2984103707536876,
+            "spy": 0.3228313255616755,
+            "lagged": true
+          },
+          {
+            "year": 2014,
+            "sleeve": 0.00821660774288513,
+            "spy": 0.1345603926239558,
+            "lagged": true
+          },
+          {
+            "year": 2015,
+            "sleeve": 0.03196391622050876,
+            "spy": 0.01233642809141533,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 706,
+          "win_rate": 0.5694050991501416,
+          "beat_spy_rate": 0.4730878186968839,
+          "avg_ret": 0.002852586025019704,
+          "avg_excess_vs_spy": -0.0012170417073282338,
+          "excess_t": -0.8236996245919926,
+          "avg_hold_days": 21.6685552407932
+        },
+        "avg_names": 3.4985104270109235,
+        "time_in_market": 0.9367759020191989,
+        "aftertax_cagr": 0.05297593896655384,
+        "aftertax_wealth": 9286.853978918592,
+        "tax_paid": 1750.968526600567,
+        "aftertax_spy": 10286.210842054903
+      },
+      "OOS": {
+        "start": "2016-01-04",
+        "end": "2026-11-30",
+        "cagr": 0.08049375113996526,
+        "spy_cagr": 0.1441705703903966,
+        "end_wealth": 11630.972451474547,
+        "spy_wealth": 21717.192256302387,
+        "max_dd": -0.4221521411466952,
+        "spy_dd": -0.3369770877421968,
+        "excess_t": -1.0496316968079684,
+        "n_periods": 130,
+        "lag": {
+          "periods": 130,
+          "hit_rate": 0.4153846153846154,
+          "lag_rate": 0.5846153846153846,
+          "worst_excess": -0.10419309033699087,
+          "best_excess": 0.12454774467920915,
+          "mean_excess": -0.0037223520239079606
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.026926334318407186,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.31318983016494295,
+            "spy": 0.2168706289629707,
+            "lagged": false
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.13665741187264469,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.2913372431431065,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.07433827792995351,
+            "spy": 0.18320696780167833,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.20595160925287814,
+            "spy": 0.28713971336183075,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": 0.008452768205077899,
+            "spy": -0.18167280501241356,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.06541422707914091,
+            "spy": 0.2616528271097529,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.058430457633201316,
+            "spy": 0.24878226494601985,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.2329962576181519,
+            "spy": 0.1771430335151012,
+            "lagged": false
+          },
+          {
+            "year": 2026,
+            "sleeve": -0.07177725375975541,
+            "spy": 0.08316860343033028,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 746,
+          "win_rate": 0.564343163538874,
+          "beat_spy_rate": 0.45576407506702415,
+          "avg_ret": 0.006051313811528001,
+          "avg_excess_vs_spy": -0.0032339375816740185,
+          "excess_t": -1.8535460711211889,
+          "avg_hold_days": 21.652815013404826
+        },
+        "avg_names": 4.049216186656945,
+        "time_in_market": 0.986511119212541,
+        "aftertax_cagr": 0.055302746993306284,
+        "aftertax_wealth": 8992.773552395582,
+        "tax_paid": 1975.2692780211182,
+        "aftertax_spy": 18371.85845643505
+      },
+      "OOS_A": {
+        "start": "2016-01-04",
+        "end": "2019-12-31",
+        "cagr": 0.08399451537542424,
+        "spy_cagr": 0.1481042319756518,
+        "end_wealth": 6897.548262482138,
+        "spy_wealth": 8674.379049785173,
+        "max_dd": -0.24394746624081576,
+        "spy_dd": -0.19335607549126932,
+        "excess_t": -0.7834054792269352,
+        "n_periods": 47,
+        "lag": {
+          "periods": 47,
+          "hit_rate": 0.425531914893617,
+          "lag_rate": 0.574468085106383,
+          "worst_excess": -0.06345826090780038,
+          "best_excess": 0.07586684571529123,
+          "mean_excess": -0.0035124494101384245
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.026926334318407186,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.31318983016494295,
+            "spy": 0.2168706289629707,
+            "lagged": false
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.13665741187264469,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.2913372431431065,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 262,
+          "win_rate": 0.5877862595419847,
+          "beat_spy_rate": 0.44274809160305345,
+          "avg_ret": 0.006300963970565068,
+          "avg_excess_vs_spy": -0.0034203132915115184,
+          "excess_t": -1.4625255703861908,
+          "avg_hold_days": 21.595419847328245
+        },
+        "avg_names": 3.905566600397614,
+        "time_in_market": 0.9781312127236581,
+        "aftertax_cagr": 0.06010565524269751,
+        "aftertax_wealth": 6310.866609969285,
+        "tax_paid": 535.4243899874571,
+        "aftertax_spy": 7938.784884470169
+      },
+      "OOS_B": {
+        "start": "2020-01-02",
+        "end": "2026-11-30",
+        "cagr": 0.07781443382307018,
+        "spy_cagr": 0.1411183236155198,
+        "end_wealth": 8391.892780361186,
+        "spy_wealth": 12449.27972284055,
+        "max_dd": -0.41945876459022036,
+        "spy_dd": -0.3368488199499675,
+        "excess_t": -0.7002038282911178,
+        "n_periods": 82,
+        "lag": {
+          "periods": 82,
+          "hit_rate": 0.4146341463414634,
+          "lag_rate": 0.5853658536585366,
+          "worst_excess": -0.10419363510020718,
+          "best_excess": 0.12458995814161522,
+          "mean_excess": -0.003507888876428454
+        },
+        "years": [
+          {
+            "year": 2020,
+            "sleeve": 0.1090586413063439,
+            "spy": 0.18361125720493554,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.20595160925287836,
+            "spy": 0.2870427834333702,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": 0.008452768205077232,
+            "spy": -0.18161985171338635,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.06541422707914091,
+            "spy": 0.2615839554626054,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.05843045763320065,
+            "spy": 0.24872826090641587,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.23299625761815124,
+            "spy": 0.17711178595499733,
+            "lagged": false
+          },
+          {
+            "year": 2026,
+            "sleeve": -0.07177725375975597,
+            "spy": 0.08315872294402116,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 484,
+          "win_rate": 0.5516528925619835,
+          "beat_spy_rate": 0.4628099173553719,
+          "avg_ret": 0.005934065329424449,
+          "avg_excess_vs_spy": -0.0030045223325339326,
+          "excess_t": -1.266901332288222,
+          "avg_hold_days": 21.58884297520661
+        },
+        "avg_names": 4.132412204951065,
+        "time_in_market": 0.9913644214162349,
+        "aftertax_cagr": 0.05197365382054353,
+        "aftertax_wealth": 7096.284024864619,
+        "tax_paid": 1128.0123254459922,
+        "aftertax_spy": 10958.312630838464
+      }
+    },
+    "LOW_VOL": {
+      "IS": {
+        "start": "2004-01-02",
+        "end": "2015-12-31",
+        "cagr": 0.06862735585800617,
+        "spy_cagr": 0.0727521930868198,
+        "end_wealth": 11084.793587680573,
+        "spy_wealth": 11609.029942778498,
+        "max_dd": -0.3573388051719021,
+        "spy_dd": -0.5514595468558625,
+        "excess_t": -0.21315055645787886,
+        "n_periods": 143,
+        "lag": {
+          "periods": 143,
+          "hit_rate": 0.4755244755244755,
+          "lag_rate": 0.5244755244755245,
+          "worst_excess": -0.13021736504814352,
+          "best_excess": 0.09780886078265394,
+          "mean_excess": -0.0006397475770656391
+        },
+        "years": [
+          {
+            "year": 2004,
+            "sleeve": 0.0683749760490533,
+            "spy": 0.08544706264340785,
+            "lagged": true
+          },
+          {
+            "year": 2005,
+            "sleeve": -0.039361676507104204,
+            "spy": 0.04826737622763555,
+            "lagged": true
+          },
+          {
+            "year": 2006,
+            "sleeve": 0.12980963279311442,
+            "spy": 0.15835274930060583,
+            "lagged": true
+          },
+          {
+            "year": 2007,
+            "sleeve": 0.009416645842526217,
+            "spy": 0.05145611013185514,
+            "lagged": true
+          },
+          {
+            "year": 2008,
+            "sleeve": -0.1868991065323019,
+            "spy": -0.3676398223029763,
+            "lagged": false
+          },
+          {
+            "year": 2009,
+            "sleeve": 0.049509545968643875,
+            "spy": 0.26317634874977114,
+            "lagged": true
+          },
+          {
+            "year": 2010,
+            "sleeve": 0.06902252427220934,
+            "spy": 0.1504068928211082,
+            "lagged": true
+          },
+          {
+            "year": 2011,
+            "sleeve": 0.16928390059204546,
+            "spy": 0.018933266758854428,
+            "lagged": false
+          },
+          {
+            "year": 2012,
+            "sleeve": 0.06059557057104237,
+            "spy": 0.1597634826565386,
+            "lagged": true
+          },
+          {
+            "year": 2013,
+            "sleeve": 0.2615682019649266,
+            "spy": 0.3228313255616755,
+            "lagged": true
+          },
+          {
+            "year": 2014,
+            "sleeve": 0.21129336245546515,
+            "spy": 0.1345603926239558,
+            "lagged": false
+          },
+          {
+            "year": 2015,
+            "sleeve": 0.10090685721069659,
+            "spy": 0.01233642809141533,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 291,
+          "win_rate": 0.6013745704467354,
+          "beat_spy_rate": 0.4570446735395189,
+          "avg_ret": 0.014345619426798161,
+          "avg_excess_vs_spy": -0.002807208044927989,
+          "excess_t": -0.6364815248842298,
+          "avg_hold_days": 73.01030927835052
+        },
+        "avg_names": 4.90632240979808,
+        "time_in_market": 1.0,
+        "aftertax_cagr": 0.049990864826313874,
+        "aftertax_wealth": 8975.946310295243,
+        "tax_paid": 1578.12298064593,
+        "aftertax_spy": 10286.210842054903
+      },
+      "OOS": {
+        "start": "2016-01-04",
+        "end": "2026-11-30",
+        "cagr": 0.08804113861607687,
+        "spy_cagr": 0.1441705703903966,
+        "end_wealth": 12548.217456224676,
+        "spy_wealth": 21717.192256302387,
+        "max_dd": -0.16935518823345697,
+        "spy_dd": -0.3369770877421968,
+        "excess_t": -1.4068388623472212,
+        "n_periods": 130,
+        "lag": {
+          "periods": 130,
+          "hit_rate": 0.43846153846153846,
+          "lag_rate": 0.5615384615384615,
+          "worst_excess": -0.10551298311542201,
+          "best_excess": 0.11048590392683555,
+          "mean_excess": -0.004933205101892876
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.10422598007036377,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.10019937714624283,
+            "spy": 0.2168706289629707,
+            "lagged": true
+          },
+          {
+            "year": 2018,
+            "sleeve": 0.1469332442376483,
+            "spy": -0.04564248822383543,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.2856095708047155,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.07105155663275076,
+            "spy": 0.18320696780167833,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.08877044846713411,
+            "spy": 0.28713971336183075,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.010671621162089084,
+            "spy": -0.18167280501241356,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": -0.03990297369124385,
+            "spy": 0.2616528271097529,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.2144328730925087,
+            "spy": 0.24878226494601985,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": -0.01415586267642066,
+            "spy": 0.1771430335151012,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.053785107197528825,
+            "spy": 0.08316860343033028,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 307,
+          "win_rate": 0.5798045602605864,
+          "beat_spy_rate": 0.4755700325732899,
+          "avg_ret": 0.01547830510759429,
+          "avg_excess_vs_spy": -0.010757372606219616,
+          "excess_t": -2.6099656275983985,
+          "avg_hold_days": 62.45928338762215
+        },
+        "avg_names": 4.907036091870215,
+        "time_in_market": 1.0,
+        "aftertax_cagr": 0.06264669045084625,
+        "aftertax_wealth": 9699.228490388969,
+        "tax_paid": 1989.3248163912128,
+        "aftertax_spy": 18371.85845643505
+      },
+      "OOS_A": {
+        "start": "2016-01-04",
+        "end": "2019-12-31",
+        "cagr": 0.1580931628900899,
+        "spy_cagr": 0.1481042319756518,
+        "end_wealth": 8979.370969932304,
+        "spy_wealth": 8674.379049785173,
+        "max_dd": -0.09490940954366167,
+        "spy_dd": -0.19335607549126932,
+        "excess_t": -0.059163044273667,
+        "n_periods": 47,
+        "lag": {
+          "periods": 47,
+          "hit_rate": 0.425531914893617,
+          "lag_rate": 0.574468085106383,
+          "worst_excess": -0.046177237499756885,
+          "best_excess": 0.07043579203164563,
+          "mean_excess": -0.00023809418498826069
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.10422598007036377,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.10019937714624283,
+            "spy": 0.2168706289629707,
+            "lagged": true
+          },
+          {
+            "year": 2018,
+            "sleeve": 0.1469332442376483,
+            "spy": -0.04564248822383543,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.2856095708047155,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 106,
+          "win_rate": 0.7169811320754716,
+          "beat_spy_rate": 0.5660377358490566,
+          "avg_ret": 0.02619848150378232,
+          "avg_excess_vs_spy": 0.002121172748952326,
+          "excess_t": 0.3983568966581885,
+          "avg_hold_days": 64.24528301886792
+        },
+        "avg_names": 4.8389662027833005,
+        "time_in_market": 1.0,
+        "aftertax_cagr": 0.1125096721973331,
+        "aftertax_wealth": 7650.293457462677,
+        "tax_paid": 1082.5142291044726,
+        "aftertax_spy": 7938.784884470169
+      },
+      "OOS_B": {
+        "start": "2020-01-02",
+        "end": "2026-11-30",
+        "cagr": 0.04946859888206445,
+        "spy_cagr": 0.1411183236155198,
+        "end_wealth": 6980.329555711161,
+        "spy_wealth": 12449.27972284055,
+        "max_dd": -0.16935521012612953,
+        "spy_dd": -0.3368488199499675,
+        "excess_t": -1.489893741052508,
+        "n_periods": 82,
+        "lag": {
+          "periods": 82,
+          "hit_rate": 0.45121951219512196,
+          "lag_rate": 0.5487804878048781,
+          "worst_excess": -0.10549357381239799,
+          "best_excess": 0.11043163938833023,
+          "mean_excess": -0.007525638857504926
+        },
+        "years": [
+          {
+            "year": 2020,
+            "sleeve": 0.08533074606843982,
+            "spy": 0.18361125720493554,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.08877044846713367,
+            "spy": 0.2870427834333702,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.010671621162088973,
+            "spy": -0.18161985171338635,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": -0.039902973691243404,
+            "spy": 0.2615839554626054,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.2144328730925078,
+            "spy": 0.24872826090641587,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": -0.014155862676421216,
+            "spy": 0.17711178595499733,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.05378510719752927,
+            "spy": 0.08315872294402116,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 198,
+          "win_rate": 0.5,
+          "beat_spy_rate": 0.43434343434343436,
+          "avg_ret": 0.008964549830341107,
+          "avg_excess_vs_spy": -0.01725016954713578,
+          "excess_t": -3.056257955637074,
+          "avg_hold_days": 61.196969696969695
+        },
+        "avg_names": 4.946459412780657,
+        "time_in_market": 1.0,
+        "aftertax_cagr": 0.03463761392953035,
+        "aftertax_wealth": 6326.475950677336,
+        "tax_paid": 587.4075305739929,
+        "aftertax_spy": 10958.312630838464
+      }
+    },
+    "HALLOWEEN": {
+      "IS": {
+        "start": "2004-01-02",
+        "end": "2015-12-31",
+        "cagr": 0.06793894521964106,
+        "spy_cagr": 0.0727521930868198,
+        "end_wealth": 10999.445357907935,
+        "spy_wealth": 11609.029942778498,
+        "max_dd": -0.3480106277095274,
+        "spy_dd": -0.5514595468558625,
+        "excess_t": -0.33501948834840445,
+        "n_periods": 143,
+        "lag": {
+          "periods": 143,
+          "hit_rate": 0.3916083916083916,
+          "lag_rate": 0.5874125874125874,
+          "worst_excess": -0.10902918566328013,
+          "best_excess": 0.16559308433410502,
+          "mean_excess": -0.0008959732483455676
+        },
+        "years": [
+          {
+            "year": 2004,
+            "sleeve": 0.06351115573412458,
+            "spy": 0.08544706264340785,
+            "lagged": true
+          },
+          {
+            "year": 2005,
+            "sleeve": 0.017223726139997897,
+            "spy": 0.04826737622763555,
+            "lagged": true
+          },
+          {
+            "year": 2006,
+            "sleeve": 0.11934932434459022,
+            "spy": 0.15835274930060583,
+            "lagged": true
+          },
+          {
+            "year": 2007,
+            "sleeve": 0.03136648324331004,
+            "spy": 0.05145611013185514,
+            "lagged": true
+          },
+          {
+            "year": 2008,
+            "sleeve": -0.09952233357110452,
+            "spy": -0.3676398223029763,
+            "lagged": false
+          },
+          {
+            "year": 2009,
+            "sleeve": 0.050525602596541264,
+            "spy": 0.26317634874977114,
+            "lagged": true
+          },
+          {
+            "year": 2010,
+            "sleeve": 0.14239973872159628,
+            "spy": 0.1504068928211082,
+            "lagged": true
+          },
+          {
+            "year": 2011,
+            "sleeve": 0.1327842200617131,
+            "spy": 0.018933266758854428,
+            "lagged": false
+          },
+          {
+            "year": 2012,
+            "sleeve": 0.13287658056923846,
+            "spy": 0.1597634826565386,
+            "lagged": true
+          },
+          {
+            "year": 2013,
+            "sleeve": 0.18530314274022053,
+            "spy": 0.3228313255616755,
+            "lagged": true
+          },
+          {
+            "year": 2014,
+            "sleeve": 0.04755209575581287,
+            "spy": 0.1345603926239558,
+            "lagged": true
+          },
+          {
+            "year": 2015,
+            "sleeve": 0.007325738600717058,
+            "spy": 0.01233642809141533,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 12,
+          "win_rate": 0.75,
+          "beat_spy_rate": 0.3333333333333333,
+          "avg_ret": 0.06567603919988203,
+          "avg_excess_vs_spy": -0.0049267582896333805,
+          "excess_t": -1.4197399030968538,
+          "avg_hold_days": 176.16666666666666
+        },
+        "avg_names": 0.49122807017543857,
+        "time_in_market": 0.49122807017543857,
+        "aftertax_cagr": 0.048787272329999576,
+        "aftertax_wealth": 8853.3090690259,
+        "tax_paid": 1573.8868028415563,
+        "aftertax_spy": 10286.210842054903
+      },
+      "OOS": {
+        "start": "2016-01-04",
+        "end": "2026-11-30",
+        "cagr": 0.07264960511872975,
+        "spy_cagr": 0.1441705703903966,
+        "end_wealth": 10742.587053034827,
+        "spy_wealth": 21717.192256302387,
+        "max_dd": -0.33686817456849105,
+        "spy_dd": -0.3369770877421968,
+        "excess_t": -2.430456926755468,
+        "n_periods": 130,
+        "lag": {
+          "periods": 130,
+          "hit_rate": 0.3,
+          "lag_rate": 0.676923076923077,
+          "worst_excess": -0.0903490176536701,
+          "best_excess": 0.09495274407270204,
+          "mean_excess": -0.005818401022775394
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.1349631584387918,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.12012113252491807,
+            "spy": 0.2168706289629707,
+            "lagged": true
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.07176973301153977,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.26879910528357875,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.01425602121343772,
+            "spy": 0.18320696780167833,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.16523679262420377,
+            "spy": 0.28713971336183075,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.1329732664510731,
+            "spy": -0.18167280501241356,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.274430290047049,
+            "spy": 0.2616528271097529,
+            "lagged": false
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.1167275408297328,
+            "spy": 0.24878226494601985,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": -0.023510666265107116,
+            "spy": 0.1771430335151012,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.04295324661048139,
+            "spy": 0.08316860343033028,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 11,
+          "win_rate": 0.7272727272727273,
+          "beat_spy_rate": 0.45454545454545453,
+          "avg_ret": 0.0678168993280559,
+          "avg_excess_vs_spy": 0.0003087851704723419,
+          "excess_t": 0.09759740031548648,
+          "avg_hold_days": 175.54545454545453
+        },
+        "avg_names": 0.4866934013853445,
+        "time_in_market": 0.4866934013853445,
+        "aftertax_cagr": 0.05250361649450719,
+        "aftertax_wealth": 8736.051970365847,
+        "tax_paid": 1525.9930583184441,
+        "aftertax_spy": 18371.85845643505
+      },
+      "OOS_A": {
+        "start": "2016-01-04",
+        "end": "2019-12-31",
+        "cagr": 0.09697641777384192,
+        "spy_cagr": 0.1481042319756518,
+        "end_wealth": 7233.008131632655,
+        "spy_wealth": 8674.379049785173,
+        "max_dd": -0.18941537967360367,
+        "spy_dd": -0.19335607549126932,
+        "excess_t": -1.3207040133065213,
+        "n_periods": 47,
+        "lag": {
+          "periods": 47,
+          "hit_rate": 0.1702127659574468,
+          "lag_rate": 0.7659574468085106,
+          "worst_excess": -0.06781592011203075,
+          "best_excess": 0.07108944347718038,
+          "mean_excess": -0.004105403169508206
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.1349631584387918,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.12012113252491807,
+            "spy": 0.2168706289629707,
+            "lagged": true
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.07176973301153977,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.26879910528357875,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 4,
+          "win_rate": 1.0,
+          "beat_spy_rate": 0.25,
+          "avg_ret": 0.07429609554856169,
+          "avg_excess_vs_spy": -0.000457290166540579,
+          "excess_t": -0.0712806957411821,
+          "avg_hold_days": 165.5
+        },
+        "avg_names": 0.48807157057654077,
+        "time_in_market": 0.48807157057654077,
+        "aftertax_cagr": 0.06935853777917655,
+        "aftertax_wealth": 6533.4779191634425,
+        "tax_paid": 626.3501359963342,
+        "aftertax_spy": 7938.784884470169
+      },
+      "OOS_B": {
+        "start": "2020-01-02",
+        "end": "2026-11-30",
+        "cagr": 0.05810112151201774,
+        "spy_cagr": 0.1411183236155198,
+        "end_wealth": 7386.879382665849,
+        "spy_wealth": 12449.27972284055,
+        "max_dd": -0.3368488199499675,
+        "spy_dd": -0.3368488199499675,
+        "excess_t": -2.045047244984836,
+        "n_periods": 82,
+        "lag": {
+          "periods": 82,
+          "hit_rate": 0.34146341463414637,
+          "lag_rate": 0.6219512195121951,
+          "worst_excess": -0.09031926676647672,
+          "best_excess": 0.09492277440170871,
+          "mean_excess": -0.006867849605400962
+        },
+        "years": [
+          {
+            "year": 2020,
+            "sleeve": 0.014671618942328601,
+            "spy": 0.18361125720493554,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.16523679262420377,
+            "spy": 0.2870427834333702,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.13297326645107332,
+            "spy": -0.18161985171338635,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.2744302900470499,
+            "spy": 0.2615839554626054,
+            "lagged": false
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.11672754082973258,
+            "spy": 0.24872826090641587,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": -0.023510666265107116,
+            "spy": 0.17711178595499733,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.042953246610482276,
+            "spy": 0.08315872294402116,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 7,
+          "win_rate": 0.5714285714285714,
+          "beat_spy_rate": 0.5714285714285714,
+          "avg_ret": 0.055717085373440736,
+          "avg_excess_vs_spy": 0.0006545263366298624,
+          "excess_t": 0.17470328375374106,
+          "avg_hold_days": 172.42857142857142
+        },
+        "avg_names": 0.485895221646517,
+        "time_in_market": 0.485895221646517,
+        "aftertax_cagr": 0.042010990233392276,
+        "aftertax_wealth": 6644.672620822567,
+        "tax_paid": 671.7676901951294,
+        "aftertax_spy": 10958.312630838464
+      }
+    },
+    "MOM_TREND": {
+      "IS": {
+        "start": "2004-01-02",
+        "end": "2015-12-31",
+        "cagr": 0.06694094130076111,
+        "spy_cagr": 0.0727521930868198,
+        "end_wealth": 10876.78343554607,
+        "spy_wealth": 11609.029942778498,
+        "max_dd": -0.480758357960427,
+        "spy_dd": -0.5514595468558625,
+        "excess_t": -0.25160222550158556,
+        "n_periods": 143,
+        "lag": {
+          "periods": 143,
+          "hit_rate": 0.48951048951048953,
+          "lag_rate": 0.5104895104895105,
+          "worst_excess": -0.1046943360089122,
+          "best_excess": 0.06530228193511589,
+          "mean_excess": -0.0006735187013792996
+        },
+        "years": [
+          {
+            "year": 2004,
+            "sleeve": 0.03331537402133522,
+            "spy": 0.08544706264340785,
+            "lagged": true
+          },
+          {
+            "year": 2005,
+            "sleeve": 0.04361536996035542,
+            "spy": 0.04826737622763555,
+            "lagged": true
+          },
+          {
+            "year": 2006,
+            "sleeve": 0.08373216318149335,
+            "spy": 0.15835274930060583,
+            "lagged": true
+          },
+          {
+            "year": 2007,
+            "sleeve": 0.14635648717963368,
+            "spy": 0.05145611013185514,
+            "lagged": false
+          },
+          {
+            "year": 2008,
+            "sleeve": -0.28872882520369214,
+            "spy": -0.3676398223029763,
+            "lagged": false
+          },
+          {
+            "year": 2009,
+            "sleeve": -0.09542395142774507,
+            "spy": 0.26317634874977114,
+            "lagged": true
+          },
+          {
+            "year": 2010,
+            "sleeve": 0.06078643856706334,
+            "spy": 0.1504068928211082,
+            "lagged": true
+          },
+          {
+            "year": 2011,
+            "sleeve": 0.13624801502577233,
+            "spy": 0.018933266758854428,
+            "lagged": false
+          },
+          {
+            "year": 2012,
+            "sleeve": 0.2011276150974468,
+            "spy": 0.1597634826565386,
+            "lagged": false
+          },
+          {
+            "year": 2013,
+            "sleeve": 0.30317529131546084,
+            "spy": 0.3228313255616755,
+            "lagged": true
+          },
+          {
+            "year": 2014,
+            "sleeve": 0.13619905992864156,
+            "spy": 0.1345603926239558,
+            "lagged": false
+          },
+          {
+            "year": 2015,
+            "sleeve": 0.1304250936219682,
+            "spy": 0.01233642809141533,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 464,
+          "win_rate": 0.5237068965517241,
+          "beat_spy_rate": 0.4418103448275862,
+          "avg_ret": 0.00901225126980806,
+          "avg_excess_vs_spy": 0.00032103358228500984,
+          "excess_t": 0.08993547669802189,
+          "avg_hold_days": 45.81681034482759
+        },
+        "avg_names": 4.926514399205561,
+        "time_in_market": 0.992717643164515,
+        "aftertax_cagr": 0.048333121898934905,
+        "aftertax_wealth": 8807.43498325895,
+        "tax_paid": 1555.1495002043607,
+        "aftertax_spy": 10286.210842054903
+      },
+      "OOS": {
+        "start": "2016-01-04",
+        "end": "2026-11-30",
+        "cagr": 0.1056813596607904,
+        "spy_cagr": 0.1441705703903966,
+        "end_wealth": 14953.708199162043,
+        "spy_wealth": 21717.192256302387,
+        "max_dd": -0.35338896017663624,
+        "spy_dd": -0.3369770877421968,
+        "excess_t": -0.8110861221201967,
+        "n_periods": 130,
+        "lag": {
+          "periods": 130,
+          "hit_rate": 0.4461538461538462,
+          "lag_rate": 0.5538461538461539,
+          "worst_excess": -0.1287993620593415,
+          "best_excess": 0.12954868386947815,
+          "mean_excess": -0.0031644761886931326
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": -0.013224852907513074,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.24993905244136183,
+            "spy": 0.2168706289629707,
+            "lagged": false
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.09062172412102276,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.06497161436871468,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.04753924916812058,
+            "spy": 0.18320696780167833,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.41255504973467927,
+            "spy": 0.28713971336183075,
+            "lagged": false
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.027204495443576504,
+            "spy": -0.18167280501241356,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.06699874665919503,
+            "spy": 0.2616528271097529,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.2681295221852926,
+            "spy": 0.24878226494601985,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.1221710170105017,
+            "spy": 0.1771430335151012,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.11852788774880163,
+            "spy": 0.08316860343033028,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 419,
+          "win_rate": 0.5560859188544153,
+          "beat_spy_rate": 0.41766109785202865,
+          "avg_ret": 0.014569344475588084,
+          "avg_excess_vs_spy": -0.004602996454622167,
+          "excess_t": -1.1396578708022618,
+          "avg_hold_days": 46.79236276849642
+        },
+        "avg_names": 4.982500911410864,
+        "time_in_market": 1.0,
+        "aftertax_cagr": 0.0765012336465174,
+        "aftertax_wealth": 11170.792430415697,
+        "tax_paid": 2520.4645138317665,
+        "aftertax_spy": 18371.85845643505
+      },
+      "OOS_A": {
+        "start": "2016-01-04",
+        "end": "2019-12-31",
+        "cagr": 0.051833879816046924,
+        "spy_cagr": 0.1481042319756518,
+        "end_wealth": 6116.715398568249,
+        "spy_wealth": 8674.379049785173,
+        "max_dd": -0.21242806209180498,
+        "spy_dd": -0.19335607549126932,
+        "excess_t": -1.615937139625206,
+        "n_periods": 47,
+        "lag": {
+          "periods": 47,
+          "hit_rate": 0.3617021276595745,
+          "lag_rate": 0.6382978723404256,
+          "worst_excess": -0.08905573911019826,
+          "best_excess": 0.0942552915875059,
+          "mean_excess": -0.008458478493376777
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": -0.013224852907513074,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.24993905244136183,
+            "spy": 0.2168706289629707,
+            "lagged": false
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.09062172412102276,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.06497161436871468,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 159,
+          "win_rate": 0.5471698113207547,
+          "beat_spy_rate": 0.41509433962264153,
+          "avg_ret": 0.0069087231168065335,
+          "avg_excess_vs_spy": -0.009620627295842949,
+          "excess_t": -1.9797427967272385,
+          "avg_hold_days": 44.57861635220126
+        },
+        "avg_names": 4.98807157057654,
+        "time_in_market": 1.0,
+        "aftertax_cagr": 0.03570166565341215,
+        "aftertax_wealth": 5750.980063372526,
+        "tax_paid": 355.6753258967481,
+        "aftertax_spy": 7938.784884470169
+      },
+      "OOS_B": {
+        "start": "2020-01-02",
+        "end": "2026-11-30",
+        "cagr": 0.13731420118982052,
+        "spy_cagr": 0.1411183236155198,
+        "end_wealth": 12165.297629666638,
+        "spy_wealth": 12449.27972284055,
+        "max_dd": -0.29373005165421673,
+        "spy_dd": -0.3368488199499675,
+        "excess_t": -0.02820291217845244,
+        "n_periods": 82,
+        "lag": {
+          "periods": 82,
+          "hit_rate": 0.5,
+          "lag_rate": 0.5,
+          "worst_excess": -0.1287696111721479,
+          "best_excess": 0.12954640670939366,
+          "mean_excess": -0.00015238829109419404
+        },
+        "years": [
+          {
+            "year": 2020,
+            "sleeve": 0.049082452833196566,
+            "spy": 0.18361125720493554,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.41255504973467994,
+            "spy": 0.2870427834333702,
+            "lagged": false
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.02720449544357617,
+            "spy": -0.18161985171338635,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.06699874665919414,
+            "spy": 0.2615839554626054,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.2681295221852924,
+            "spy": 0.24872826090641587,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.12217101701050126,
+            "spy": 0.17711178595499733,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.11852788774880163,
+            "spy": 0.08315872294402116,
+            "lagged": false
+          }
+        ],
+        "trades": {
+          "n": 256,
+          "win_rate": 0.5625,
+          "beat_spy_rate": 0.42578125,
+          "avg_ret": 0.019070060262939996,
+          "avg_excess_vs_spy": -0.0010410432877213888,
+          "excess_t": -0.17790981568333716,
+          "avg_hold_days": 48.171875
+        },
+        "avg_names": 4.979274611398964,
+        "time_in_market": 1.0,
+        "aftertax_cagr": 0.09925654084491331,
+        "aftertax_wealth": 9615.641925091166,
+        "tax_paid": 1885.262194755548,
+        "aftertax_spy": 10958.312630838464
+      }
+    },
+    "ML_RANK": {
+      "IS": {
+        "start": "2004-01-02",
+        "end": "2015-12-31",
+        "cagr": 0.013743564576937484,
+        "spy_cagr": 0.0727521930868198,
+        "end_wealth": 5889.451731643474,
+        "spy_wealth": 11609.029942778498,
+        "max_dd": -0.5722713259528462,
+        "spy_dd": -0.5514595468558625,
+        "excess_t": -1.2685761916532046,
+        "n_periods": 143,
+        "lag": {
+          "periods": 143,
+          "hit_rate": 0.42657342657342656,
+          "lag_rate": 0.5734265734265734,
+          "worst_excess": -0.15548975726082193,
+          "best_excess": 0.09096712840220211,
+          "mean_excess": -0.0040887263221842645
+        },
+        "years": [
+          {
+            "year": 2004,
+            "sleeve": 0.012992651693007007,
+            "spy": 0.08544706264340785,
+            "lagged": true
+          },
+          {
+            "year": 2005,
+            "sleeve": 0.020001614971774107,
+            "spy": 0.04826737622763555,
+            "lagged": true
+          },
+          {
+            "year": 2006,
+            "sleeve": -0.04219216031595241,
+            "spy": 0.15835274930060583,
+            "lagged": true
+          },
+          {
+            "year": 2007,
+            "sleeve": 0.008546664333263232,
+            "spy": 0.05145611013185514,
+            "lagged": true
+          },
+          {
+            "year": 2008,
+            "sleeve": -0.38465431098296954,
+            "spy": -0.3676398223029763,
+            "lagged": true
+          },
+          {
+            "year": 2009,
+            "sleeve": 0.01125125828698259,
+            "spy": 0.26317634874977114,
+            "lagged": true
+          },
+          {
+            "year": 2010,
+            "sleeve": 0.06231393934687324,
+            "spy": 0.1504068928211082,
+            "lagged": true
+          },
+          {
+            "year": 2011,
+            "sleeve": 0.0886993786614021,
+            "spy": 0.018933266758854428,
+            "lagged": false
+          },
+          {
+            "year": 2012,
+            "sleeve": -0.08417807761470109,
+            "spy": 0.1597634826565386,
+            "lagged": true
+          },
+          {
+            "year": 2013,
+            "sleeve": 0.4726184517944825,
+            "spy": 0.3228313255616755,
+            "lagged": false
+          },
+          {
+            "year": 2014,
+            "sleeve": 0.45593756912159344,
+            "spy": 0.1345603926239558,
+            "lagged": false
+          },
+          {
+            "year": 2015,
+            "sleeve": -0.16544717032470224,
+            "spy": 0.01233642809141533,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 238,
+          "win_rate": 0.36134453781512604,
+          "beat_spy_rate": 0.3445378151260504,
+          "avg_ret": 0.008835349941793571,
+          "avg_excess_vs_spy": -0.010901839065738534,
+          "excess_t": -1.1874572334947235,
+          "avg_hold_days": 79.69747899159664
+        },
+        "avg_names": 4.373055279708706,
+        "time_in_market": 0.9162528963919232,
+        "aftertax_cagr": 0.0074680943777993836,
+        "aftertax_wealth": 5466.73379701953,
+        "tax_paid": 486.8069250244845,
+        "aftertax_spy": 10286.210842054903
+      },
+      "OOS": {
+        "start": "2016-01-04",
+        "end": "2026-11-30",
+        "cagr": 0.0687216553480261,
+        "spy_cagr": 0.1441705703903966,
+        "end_wealth": 10321.30284188062,
+        "spy_wealth": 21717.192256302387,
+        "max_dd": -0.422340408220118,
+        "spy_dd": -0.3369770877421968,
+        "excess_t": -0.925064695758599,
+        "n_periods": 130,
+        "lag": {
+          "periods": 130,
+          "hit_rate": 0.4307692307692308,
+          "lag_rate": 0.5692307692307692,
+          "worst_excess": -0.17843782205519843,
+          "best_excess": 0.2045443894797807,
+          "mean_excess": -0.004220056917567566
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.0650340315021769,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.4347305221388684,
+            "spy": 0.2168706289629707,
+            "lagged": false
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.13990969624196647,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.130043705797112,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.33782829983172924,
+            "spy": 0.18320696780167833,
+            "lagged": false
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.5780506942588544,
+            "spy": 0.28713971336183075,
+            "lagged": false
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.23819741346117274,
+            "spy": -0.18167280501241356,
+            "lagged": true
+          },
+          {
+            "year": 2023,
+            "sleeve": -0.0011996313233767486,
+            "spy": 0.2616528271097529,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.27053756075370594,
+            "spy": 0.24878226494601985,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.02994629080148492,
+            "spy": 0.1771430335151012,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": -0.30724184285393963,
+            "spy": 0.08316860343033028,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 289,
+          "win_rate": 0.3771626297577855,
+          "beat_spy_rate": 0.34256055363321797,
+          "avg_ret": 0.020302875304080058,
+          "avg_excess_vs_spy": -0.009122228310662053,
+          "excess_t": -1.0437878565095893,
+          "avg_hold_days": 64.280276816609
+        },
+        "avg_names": 4.717098067808968,
+        "time_in_market": 0.997448049580751,
+        "aftertax_cagr": 0.04287210403399477,
+        "aftertax_wealth": 7902.728337641512,
+        "tax_paid": 2587.408670164978,
+        "aftertax_spy": 18371.85845643505
+      },
+      "OOS_A": {
+        "start": "2016-01-04",
+        "end": "2019-12-31",
+        "cagr": 0.0914116520606647,
+        "spy_cagr": 0.1481042319756518,
+        "end_wealth": 7087.74885093948,
+        "spy_wealth": 8674.379049785173,
+        "max_dd": -0.34261056185313465,
+        "spy_dd": -0.19335607549126932,
+        "excess_t": -0.5079533633045198,
+        "n_periods": 47,
+        "lag": {
+          "periods": 47,
+          "hit_rate": 0.48936170212765956,
+          "lag_rate": 0.5106382978723404,
+          "worst_excess": -0.07911746257427521,
+          "best_excess": 0.12764969172497875,
+          "mean_excess": -0.003169726963956447
+        },
+        "years": [
+          {
+            "year": 2016,
+            "sleeve": 0.0650340315021769,
+            "spy": 0.17847846777265985,
+            "lagged": true
+          },
+          {
+            "year": 2017,
+            "sleeve": 0.4347305221388684,
+            "spy": 0.2168706289629707,
+            "lagged": false
+          },
+          {
+            "year": 2018,
+            "sleeve": -0.13990969624196647,
+            "spy": -0.04564248822383543,
+            "lagged": true
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.130043705797112,
+            "spy": 0.3120114643154144,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 82,
+          "win_rate": 0.47560975609756095,
+          "beat_spy_rate": 0.35365853658536583,
+          "avg_ret": 0.02751794272022386,
+          "avg_excess_vs_spy": -0.007547274132012155,
+          "excess_t": -0.48368161770033863,
+          "avg_hold_days": 84.14634146341463
+        },
+        "avg_names": 4.775347912524851,
+        "time_in_market": 0.9950298210735586,
+        "aftertax_cagr": 0.06748536820893536,
+        "aftertax_wealth": 6487.944486606159,
+        "tax_paid": 607.7519734025163,
+        "aftertax_spy": 7938.784884470169
+      },
+      "OOS_B": {
+        "start": "2020-01-02",
+        "end": "2026-11-30",
+        "cagr": 0.06008403059144185,
+        "spy_cagr": 0.1411183236155198,
+        "end_wealth": 7483.071974031605,
+        "spy_wealth": 12449.27972284055,
+        "max_dd": -0.42243945321497045,
+        "spy_dd": -0.3368488199499675,
+        "excess_t": -0.762866231993561,
+        "n_periods": 82,
+        "lag": {
+          "periods": 82,
+          "hit_rate": 0.4024390243902439,
+          "lag_rate": 0.5975609756097561,
+          "worst_excess": -0.17844933733516866,
+          "best_excess": 0.204586602942187,
+          "mean_excess": -0.0047910933446236054
+        },
+        "years": [
+          {
+            "year": 2020,
+            "sleeve": 0.34579785442727995,
+            "spy": 0.18361125720493554,
+            "lagged": false
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.577901642095372,
+            "spy": 0.2870427834333702,
+            "lagged": false
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.23823630191263512,
+            "spy": -0.18161985171338635,
+            "lagged": true
+          },
+          {
+            "year": 2023,
+            "sleeve": -0.0011926612081430976,
+            "spy": 0.2615839554626054,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.2705459424871848,
+            "spy": 0.24872826090641587,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.0298297953488591,
+            "spy": 0.17711178595499733,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": -0.30726494846171415,
+            "spy": 0.08315872294402116,
+            "lagged": true
+          }
+        ],
+        "trades": {
+          "n": 210,
+          "win_rate": 0.3476190476190476,
+          "beat_spy_rate": 0.32857142857142857,
+          "avg_ret": 0.01794627789567166,
+          "avg_excess_vs_spy": -0.009792420125579388,
+          "excess_t": -0.9456397194021338,
+          "avg_hold_days": 55.47142857142857
+        },
+        "avg_names": 4.677605066206103,
+        "time_in_market": 0.9976971790443293,
+        "aftertax_cagr": 0.031816697880060696,
+        "aftertax_wealth": 6208.235734011388,
+        "tax_paid": 1594.5628176274834,
+        "aftertax_spy": 10958.312630838464
+      }
+    }
+  },
+  "data_end": "2026-11-30"
+}
