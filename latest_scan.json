@@ -1,77 +1,88 @@
 {
-  "generated_at": "2026-11-30T16:30:25",
+  "generated_at": "2026-11-19T20:00:48",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 22.72,
-    "vix_chg": -1.09,
-    "futures_pct": 0,
-    "futures_price": 7355.8,
-    "spy_price": 731.19,
-    "spy_premkt": 0.39,
-    "spy_rsi": 42.1
+    "vix": 28.44,
+    "vix_chg": 3.88,
+    "futures_pct": -2.2,
+    "futures_price": 7179.2,
+    "spy_price": 714.99,
+    "spy_premkt": -2.08,
+    "spy_rsi": NaN
   },
   "cross": {
     "10Y Yield": {
-      "price": 4.97,
-      "pct": 0.77
+      "price": 5.05,
+      "pct": -0.28
     },
-    "Bitcoin": {
-      "price": 58771.55,
-      "pct": -1.98
+    "DXY": {
+      "price": 103.93,
+      "pct": 0.06
+    },
+    "Oil (WTI)": {
+      "price": 82.99,
+      "pct": -0.32
+    },
+    "Gold": {
+      "price": 3571.0,
+      "pct": -4.57
     }
   },
   "sectors": {
-    "Tech": 1.21,
-    "Financials": -0.48,
-    "Energy": 1.29,
-    "Healthcare": -0.86,
-    "Comms": 0.85,
-    "Industrials": 0.54
+    "Tech": NaN,
+    "Financials": NaN,
+    "Energy": NaN,
+    "Healthcare": NaN,
+    "Comms": NaN,
+    "Industrials": NaN
   },
-  "catalysts": [],
+  "catalysts": [
+    "Fed rate decision / FOMC",
+    "Jobs / unemployment data"
+  ],
   "go_signals": [],
   "watch_signals": [],
   "all_results": [
     {
       "ticker": "NVDA",
-      "direction": "NO TRADE",
-      "conviction": 1.4,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "TSLA",
-      "direction": "NO TRADE",
-      "conviction": 1.1,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "META",
-      "direction": "NO TRADE",
-      "conviction": 0.0,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "AMZN",
-      "direction": "NO TRADE",
-      "conviction": 1.1,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "MU",
-      "direction": "NO TRADE",
-      "conviction": 0.5,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "NFLX",
@@ -99,11 +110,11 @@
     },
     {
       "ticker": "QQQ",
-      "direction": "NO TRADE",
-      "conviction": 0.7,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "PLTR",

@@ -31,7 +31,6 @@ warnings.filterwarnings('ignore')
 TOP_N          = 1         # single best setup per week
 MIN_SCORE      = 60        # minimum composite score (0-100)
 MIN_RS6M       = 0.40      # minimum 6M RS vs SPY (+40%) — backtest optimal
-MAX_RS6M       = 1.50      # maximum 6M RS vs SPY (+150%) — exclude parabolic outliers
 MIN_VOLUME     = 500_000
 MIN_PRICE      = 15
 STOP_PCT       = 0.10      # 10% stop
