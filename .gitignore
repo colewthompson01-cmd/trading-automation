@@ -4,3 +4,5 @@ __pycache__/
 .DS_Store
 alpaca_cache/
 backtest_results.csv
+data/
+backtest_orb_results.csv

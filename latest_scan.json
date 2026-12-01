@@ -9,7 +9,7 @@
     "futures_price": 7179.2,
     "spy_price": 714.99,
     "spy_premkt": -2.08,
-    "spy_rsi": NaN
+    "spy_rsi": null
   },
   "cross": {
     "10Y Yield": {
@@ -30,12 +30,12 @@
     }
   },
   "sectors": {
-    "Tech": NaN,
-    "Financials": NaN,
-    "Energy": NaN,
-    "Healthcare": NaN,
-    "Comms": NaN,
-    "Industrials": NaN
+    "Tech": null,
+    "Financials": null,
+    "Energy": null,
+    "Healthcare": null,
+    "Comms": null,
+    "Industrials": null
   },
   "catalysts": [
     "Fed rate decision / FOMC",

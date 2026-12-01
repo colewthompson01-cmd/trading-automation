@@ -1,20 +1,25 @@
 #!/usr/bin/env python3
 """
-swing_scanner.py — Weekly pre-breakout candidate screener
-Runs Sunday evenings via GitHub Actions, emails top pick for the week.
+swing_scanner.py — Weekly research screen. Sunday evening via GitHub Actions.
 
-Scoring (data-driven from 7-year backtest, 1,586 trades):
-  - 50MA vs 200MA spread                       25%  strongest separator
-  - 6-month RS vs SPY                          20%  long-duration leadership
-  - Prior 4-week quietness (not running yet)   20%  reward flat/slight pullback
-  - ATR compression (tight base forming)       15%  VCP indicator
-  - RSI zone 40-55                             10%  not overbought
-  - 1-year RS vs SPY                           10%  very long duration RS
+This is a log of the highest-scoring name, not a validated trade. The rebuilt
+backtest in backtest_swing.py (next-open entries, gap-aware stops, 5 bps a
+side, current S&P 500 + Nasdaq-100) did not find an edge over SPY. See REPORT.md.
 
-Hard filters: above 200MA · 50MA > 200MA · RSI < 68 · prior 4wk return < 15%
-Quality gates: composite score ≥ 60 · 6M RS vs SPY between +40% and +150%
+The old +40% 6-month relative-strength floor made both the 2018-2022 and
+2023-2026 samples worse, so it is no longer a hard gate. Relative strength is
+still 20% of the score. The 150% ceiling was removed in code but the check was
+left behind and crashed the job; that check is gone.
 
-Output: 1 pick/week · stop -10% · target +30% · avg exit ~68 days · EV +55% at 1yr
+Scoring weights, unchanged:
+  50MA vs 200MA spread 25% · 6-month RS vs SPY 20% · 4-week quietness 20%
+  ATR compression 15% · RSI 40-55 10% · 1-year RS vs SPY 10%
+
+Hard filters: above the 200-day average · 50-day above 200-day · RSI < 68
+  · prior 4-week return < 15% · composite score >= 60
+
+A 10% stop and a 30% target are shown as an illustrative bracket. The 30%
+target was an idea, and the test did not establish it as an exit rule.
 """
 
 import yfinance as yf
@@ -28,15 +33,16 @@ import warnings
 warnings.filterwarnings('ignore')
 
 # ── Config ────────────────────────────────────────────────────
-TOP_N          = 1         # single best setup per week
+TOP_N          = 1         # single highest score per week
 MIN_SCORE      = 60        # minimum composite score (0-100)
-MIN_RS6M       = 0.40      # minimum 6M RS vs SPY (+40%) — backtest optimal
 MIN_VOLUME     = 500_000
 MIN_PRICE      = 15
-STOP_PCT       = 0.10      # 10% stop
-TARGET_PCT     = 0.30      # 30% target (~68 days avg to hit)
-TIME_STOP_DAYS = 252       # 1-year max hold (rarely needed)
+STOP_PCT       = 0.10      # illustrative 10% stop, not a tested edge
+TARGET_PCT     = 0.30      # illustrative only; not a validated exit
+TIME_STOP_DAYS = 252       # about one year of trading sessions
 MAX_SECTOR     = 2
+ACCOUNT_SIZE   = 14_000    # used only to illustrate 1% risk sizing
+RISK_PCT       = 0.01
 
 # Scoring weights (sum to 1.0)
 W_TREND_SPREAD = 0.25   # 50MA vs 200MA gap
@@ -112,13 +118,9 @@ def calc_bb_width(prices, period=20):
 
 def score_ticker(ticker, spy_returns):
     """
-    Data-driven pre-breakout score. Signals ranked by research finding strength:
-      1. 50MA vs 200MA spread  (25%) — strongest separator in 7-year study
-      2. 6M RS vs SPY          (20%) — long-duration leadership
-      3. Prior 4-week quietness(20%) — not already running
-      4. ATR compression       (15%) — tight base forming
-      5. RSI zone 40-55        (10%) — not overbought
-      6. 1Y RS vs SPY          (10%) — very long duration RS
+    Composite used by the Sunday screen. The weights were not confirmed as an
+    edge. See REPORT.md. The +15 pullback bonus below the quietness score never
+    changes a result: any 4-week return at or below +2% is already 100.
     """
     try:
         hist = yf.Ticker(ticker).history(period='2y')
@@ -236,7 +238,11 @@ def score_ticker(ticker, spy_returns):
         stop   = round(price * (1 - STOP_PCT), 2)
         target = round(price * (1 + TARGET_PCT), 2)
         rr     = round(TARGET_PCT / STOP_PCT, 1)
-        time_stop = datetime.now() + timedelta(days=365)  # 1-year max hold
+        # 252 trading days is about 365 calendar days.
+        time_stop = datetime.now() + timedelta(days=round(TIME_STOP_DAYS * 365 / 252))
+        risk_dollars = ACCOUNT_SIZE * RISK_PCT
+        dollars = risk_dollars / STOP_PCT
+        shares = round(dollars / price, 2) if price else 0
 
         return {
             'ticker':            ticker,
@@ -257,6 +263,8 @@ def score_ticker(ticker, spy_returns):
             'target':            target,
             'rr':                rr,
             'time_stop_date':    time_stop.strftime('%Y-%m-%d'),
+            'illustrative_shares': shares,
+            'illustrative_dollars': round(dollars, 0),
         }
     except Exception:
         return None
@@ -334,14 +342,16 @@ def check_exits(positions):
 # ── Sector-Diversified Top N Selection ───────────────────────
 
 def select_top_n(candidates, n=TOP_N):
-    """Pick top N with max 2 per sector, applying score and RS6M filters."""
+    """Highest scores, at most two names from one sector. Score gate only.
+
+    The +40% / +150% 6-month relative-strength band is not applied. The floor
+    lowered expectancy in both test periods, and the ceiling was deleted while
+    this function still referenced it, which crashed the Sunday job.
+    """
     sector_count = {}
     selected     = []
     for c in sorted(candidates, key=lambda x: x['score'], reverse=True):
         if c['score'] < MIN_SCORE:
-            continue
-        rs6m_raw = (c.get('rs_6m') or 0) / 100  # stored as %, compare as decimal
-        if rs6m_raw < MIN_RS6M or rs6m_raw > MAX_RS6M:
             continue
         sec = c.get('sector', 'Unknown')
         if sector_count.get(sec, 0) >= MAX_SECTOR:
@@ -391,7 +401,8 @@ def build_html(candidates, exits, still_open):
           <td style="padding:12px 8px;text-align:center;color:#c00000;font-weight:bold">${c['stop']}</td>
           <td style="padding:12px 8px;text-align:center;color:#1a7a1a;font-weight:bold">${c['target']}</td>
           <td style="padding:12px 8px;text-align:center;color:{rr_color};font-weight:bold">{c['rr']}:1</td>
-          <td style="padding:12px 8px;text-align:center;font-size:12px">{c['time_stop_date']}</td>
+          <td style="padding:12px 8px;text-align:center;font-size:12px">{c['time_stop_date']}<br>
+              <span style="color:#888">${c.get('illustrative_dollars', 0):,.0f} · {c.get('illustrative_shares', 0)} sh</span></td>
         </tr>"""
 
     exit_section = ''
@@ -463,10 +474,15 @@ def build_html(candidates, exits, still_open):
 
   <div style="background:#1a1a2e;color:white;padding:20px 24px">
     <div style="font-family:monospace;font-size:11px;color:#aaa">WEEKLY SWING SCANNER</div>
-    <div style="font-size:22px;font-weight:bold;margin:4px 0">📈 Top {n_cand} Swing Setups</div>
-    <div style="font-size:13px;color:#ccc">{now} · S&P 500 · pre-breakout profile</div>
-    <div style="margin-top:12px;font-size:12px;color:#aaa;line-height:1.6">
-      Entry at current price · Stop −10% · Target +30% · Time stop 30 trading days
+    <div style="font-size:22px;font-weight:bold;margin:4px 0">Weekly research screen</div>
+    <div style="font-size:13px;color:#ccc">{now} · S&P 500 · not a trade recommendation</div>
+    <div style="margin-top:12px;font-size:12px;color:#f0d78c;line-height:1.6">
+      Rebuilt test, next-open fills, costs, gap-aware stops. With the old +40% 6-month
+      relative-strength floor: about +0.3%/trade then +2.0%/trade (2018–2022, then 2023–2026),
+      not distinguishable from zero. That floor has been removed. Without it: about +1.4% then +3.7% per trade.
+      A $14k account risking 1% still compounded at a few percent a year. SPY was about +9% then +19%.
+      A plain 6-month relative-strength sort beat this score. Buy the next open if you buy at all, not Friday's close.
+      The 10% stop and 30% target are an illustration, not a tested exit. Time stop is about one year.
     </div>
   </div>
 
@@ -499,9 +515,10 @@ def build_html(candidates, exits, still_open):
     </div>
 
     <div style="margin-top:20px;padding:12px;background:#f9f9f9;border-radius:6px;font-size:11px;color:#888;line-height:1.6">
-      ⚠️ Not investment advice. Always confirm entry with your own analysis before trading.
-      Stop losses are suggested levels — execute them without hesitation.
-      Score = 50MA/200MA spread (25%) · 6M RS (20%) · 4wk quietness (20%) · ATR compression (15%) · RSI zone (10%) · 1Y RS (10%).
+      Not a trade recommendation. The screen lost to SPY and to simply buying the strongest 6-month relative-strength name with the same stop and target.
+      Illustrative size is 1% of a $14,000 account divided by the 10% stop, about $1,400 of stock. Most of the account stays in cash at that size.
+      Score = 50/200-day spread (25%) · 6-month RS (20%) · 4-week quietness (20%) · ATR compression (15%) · RSI zone (10%) · 1-year RS (10%).
+      There is no +40% relative-strength floor. Full numbers are in REPORT.md.
     </div>
   </div>
 </div>
@@ -515,7 +532,7 @@ def send_email(html, n_cand, n_exits):
         print('[email] GMAIL_APP_PASSWORD not set — skipping email')
         return
 
-    subject = f"📈 Swing Scanner: {n_cand} setups"
+    subject = f"Swing screen (research, not a trade): {n_cand} name{'s' if n_cand != 1 else ''}"
     if n_exits:
         subject += f" · {n_exits} EXIT ALERT{'S' if n_exits>1 else ''}"
 
@@ -581,19 +598,18 @@ def main():
 
     print(f'\n    Raw candidates: {len(candidates)}')
 
-    if not candidates:
-        print('    No candidates found this week.')
-        return
+    qualified = [c for c in candidates if c['score'] >= MIN_SCORE]
+    print(f'    Score >= {MIN_SCORE}: {len(qualified)}')
 
-    # Pre-select top 25 by raw score for enrichment (keeps API calls manageable)
-    pre_select = sorted(candidates, key=lambda x: x['score'], reverse=True)[:25]
-
-    # Enrich with fundamentals (sector + name + analyst data)
-    print(f'\n[3] Enriching top {len(pre_select)} candidates with fundamentals...')
-    enriched = [enrich_candidate(c) for c in pre_select]
-
-    # Now apply sector diversification on enriched candidates
-    top = select_top_n(enriched, TOP_N)
+    if not qualified:
+        print('    No name cleared the score gate this week.')
+        top = []
+    else:
+        # Fundamentals are only needed for the names that can actually be picked.
+        pre_select = sorted(qualified, key=lambda x: x['score'], reverse=True)[:25]
+        print(f'\n[3] Enriching top {len(pre_select)} candidates with fundamentals...')
+        enriched = [enrich_candidate(c) for c in pre_select]
+        top = select_top_n(enriched, TOP_N)
 
     print('\n  TOP CANDIDATES (pre-breakout profile):')
     for c in top:

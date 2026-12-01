@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """
-backtest_0dte.py — Historical accuracy test for 0DTE scanner signals
+backtest_0dte.py — Historical accuracy test for 0DTE scanner signals.
 
-Replays scanner signals against 2 years of daily data and measures:
+A "win" here is a stock move of more than 0.3% from the entry proxy to the
+close. That is not an option P&L. There are no historical option quotes in
+this test. Weights and ticker lists chosen from this file's output were fit
+on the same sample. See REPORT.md before trading a GO.
+
+Replays scanner signals against daily data and measures:
   - Win rate by ticker, conviction level, and VIX regime
   - Which individual signals are most predictive
   - Signal accuracy breakdown for Fable weight optimization

@@ -1,16 +1,10 @@
 #!/usr/bin/env python3
 """
-orb_scanner.py — Pre-market Opening Range Breakout watchlist
-Runs at 8:00 AM CST (9:00 AM ET) Mon-Fri via GitHub Actions.
+orb_scanner.py — Pre-market gap watchlist. Weekday 8:00 AM CT via GitHub Actions.
 
-Scans a fixed universe of high-liquidity stocks/ETFs with daily or
-frequent 0DTE expirations. Flags names with:
-  - Pre-market gap >2% with volume confirmation
-  - Earnings cleared (no earnings within 5 days — avoids IV crush)
-  - 0DTE options chain liquid enough to trade (OI check)
-
-Output: email watchlist with gap size, direction, option to watch,
-        and ORB levels. You confirm the 5-min candle live and enter.
+Lists large up gaps in a five-name watchlist. It does not backtest 0DTE
+options, and the daily gap study in backtest_swing.py does not support
+buying them. The email says so. See REPORT.md.
 """
 
 import os, sys, smtplib
@@ -28,17 +22,16 @@ import numpy as np
 GMAIL_USER  = "cwthompsonusa@gmail.com"
 GMAIL_TO    = "cwthompsonusa@gmail.com"
 
-MIN_GAP_PCT       = 3.0    # backtest shows 2-3% gaps are noise — 3%+ only
+MIN_GAP_PCT       = 3.0    # descriptive filter, not a tested edge
 MAX_GAP_PCT       = 12.0   # skip if gapped too far (chasing risk)
 EARNINGS_BUFFER   = 5      # skip if earnings within this many days
 MIN_OI            = 100    # minimum ATM 0DTE open interest
 MAX_SPREAD_PCT    = 0.25   # max bid/ask spread as % of midpoint (skipped pre-mkt)
-VIX_MIN           = 15.0   # skip low-VIX days (calm market = 44% win rate)
-VIX_MAX           = 25.0   # skip high-VIX days (too choppy = 44% win rate)
-                            # sweet spot: VIX 15-25 → 80% win rate in backtest
-
-# Refined universe — 2-year backtest: ARM 87.5%, HOOD 83.3%, AMD 80%, COIN 75%, MSTR 60%
-# Dropped: NVDA/TSLA/AAPL/AMZN/MSFT/META/GOOGL/NFLX/PLTR/CRWD (sub-50% win rates)
+VIX_MIN           = 15.0
+VIX_MAX           = 25.0
+# The five names below were kept because a small in-sample options approximation
+# showed high win rates, and the mega-caps were dropped for the opposite reason.
+# A broad daily test does not support that selection. See REPORT.md.
 WATCHLIST = {
     'ARM':  'Arm Holdings',
     'COIN': 'Coinbase',
@@ -53,7 +46,8 @@ def get_vix_regime():
     """
     Fetch prior-day VIX close. Returns (vix_val, regime, ok).
     regime: 'low' (<15), 'medium' (15-25), 'high' (>25)
-    ok: True only in medium regime (15-25) — backtest sweet spot
+    ok: True only when prior VIX is between 15 and 25.
+    That band was claimed as a sweet spot. On a broad universe it was not.
     """
     try:
         df = yf.Ticker('^VIX').history(period='5d', interval='1d')
@@ -215,7 +209,7 @@ def scan_ticker(ticker, name):
             return None
 
         if direction != 'UP':
-            print(f'    {ticker:6} SKIP — DOWN gap (backtest: 44% win vs 70% UP)')
+            print(f'    {ticker:6} SKIP — DOWN gap (this screen only lists up gaps)')
             return None
 
         # ── Options liquidity ─────────────────────────────────
@@ -310,9 +304,8 @@ def build_html(candidates):
               </td>
               <td style="padding:14px 10px;font-size:11px;color:#555;max-width:160px">
                 Watch first 5-min candle at open.<br>
-                {'Break above pre-mkt high → enter CALL' if c['direction']=='UP'
-                  else 'Break below pre-mkt low → enter PUT'}<br>
-                <span style="color:#c00000">Stop: 50% of premium</span>
+                Gap description only. Do not buy the 0DTE from this email.<br>
+                <span style="color:#c00000">No tested option exit.</span>
               </td>
             </tr>"""
 
@@ -341,9 +334,12 @@ def build_html(candidates):
     </div>
     <div style="font-size:13px;color:#ccc">{now}</div>
     <div style="margin-top:12px;font-size:12px;color:#aaa;line-height:1.6">
-      Watch the first 5-min candle at open (9:30 ET). Enter on breakout of opening range.
-      These names cleared: UP gap ≥3% · earnings safe · VIX 15–25 · not Monday · 0DTE liquid.
-      Backtest (2yr): 70% win rate · +29% avg option return at 11:00 ET exit.
+      Not a trade. There is no options backtest in this repo. The old note of a 70% win
+      rate and +29% option return was a stock-direction count times a made-up delta,
+      on five names chosen for looking good in that same count.
+      A broad test of 3–12% up gaps, open to close, was positive in 2018–2022 and
+      negative in 2023–2026. Skipping Mondays and requiring VIX 15–25 did not fix that.
+      A half-percent stock move, when it exists, does not pay for a 0DTE option.
     </div>
   </div>
 
@@ -352,9 +348,10 @@ def build_html(candidates):
 
     <div style="margin-top:20px;padding:12px;background:#fff8e1;border-left:3px solid #c88000;
          border-radius:4px;font-size:12px;color:#555;line-height:1.6">
-      <b>ORB Rules:</b> Enter CALL only on a clean UP 5-min candle break at 9:35 ET.
-      Do not chase gaps already running 10%+. Exit at 11:00 AM ET sharp — backtest peak.
-      Stop = 50% of premium paid. No averaging down on 0DTE. No trades on Mondays.
+      <b>What this email is:</b> a list of large up gaps in a five-name watchlist.
+      It is not an instruction to buy a call. The 11:00 a.m. exit, the 50% premium stop,
+      the Monday skip, and the VIX 15–25 band were fit on a sample that does not hold up
+      out of sample. Details are in REPORT.md.
     </div>
 
     <div style="margin-top:12px;font-size:11px;color:#aaa;text-align:center">
