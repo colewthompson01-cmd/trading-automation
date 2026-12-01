@@ -1,44 +1,47 @@
 {
-  "generated_at": "2026-11-19T20:00:48",
+  "generated_at": "2026-12-01T16:37:59",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 28.44,
-    "vix_chg": 3.88,
-    "futures_pct": -2.2,
-    "futures_price": 7179.2,
-    "spy_price": 714.99,
-    "spy_premkt": -2.08,
-    "spy_rsi": NaN
+    "vix": 19.98,
+    "vix_chg": -1.98,
+    "futures_pct": 0.85,
+    "futures_price": 7413.8,
+    "spy_price": 737.41,
+    "spy_premkt": 0.61,
+    "spy_rsi": 45.5
   },
   "cross": {
     "10Y Yield": {
       "price": 5.05,
-      "pct": -0.28
+      "pct": 2.62
     },
     "DXY": {
-      "price": 103.93,
-      "pct": 0.06
+      "price": 104.66,
+      "pct": 0.26
     },
     "Oil (WTI)": {
-      "price": 82.99,
-      "pct": -0.32
+      "price": 86.26,
+      "pct": 4.68
     },
     "Gold": {
-      "price": 3571.0,
-      "pct": -4.57
+      "price": 3630.9,
+      "pct": -0.95
+    },
+    "Bitcoin": {
+      "price": 60567.52,
+      "pct": 1.73
     }
   },
   "sectors": {
-    "Tech": NaN,
-    "Financials": NaN,
-    "Energy": NaN,
-    "Healthcare": NaN,
-    "Comms": NaN,
-    "Industrials": NaN
+    "Tech": 1.5,
+    "Financials": 0.38,
+    "Energy": 1.9,
+    "Healthcare": -0.29,
+    "Comms": 1.32,
+    "Industrials": 1.31
   },
   "catalysts": [
-    "Fed rate decision / FOMC",
     "Jobs / unemployment data"
   ],
   "go_signals": [],
@@ -110,11 +113,11 @@
     },
     {
       "ticker": "QQQ",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 3.8,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "PLTR",
