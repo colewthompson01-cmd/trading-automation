@@ -1539,6 +1539,13 @@ def format_multi_html(results, market_tech, cross, sectors):
     </div>
   </div>
 
+  <div style="background:#3a2a00;color:#f0d78c;padding:12px 28px;font-size:12px;line-height:1.55;">
+    Not an options backtest. In this project a historical "win" means the stock
+    moved 0.3% in the signal's direction. That does not pay for a 0DTE option
+    after theta and the spread. The weights were fit on the same sample used to
+    judge them. A GO in this email is not a tested trade.
+  </div>
+
   <div style="background:#2a3f5a;padding:0;">
     <table style="width:100%;border-collapse:collapse;">{overview_cells}</table>
   </div>
@@ -1649,8 +1656,20 @@ def write_json_snapshot(results, market_tech, cross, sectors, catalysts):
     }
 
     out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "latest_scan.json")
+
+    def _json_safe(value):
+        if isinstance(value, dict):
+            return {k: _json_safe(v) for k, v in value.items()}
+        if isinstance(value, (list, tuple)):
+            return [_json_safe(v) for v in value]
+        if isinstance(value, float) and value != value:
+            return None
+        if isinstance(value, float) and value in (float("inf"), float("-inf")):
+            return None
+        return value
+
     with open(out, "w") as f:
-        json.dump(snapshot, f, indent=2, default=str)
+        json.dump(_json_safe(snapshot), f, indent=2, default=str, allow_nan=False)
     print(f"  Wrote latest_scan.json ({len(go_signals)} GO signals)")
 
 
