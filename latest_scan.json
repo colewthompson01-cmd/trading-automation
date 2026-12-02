@@ -1,56 +1,177 @@
 {
-  "generated_at": "2026-12-02T16:46:39",
+  "generated_at": "2026-12-02T17:26:25",
   "go_count": 0,
-  "watch_count": 0,
+  "watch_count": 1,
   "market": {
-    "vix": 18.83,
-    "vix_chg": -0.43,
-    "futures_pct": -0.05,
-    "futures_price": 7411.5,
-    "spy_price": 738.95,
-    "spy_premkt": -0.01,
-    "spy_rsi": 42.0
+    "vix": 18.73,
+    "vix_chg": -0.53,
+    "futures_pct": -0.02,
+    "futures_price": 7413.8,
+    "spy_price": 739.57,
+    "spy_premkt": 0.07,
+    "spy_rsi": 42.3
   },
   "cross": {
     "10Y Yield": {
       "price": 5.07,
-      "pct": 0.24
+      "pct": 0.28
     },
     "DXY": {
-      "price": 104.8,
-      "pct": 0.07
-    },
-    "Oil (WTI)": {
-      "price": 86.52,
+      "price": 104.86,
       "pct": 0.13
     },
+    "Oil (WTI)": {
+      "price": 86.4,
+      "pct": -0.01
+    },
     "Gold": {
-      "price": 3669.1,
-      "pct": 1.14
+      "price": 3667.3,
+      "pct": 1.09
     },
     "Bitcoin": {
-      "price": 59713.34,
-      "pct": 0.15
+      "price": 59372.35,
+      "pct": -0.42
     }
   },
   "sectors": {
-    "Tech": -1.11,
-    "Financials": 0.88,
-    "Energy": 1.27,
-    "Healthcare": 1.91,
-    "Comms": -0.37,
-    "Industrials": 0.44
+    "Tech": -0.76,
+    "Financials": 0.87,
+    "Energy": 1.34,
+    "Healthcare": 1.72,
+    "Comms": -0.36,
+    "Industrials": 0.54
   },
   "catalysts": [
     "Retail sales data"
   ],
   "go_signals": [],
-  "watch_signals": [],
+  "watch_signals": [
+    {
+      "ticker": "QQQ",
+      "direction": "CALL",
+      "conviction": 6.2,
+      "tier": "WATCH",
+      "go_nogo": "WATCH",
+      "price": 667.12,
+      "premkt": -0.68,
+      "intraday": 0.25,
+      "exp_date": "2026-12-02",
+      "signals": [
+        {
+          "label": "S&P Futures",
+          "value": "-0.02%",
+          "vote": 0
+        },
+        {
+          "label": "Intraday Move",
+          "value": "+0.25%",
+          "vote": 1
+        },
+        {
+          "label": "VIX Direction",
+          "value": "-0.53",
+          "vote": 1
+        },
+        {
+          "label": "10Y Yield",
+          "value": "+0.28%",
+          "vote": 0
+        },
+        {
+          "label": "DXY",
+          "value": "+0.13%",
+          "vote": 0
+        },
+        {
+          "label": "News Sentiment",
+          "value": "BULLISH",
+          "vote": 1
+        },
+        {
+          "label": "Sector Pulse",
+          "value": "4 up / 2 dn",
+          "vote": 1
+        },
+        {
+          "label": "RSI (14)",
+          "value": "43.7",
+          "vote": 1
+        },
+        {
+          "label": "BB %B",
+          "value": "0.58",
+          "vote": 0
+        },
+        {
+          "label": "VIX IVR",
+          "value": "24th pctile",
+          "vote": 1
+        },
+        {
+          "label": "Put/Call Ratio",
+          "value": "0.89",
+          "vote": 0
+        },
+        {
+          "label": "Gap ATR",
+          "value": "-0.21x ATR (small)",
+          "vote": 0
+        }
+      ],
+      "chain": [
+        {
+          "strike": 667.0,
+          "lastPrice": 0.9,
+          "bid": 0.92,
+          "ask": 0.93,
+          "volume": 244793,
+          "openInterest": 2658,
+          "iv": 6.1
+        },
+        {
+          "strike": 668.0,
+          "lastPrice": 0.58,
+          "bid": 0.57,
+          "ask": 0.58,
+          "volume": 204467,
+          "openInterest": 1847,
+          "iv": 6.8
+        },
+        {
+          "strike": 666.0,
+          "lastPrice": 1.4,
+          "bid": 1.39,
+          "ask": 1.4,
+          "volume": 232371,
+          "openInterest": 878,
+          "iv": 4.8
+        },
+        {
+          "strike": 669.0,
+          "lastPrice": 0.35,
+          "bid": 0.34,
+          "ask": 0.35,
+          "volume": 135325,
+          "openInterest": 1662,
+          "iv": 7.3
+        }
+      ],
+      "recommended": {
+        "strike": 667.0,
+        "direction": "CALL",
+        "limit": 0.93,
+        "cost_per_contract": 93.0,
+        "stop": 0.47,
+        "target_50": 1.4,
+        "target_100": 1.86
+      }
+    }
+  ],
   "all_results": [
     {
       "ticker": "NVDA",
       "direction": "NO TRADE",
-      "conviction": 0.0,
+      "conviction": 0.8,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
@@ -58,15 +179,15 @@
     {
       "ticker": "TSLA",
       "direction": "CALL",
-      "conviction": 3.7,
+      "conviction": 5.4,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL",
+      "go_nogo": "NO TRADE",
       "has_0dte": true
     },
     {
       "ticker": "META",
       "direction": "CALL",
-      "conviction": 2.1,
+      "conviction": 4.0,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL",
       "has_0dte": true
@@ -74,7 +195,7 @@
     {
       "ticker": "AMZN",
       "direction": "CALL",
-      "conviction": 3.0,
+      "conviction": 4.6,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL",
       "has_0dte": true
@@ -82,9 +203,9 @@
     {
       "ticker": "MU",
       "direction": "CALL",
-      "conviction": 2.9,
+      "conviction": 4.6,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL",
+      "go_nogo": "NO TRADE",
       "has_0dte": true
     },
     {
@@ -114,9 +235,9 @@
     {
       "ticker": "QQQ",
       "direction": "CALL",
-      "conviction": 3.9,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL",
+      "conviction": 6.2,
+      "tier": "WATCH",
+      "go_nogo": "WATCH",
       "has_0dte": true
     },
     {
