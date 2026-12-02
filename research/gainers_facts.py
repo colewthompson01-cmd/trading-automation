@@ -39,7 +39,7 @@ FORMS = {"10-K", "10-K/A", "10-Q", "10-Q/A", "20-F", "20-F/A", "40-F", "40-F/A"}
 
 def quarters() -> list[str]:
     out = []
-    for year in range(2014, 2027):
+    for year in range(2009, 2027):
         for q in range(1, 5):
             if (year, q) > (2026, 3):
                 return out

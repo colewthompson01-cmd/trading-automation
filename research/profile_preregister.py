@@ -114,6 +114,10 @@ MIN_NAMES_OOS = 40  # median rebalance, else the window is too thin to confirm
 
 PHARMA_SIC = {2833, 2834, 2835, 2836}
 SPAC_SIC = {6770}
+# Already stated above: the 60 sessions ending on the signal, and a split of
+# 1-for-5 or worse. Yahoo stores a 1-for-5 as 0.2.
+REVERSE_LOOKBACK = 60
+REVERSE_SPLIT_MAX = 0.2
 
 COST_SPY = 0.0001
 COST_WIDE = 0.0100

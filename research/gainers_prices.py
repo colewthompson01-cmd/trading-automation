@@ -123,22 +123,29 @@ def _batch_to_long(df: pd.DataFrame) -> pd.DataFrame:
     return out
 
 
-def download_prices(tickers: list[str], batch: int = 40) -> None:
+def download_prices(
+    tickers: list[str],
+    batch: int = 40,
+    start: str = START,
+    end: str = END,
+    out_dir: Path | None = None,
+) -> None:
     import yfinance as yf
 
-    PX_DIR.mkdir(parents=True, exist_ok=True)
+    out = PX_DIR if out_dir is None else out_dir
+    out.mkdir(parents=True, exist_ok=True)
     tickers = list(dict.fromkeys(tickers))
     n = (len(tickers) + batch - 1) // batch
-    print(f"[gainers] prices {len(tickers)} tickers, {n} batches", flush=True)
+    print(f"[gainers] prices {len(tickers)} tickers, {n} batches {start} → {end}", flush=True)
     for i in range(n):
-        path = PX_DIR / f"batch_{i:04d}.parquet"
-        done = PX_DIR / f"batch_{i:04d}.done"
+        path = out / f"batch_{i:04d}.parquet"
+        done = out / f"batch_{i:04d}.done"
         if done.exists():
             continue
         chunk = tickers[i * batch:(i + 1) * batch]
         try:
             raw = yf.download(
-                chunk, start=START, end=END, actions=True, auto_adjust=False,
+                chunk, start=start, end=end, actions=True, auto_adjust=False,
                 group_by="column", threads=True, progress=False, timeout=30,
             )
         except Exception as exc:
@@ -151,7 +158,7 @@ def download_prices(tickers: list[str], batch: int = 40) -> None:
             for t in chunk:
                 try:
                     one = yf.download(
-                        [t], start=START, end=END, actions=True, auto_adjust=False,
+                        [t], start=start, end=end, actions=True, auto_adjust=False,
                         group_by="column", threads=False, progress=False, timeout=20,
                     )
                 except Exception:
