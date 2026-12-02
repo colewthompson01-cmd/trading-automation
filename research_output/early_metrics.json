@@ -1,0 +1,3684 @@
+{
+  "preregister_sha256": "52ff3f6c869886b11c3c31870c062d661e5a911d21e91b58852fd2906b90eb78",
+  "engine_sha256": "8bfb083ac350aa973fc43cee018b7942c148013b041c4a7405555577b97b9d1c",
+  "coverage": {
+    "membership_rows": 1262,
+    "tickers_considered": 1002,
+    "yahoo_hit": 705,
+    "delisted_file_hit": 298,
+    "removed_names": 737,
+    "removed_with_price": 519,
+    "removed_missing": 218,
+    "repaired_bars": 2185
+  },
+  "events": {
+    "earn_rows": 57880,
+    "earn_names": 686,
+    "upgrade_rows": 10598,
+    "upgrade_names": 402,
+    "gap_days": 5064
+  },
+  "data_end": "2026-12-01",
+  "critical_t": 2.638257273476751,
+  "family_n": 6,
+  "confirmed": [],
+  "ranking": [
+    {
+      "name": "WF_MA",
+      "test_cagr": 0.1350112174038427,
+      "spy_cagr": 0.13735391260052676,
+      "excess_t": 0.20316110431508388,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "TOP1_MA",
+      "test_cagr": 0.09186017147460679,
+      "spy_cagr": 0.13735391260052676,
+      "excess_t": -0.8385593423691559,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "BEST_PCT",
+      "test_cagr": 0.07720359396890308,
+      "spy_cagr": 0.13735391260052676,
+      "excess_t": -1.4979789492226587,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "TOP2_MA",
+      "test_cagr": 0.0644114179332671,
+      "spy_cagr": 0.13735391260052676,
+      "excess_t": -1.3508541713474684,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "TOP3_MA",
+      "test_cagr": 0.042655589199427135,
+      "spy_cagr": 0.13735391260052676,
+      "excess_t": -2.0052626102870903,
+      "confidence": "none",
+      "confirmed": false
+    },
+    {
+      "name": "USER_MA",
+      "test_cagr": 0.03134135216207601,
+      "spy_cagr": 0.13735391260052676,
+      "excess_t": -1.9961366289811087,
+      "confidence": "none",
+      "confirmed": false
+    }
+  ],
+  "verdicts": {
+    "TOP1_MA": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "test CAGR did not beat SPY",
+        "2018-2021 CAGR did not beat SPY",
+        "2022-end CAGR did not beat SPY",
+        "excess t -0.8385593423691559 on 107 months, bar 2.64",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "TOP2_MA": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "test CAGR did not beat SPY",
+        "2018-2021 CAGR did not beat SPY",
+        "2022-end CAGR did not beat SPY",
+        "excess t -1.3508541713474684 on 107 months, bar 2.64",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "TOP3_MA": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "test CAGR did not beat SPY",
+        "2018-2021 CAGR did not beat SPY",
+        "2022-end CAGR did not beat SPY",
+        "excess t -2.0052626102870903 on 107 months, bar 2.64",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "USER_MA": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "test CAGR did not beat SPY",
+        "2018-2021 CAGR did not beat SPY",
+        "2022-end CAGR did not beat SPY",
+        "excess t -1.9961366289811087 on 107 months, bar 2.64",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "BEST_PCT": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "test CAGR did not beat SPY",
+        "2018-2021 CAGR did not beat SPY",
+        "excess t -1.4979789492226587 on 107 months, bar 2.64",
+        "after-tax wealth did not beat SPY"
+      ]
+    },
+    "WF_MA": {
+      "confirmed": false,
+      "confidence": "none",
+      "reasons": [
+        "test CAGR did not beat SPY",
+        "2018-2021 CAGR did not beat SPY",
+        "excess t 0.20316110431508388 on 107 months, bar 2.64",
+        "after-tax wealth did not beat SPY"
+      ]
+    }
+  },
+  "results": {
+    "TOP1_MA": {
+      "TEST": {
+        "start": "2018-01-02",
+        "end": "2026-12-01",
+        "cagr": 0.09186017147460679,
+        "spy_cagr": 0.13735391260052676,
+        "end_wealth": 10942.164479957877,
+        "spy_wealth": 15743.282743354905,
+        "max_dd": -0.2906223729365969,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -0.8385593423691559,
+        "n_periods": 107,
+        "months_ahead": 0.4392523364485981,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": -0.0313232630611181,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.14721740913731396,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.21213998760110941,
+            "spy": 0.18316605135810082,
+            "lagged": false
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.18138340862872915,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.26356552160982427,
+            "spy": -0.18164268065378486,
+            "lagged": true
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.1338183823007144,
+            "spy": 0.26161348951409846,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.23784801442103354,
+            "spy": 0.2487515683533652,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.09664560164243663,
+            "spy": 0.17712522444776235,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.24477081271589518,
+            "spy": 0.09221873980263817,
+            "lagged": false
+          }
+        ],
+        "years_lagged": 6,
+        "years_n": 9,
+        "trades": {
+          "n": 243,
+          "win_rate": 0.5102880658436214,
+          "avg_win": 0.15220203397709667,
+          "avg_loss": -0.08914005311335402,
+          "avg_ret": 0.03401393371469489,
+          "avg_hold_days": 70.57201646090535,
+          "top5_share_of_net": 0.6667087715261794,
+          "top5_share_of_gross": 0.24860822519788903,
+          "still_open": 6,
+          "gross_win": 14528.079295794965,
+          "net_pnl": 5417.357868254716,
+          "top5_pnl": 3611.8000092617835
+        },
+        "avg_names": 5.304328424810352,
+        "time_in_market": 0.9888442659526997,
+        "interest": 524.8066117031623,
+        "aftertax_wealth": 8883.557623809056,
+        "aftertax_spy": 13593.219258296382,
+        "aftertax_cagr": 0.06662070329898206,
+        "tax_paid": 1586.2418463445458
+      },
+      "TEST_A": {
+        "start": "2018-01-02",
+        "end": "2021-12-31",
+        "cagr": 0.11615235842622629,
+        "spy_cagr": 0.17424145236928656,
+        "end_wealth": 7755.371562099298,
+        "spy_wealth": 9497.68285617534,
+        "max_dd": -0.16212402794122716,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -0.7816453925991431,
+        "n_periods": 47,
+        "months_ahead": 0.3829787234042553,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": -0.0313232630611181,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.14721740913731396,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.21213998760110941,
+            "spy": 0.18316605135810082,
+            "lagged": false
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.18138340862872915,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 2,
+        "years_n": 4,
+        "trades": {
+          "n": 108,
+          "win_rate": 0.5833333333333334,
+          "avg_win": 0.1281781123383787,
+          "avg_loss": -0.08415266738908703,
+          "avg_ret": 0.039706954118601305,
+          "avg_hold_days": 70.47222222222223,
+          "top5_share_of_net": 0.5899371371359785,
+          "top5_share_of_gross": 0.30277383157420995,
+          "still_open": 6,
+          "gross_win": 5230.500508009785,
+          "net_pnl": 2684.4532750545354,
+          "top5_pnl": 1583.6586798609742
+        },
+        "avg_names": 5.251984126984127,
+        "time_in_market": 0.9801587301587301,
+        "interest": 70.91828704476647,
+        "aftertax_wealth": 6919.621803031797,
+        "aftertax_spy": 8597.366411066832,
+        "aftertax_cagr": 0.08474197980192355,
+        "tax_paid": 784.0708772946791
+      },
+      "TEST_B": {
+        "start": "2022-01-03",
+        "end": "2026-12-01",
+        "cagr": 0.09268142760815135,
+        "spy_cagr": 0.10774796331925107,
+        "end_wealth": 7725.624688094244,
+        "spy_wealth": 8262.837038066313,
+        "max_dd": -0.2289850910953326,
+        "spy_dd": -0.24470877664681956,
+        "excess_t": -0.3652042572143741,
+        "n_periods": 59,
+        "months_ahead": 0.4915254237288136,
+        "years": [
+          {
+            "year": 2022,
+            "sleeve": -0.19048351609067204,
+            "spy": -0.13603009949353762,
+            "lagged": true
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.1338183823007142,
+            "spy": 0.2614946428549505,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.23784801442103465,
+            "spy": 0.2486583680408745,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.09664560164243619,
+            "spy": 0.17707129300172042,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.24477081271589585,
+            "spy": 0.09219857162757705,
+            "lagged": false
+          }
+        ],
+        "years_lagged": 4,
+        "years_n": 5,
+        "trades": {
+          "n": 134,
+          "win_rate": 0.4701492537313433,
+          "avg_win": 0.17575063748309333,
+          "avg_loss": -0.08976661254525661,
+          "avg_ret": 0.03506612440837058,
+          "avg_hold_days": 70.31343283582089,
+          "top5_share_of_net": 1.0423485443922262,
+          "top5_share_of_gross": 0.3717141118206361,
+          "still_open": 6,
+          "gross_win": 6743.560857911023,
+          "net_pnl": 2404.835453834109,
+          "top5_pnl": 2506.6767348068024
+        },
+        "avg_names": 5.2895377128953776,
+        "time_in_market": 0.991889699918897,
+        "interest": 320.7892342601246,
+        "aftertax_wealth": 6871.191280586673,
+        "aftertax_spy": 7609.496178991016,
+        "aftertax_cagr": 0.06690183157593177,
+        "tax_paid": 764.2893962959623
+      }
+    },
+    "TOP2_MA": {
+      "TEST": {
+        "start": "2018-01-02",
+        "end": "2026-12-01",
+        "cagr": 0.0644114179332671,
+        "spy_cagr": 0.13735391260052676,
+        "end_wealth": 8720.91535818217,
+        "spy_wealth": 15743.282743354905,
+        "max_dd": -0.2957668254040866,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -1.3508541713474684,
+        "n_periods": 107,
+        "months_ahead": 0.3925233644859813,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": 0.029505687300983796,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.09485641784507148,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.08170473281988055,
+            "spy": 0.18316605135810082,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.11112818224206467,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.2539297234955352,
+            "spy": -0.18164268065378486,
+            "lagged": true
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.19992382752576154,
+            "spy": 0.26161348951409846,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.18129823715479731,
+            "spy": 0.2487515683533652,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": -0.010630775298857809,
+            "spy": 0.17712522444776235,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.24596285566166798,
+            "spy": 0.09221873980263817,
+            "lagged": false
+          }
+        ],
+        "years_lagged": 7,
+        "years_n": 9,
+        "trades": {
+          "n": 211,
+          "win_rate": 0.47393364928909953,
+          "avg_win": 0.15955917936505884,
+          "avg_loss": -0.09140595327045613,
+          "avg_ret": 0.027534867883816365,
+          "avg_hold_days": 69.37440758293839,
+          "top5_share_of_net": 0.9113425043489569,
+          "top5_share_of_gross": 0.2613353769383582,
+          "still_open": 4,
+          "gross_win": 11002.961183897949,
+          "net_pnl": 3155.194665792815,
+          "top5_pnl": 2875.4630084320943
+        },
+        "avg_names": 4.518072289156627,
+        "time_in_market": 0.9776885319053994,
+        "interest": 565.7206923893597,
+        "aftertax_wealth": 7501.189351676781,
+        "aftertax_spy": 13593.219258296382,
+        "aftertax_cagr": 0.04656757837414571,
+        "tax_paid": 1021.6125520933323
+      },
+      "TEST_A": {
+        "start": "2018-01-02",
+        "end": "2021-12-31",
+        "cagr": 0.07560355847883682,
+        "spy_cagr": 0.17424145236928656,
+        "end_wealth": 6689.684062568167,
+        "spy_wealth": 9497.68285617534,
+        "max_dd": -0.13673913799006066,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -1.3554683550752935,
+        "n_periods": 47,
+        "months_ahead": 0.3404255319148936,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": 0.029505687300983796,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.09485641784507148,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.08170473281988055,
+            "spy": 0.18316605135810082,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.11112818224206467,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 3,
+        "years_n": 4,
+        "trades": {
+          "n": 89,
+          "win_rate": 0.550561797752809,
+          "avg_win": 0.12959788428945654,
+          "avg_loss": -0.0901573180792005,
+          "avg_ret": 0.030831501202419676,
+          "avg_hold_days": 70.93258426966293,
+          "top5_share_of_net": 0.7112772247925438,
+          "top5_share_of_gross": 0.27786586233293,
+          "still_open": 5,
+          "gross_win": 4092.873572877757,
+          "net_pnl": 1598.9122174958466,
+          "top5_pnl": 1137.269844747338
+        },
+        "avg_names": 4.342261904761905,
+        "time_in_market": 0.9672619047619048,
+        "interest": 90.77184507232379,
+        "aftertax_wealth": 6180.945968984713,
+        "aftertax_spy": 8597.366411066832,
+        "aftertax_cagr": 0.054515076506331805,
+        "tax_paid": 482.358212683896
+      },
+      "TEST_B": {
+        "start": "2022-01-03",
+        "end": "2026-12-01",
+        "cagr": 0.06554390633305074,
+        "spy_cagr": 0.10774796331925107,
+        "end_wealth": 6828.366698210365,
+        "spy_wealth": 8262.837038066313,
+        "max_dd": -0.2740354667064362,
+        "spy_dd": -0.24470877664681956,
+        "excess_t": -0.7115508221186803,
+        "n_periods": 59,
+        "months_ahead": 0.423728813559322,
+        "years": [
+          {
+            "year": 2022,
+            "sleeve": -0.22104430378579099,
+            "spy": -0.13603009949353762,
+            "lagged": true
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.19992382752576288,
+            "spy": 0.2614946428549505,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.1812982371547982,
+            "spy": 0.2486583680408745,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": -0.010630775298857698,
+            "spy": 0.17707129300172042,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.24596285566166753,
+            "spy": 0.09219857162757705,
+            "lagged": false
+          }
+        ],
+        "years_lagged": 4,
+        "years_n": 5,
+        "trades": {
+          "n": 122,
+          "win_rate": 0.4344262295081967,
+          "avg_win": 0.1856004764193346,
+          "avg_loss": -0.09279230589013215,
+          "avg_ret": 0.028148820850865716,
+          "avg_hold_days": 67.61475409836065,
+          "top5_share_of_net": 1.545916968717888,
+          "top5_share_of_gross": 0.40497752267879256,
+          "still_open": 4,
+          "gross_win": 5559.447453998929,
+          "net_pnl": 1456.3856293334152,
+          "top5_pnl": 2251.4512573834068
+        },
+        "avg_names": 4.627737226277373,
+        "time_in_market": 0.9764801297648013,
+        "interest": 371.9810688769432,
+        "aftertax_wealth": 6275.768235248896,
+        "aftertax_spy": 7609.496178991016,
+        "aftertax_cagr": 0.04738278674812757,
+        "tax_paid": 521.088434115745
+      }
+    },
+    "TOP3_MA": {
+      "TEST": {
+        "start": "2018-01-02",
+        "end": "2026-12-01",
+        "cagr": 0.042655589199427135,
+        "spy_cagr": 0.13735391260052676,
+        "end_wealth": 7254.978401803327,
+        "spy_wealth": 15743.282743354905,
+        "max_dd": -0.2698997388184342,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -2.0052626102870903,
+        "n_periods": 107,
+        "months_ahead": 0.42990654205607476,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": -0.03120984400213722,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.08827524923837071,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": -0.0072292243811447054,
+            "spy": 0.18316605135810082,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.06101581888176755,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.19876038278999908,
+            "spy": -0.18164268065378486,
+            "lagged": true
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.20153700781575146,
+            "spy": 0.26161348951409846,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.16691266966967988,
+            "spy": 0.2487515683533652,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.005479384623779948,
+            "spy": 0.17712522444776235,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.17122119460806484,
+            "spy": 0.09221873980263817,
+            "lagged": false
+          }
+        ],
+        "years_lagged": 7,
+        "years_n": 9,
+        "trades": {
+          "n": 170,
+          "win_rate": 0.5,
+          "avg_win": 0.12636266240749633,
+          "avg_loss": -0.0953013944336056,
+          "avg_ret": 0.015530633986945347,
+          "avg_hold_days": 68.2,
+          "top5_share_of_net": 1.080580459969554,
+          "top5_share_of_gross": 0.2465247984140586,
+          "still_open": 3,
+          "gross_win": 7014.653942901658,
+          "net_pnl": 1600.3307604386407,
+          "top5_pnl": 1729.2861492182128
+        },
+        "avg_names": 3.566265060240964,
+        "time_in_market": 0.9352967425256582,
+        "interest": 654.6476413646742,
+        "aftertax_wealth": 6545.678460826252,
+        "aftertax_spy": 13593.219258296382,
+        "aftertax_cagr": 0.030687670600538564,
+        "tax_paid": 631.3334558304382
+      },
+      "TEST_A": {
+        "start": "2018-01-02",
+        "end": "2021-12-31",
+        "cagr": 0.023393781855280515,
+        "spy_cagr": 0.17424145236928656,
+        "end_wealth": 5483.856838509464,
+        "spy_wealth": 9497.68285617534,
+        "max_dd": -0.12602225709873693,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -2.129432397821407,
+        "n_periods": 47,
+        "months_ahead": 0.40425531914893614,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": -0.03120984400213722,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.08827524923837071,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": -0.0072292243811447054,
+            "spy": 0.18316605135810082,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.06101581888176755,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 3,
+        "years_n": 4,
+        "trades": {
+          "n": 75,
+          "win_rate": 0.52,
+          "avg_win": 0.10670059827347493,
+          "avg_loss": -0.09413169656372618,
+          "avg_ret": 0.010301096751618404,
+          "avg_hold_days": 65.72,
+          "top5_share_of_net": 2.777021116250715,
+          "top5_share_of_gross": 0.415802045299282,
+          "still_open": 5,
+          "gross_win": 2548.8553633481633,
+          "net_pnl": 381.6388960999634,
+          "top5_pnl": 1059.819273252211
+        },
+        "avg_names": 3.390873015873016,
+        "time_in_market": 0.9246031746031746,
+        "interest": 102.21794240950395,
+        "aftertax_wealth": 5339.235497490429,
+        "aftertax_spy": 8597.366411066832,
+        "aftertax_cagr": 0.016569412643037795,
+        "tax_paid": 138.5609778482031
+      },
+      "TEST_B": {
+        "start": "2022-01-03",
+        "end": "2026-12-01",
+        "cagr": 0.07491042735055364,
+        "spy_cagr": 0.10774796331925107,
+        "end_wealth": 7128.127418618307,
+        "spy_wealth": 8262.837038066313,
+        "max_dd": -0.175270696585217,
+        "spy_dd": -0.24470877664681956,
+        "excess_t": -0.7603171370970028,
+        "n_periods": 59,
+        "months_ahead": 0.4576271186440678,
+        "years": [
+          {
+            "year": 2022,
+            "sleeve": -0.13948092540523027,
+            "spy": -0.13603009949353762,
+            "lagged": true
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.2015370078157508,
+            "spy": 0.2614946428549505,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.16691266966968032,
+            "spy": 0.2486583680408745,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.00547938462377906,
+            "spy": 0.17707129300172042,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.17122119460806395,
+            "spy": 0.09219857162757705,
+            "lagged": false
+          }
+        ],
+        "years_lagged": 4,
+        "years_n": 5,
+        "trades": {
+          "n": 95,
+          "win_rate": 0.5157894736842106,
+          "avg_win": 0.13857284302838954,
+          "avg_loss": -0.09448148358071666,
+          "avg_ret": 0.025725484880822328,
+          "avg_hold_days": 68.88421052631578,
+          "top5_share_of_net": 0.9763934450942761,
+          "top5_share_of_gross": 0.3416636755138916,
+          "still_open": 3,
+          "gross_win": 4529.831629057356,
+          "net_pnl": 1585.0976177880614,
+          "top5_pnl": 1547.6789238428153
+        },
+        "avg_names": 3.6504460665044607,
+        "time_in_market": 0.9286293592862936,
+        "interest": 543.0298008302431,
+        "aftertax_wealth": 6471.209279878315,
+        "aftertax_spy": 7609.496178991016,
+        "aftertax_cagr": 0.05394643369641505,
+        "tax_paid": 600.9164664291711
+      }
+    },
+    "USER_MA": {
+      "TEST": {
+        "start": "2018-01-02",
+        "end": "2026-12-01",
+        "cagr": 0.03134135216207601,
+        "spy_cagr": 0.13735391260052676,
+        "end_wealth": 6582.7673995400155,
+        "spy_wealth": 15743.282743354905,
+        "max_dd": -0.09471928425184217,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -1.9961366289811087,
+        "n_periods": 107,
+        "months_ahead": 0.38317757009345793,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": 0.04924595897349593,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.019006166772564725,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": -0.021376177170293165,
+            "spy": 0.18316605135810082,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": -0.023353869914993775,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.0001248676683188732,
+            "spy": -0.18164268065378486,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.05214753475293321,
+            "spy": 0.26161348951409846,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.12659637123999135,
+            "spy": 0.2487515683533652,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.021137327439769482,
+            "spy": 0.17712522444776235,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.06742379496940165,
+            "spy": 0.09221873980263817,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 7,
+        "years_n": 9,
+        "trades": {
+          "n": 31,
+          "win_rate": 0.3870967741935484,
+          "avg_win": 0.19853657898373225,
+          "avg_loss": -0.08851078788838507,
+          "avg_ret": 0.02260432186856356,
+          "avg_hold_days": 63.38709677419355,
+          "top5_share_of_net": 3.2161736098979343,
+          "top5_share_of_gross": 0.7993027141228795,
+          "still_open": 0,
+          "gross_win": 1575.113799112098,
+          "net_pnl": 391.4567083095536,
+          "top5_pnl": 1258.9927346826998
+        },
+        "avg_names": 0.6028558679161089,
+        "time_in_market": 0.38063364569388664,
+        "interest": 1191.3106912304786,
+        "aftertax_wealth": 6085.277600647195,
+        "aftertax_spy": 13593.219258296382,
+        "aftertax_cagr": 0.02228702325606613,
+        "tax_paid": 443.2824002643447
+      },
+      "TEST_A": {
+        "start": "2018-01-02",
+        "end": "2021-12-31",
+        "cagr": 0.0047534320889408566,
+        "spy_cagr": 0.17424145236928656,
+        "end_wealth": 5095.616327813735,
+        "spy_wealth": 9497.68285617534,
+        "max_dd": -0.07041121717914567,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -1.9204338994130645,
+        "n_periods": 47,
+        "months_ahead": 0.2978723404255319,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": 0.04924595897349593,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.019006166772564725,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": -0.021376177170293165,
+            "spy": 0.18316605135810082,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": -0.023353869914993775,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 3,
+        "years_n": 4,
+        "trades": {
+          "n": 10,
+          "win_rate": 0.4,
+          "avg_win": 0.1210241246341307,
+          "avg_loss": -0.10769726416680057,
+          "avg_ret": -0.01620870864642806,
+          "avg_hold_days": 42.1,
+          "top5_share_of_net": null,
+          "top5_share_of_gross": 0.934197698976683,
+          "still_open": 1,
+          "gross_win": 303.47656655830275,
+          "net_pnl": -119.03225285242044,
+          "top5_pnl": 283.50711017211063
+        },
+        "avg_names": 0.2916666666666667,
+        "time_in_market": 0.22420634920634921,
+        "interest": 214.64858066616895,
+        "aftertax_wealth": 4995.087994651267,
+        "aftertax_spy": 8597.366411066832,
+        "aftertax_cagr": -0.0002460275505440368,
+        "tax_paid": 103.00853352894437
+      },
+      "TEST_B": {
+        "start": "2022-01-03",
+        "end": "2026-12-01",
+        "cagr": 0.058395536599407105,
+        "spy_cagr": 0.10774796331925107,
+        "end_wealth": 6606.420424727149,
+        "spy_wealth": 8262.837038066313,
+        "max_dd": -0.07314659723308437,
+        "spy_dd": -0.24470877664681956,
+        "excess_t": -1.0074070487363043,
+        "n_periods": 59,
+        "months_ahead": 0.4406779661016949,
+        "years": [
+          {
+            "year": 2022,
+            "sleeve": 0.02255826299473429,
+            "spy": -0.13603009949353762,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.05214753475293432,
+            "spy": 0.2614946428549505,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.126596371239992,
+            "spy": 0.2486583680408745,
+            "lagged": true
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.021137327439768372,
+            "spy": 0.17707129300172042,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.06742379496940165,
+            "spy": 0.09219857162757705,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 4,
+        "years_n": 5,
+        "trades": {
+          "n": 21,
+          "win_rate": 0.42857142857142855,
+          "avg_win": 0.21706042559901728,
+          "avg_loss": -0.07614692859335595,
+          "avg_ret": 0.049513366060518295,
+          "avg_hold_days": 72.57142857142857,
+          "top5_share_of_net": 1.823685504920696,
+          "top5_share_of_gross": 0.8706319733576681,
+          "still_open": 0,
+          "gross_win": 1311.7379523221912,
+          "net_pnl": 626.2269447648422,
+          "top5_pnl": 1142.041001958416
+        },
+        "avg_names": 0.8475263584752636,
+        "time_in_market": 0.49878345498783455,
+        "interest": 980.1934799623152,
+        "aftertax_wealth": 6113.095781719856,
+        "aftertax_spy": 7609.496178991016,
+        "aftertax_cagr": 0.041794333114914206,
+        "tax_paid": 454.6447559137488
+      }
+    },
+    "BEST_PCT": {
+      "TEST": {
+        "start": "2018-01-02",
+        "end": "2026-12-01",
+        "cagr": 0.07720359396890308,
+        "spy_cagr": 0.13735391260052676,
+        "end_wealth": 9700.59541792718,
+        "spy_wealth": 15743.282743354905,
+        "max_dd": -0.22300133261182575,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -1.4979789492226587,
+        "n_periods": 107,
+        "months_ahead": 0.4392523364485981,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": -0.011951748116014183,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.13276829499709075,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.17308346454946766,
+            "spy": 0.18316605135810082,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.10270687190675387,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.17485285627768865,
+            "spy": -0.18164268065378486,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.15182872031898298,
+            "spy": 0.26161348951409846,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.28138537278706277,
+            "spy": 0.2487515683533652,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.04517398910826431,
+            "spy": 0.17712522444776235,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.06852503213487093,
+            "spy": 0.09221873980263817,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 6,
+        "years_n": 9,
+        "trades": {
+          "n": 65,
+          "win_rate": 0.4307692307692308,
+          "avg_win": 0.5040607102130508,
+          "avg_loss": -0.14468828640059883,
+          "avg_ret": 0.13477281983297332,
+          "avg_hold_days": 291.46153846153845,
+          "top5_share_of_net": 0.9077012978585773,
+          "top5_share_of_gross": 0.5361165960842011,
+          "still_open": 6,
+          "gross_win": 6555.219570100601,
+          "net_pnl": 3871.7164014173563,
+          "top5_pnl": 3514.362002506875
+        },
+        "avg_names": 5.835341365461847,
+        "time_in_market": 0.9919678714859438,
+        "interest": 828.8790165098203,
+        "aftertax_wealth": 8531.153812392073,
+        "aftertax_spy": 13593.219258296382,
+        "aftertax_cagr": 0.06178703416564879,
+        "tax_paid": 999.0963441577596
+      },
+      "TEST_A": {
+        "start": "2018-01-02",
+        "end": "2021-12-31",
+        "cagr": 0.0929917164206393,
+        "spy_cagr": 0.17424145236928656,
+        "end_wealth": 7132.241366589542,
+        "spy_wealth": 9497.68285617534,
+        "max_dd": -0.12359596134329065,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -1.1871418617677874,
+        "n_periods": 47,
+        "months_ahead": 0.425531914893617,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": -0.011951748116014183,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.13276829499709075,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.17308346454946766,
+            "spy": 0.18316605135810082,
+            "lagged": true
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.10270687190675387,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 3,
+        "years_n": 4,
+        "trades": {
+          "n": 23,
+          "win_rate": 0.6086956521739131,
+          "avg_win": 0.4727265243944389,
+          "avg_loss": -0.1615073028194274,
+          "avg_ret": 0.2245480702672738,
+          "avg_hold_days": 368.4782608695652,
+          "top5_share_of_net": 0.8978904906517083,
+          "top5_share_of_gross": 0.705066979899774,
+          "still_open": 6,
+          "gross_win": 2564.224167304179,
+          "net_pnl": 2013.5526639946047,
+          "top5_pnl": 1807.9497894271701
+        },
+        "avg_names": 5.819444444444445,
+        "time_in_market": 0.9821428571428571,
+        "interest": 118.68870259493919,
+        "aftertax_wealth": 6674.549747655159,
+        "aftertax_spy": 8597.366411066832,
+        "aftertax_cagr": 0.07499386306413403,
+        "tax_paid": 440.79518974199755
+      },
+      "TEST_B": {
+        "start": "2022-01-03",
+        "end": "2026-12-01",
+        "cagr": 0.10936889107191017,
+        "spy_cagr": 0.10774796331925107,
+        "end_wealth": 8322.359924856999,
+        "spy_wealth": 8262.837038066313,
+        "max_dd": -0.13270931863464863,
+        "spy_dd": -0.24470877664681956,
+        "excess_t": -0.24205734049091865,
+        "n_periods": 59,
+        "months_ahead": 0.5254237288135594,
+        "years": [
+          {
+            "year": 2022,
+            "sleeve": -0.07985180938428038,
+            "spy": -0.13603009949353762,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.18743146905950603,
+            "spy": 0.2614946428549505,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.36093832517281066,
+            "spy": 0.2486583680408745,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.07326008083757252,
+            "spy": 0.17707129300172042,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.04524258444025686,
+            "spy": 0.09219857162757705,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 3,
+        "years_n": 5,
+        "trades": {
+          "n": 40,
+          "win_rate": 0.425,
+          "avg_win": 0.6067674726688009,
+          "avg_loss": -0.14473761978081406,
+          "avg_ret": 0.17465204451027233,
+          "avg_hold_days": 257.8,
+          "top5_share_of_net": 1.0664996402457432,
+          "top5_share_of_gross": 0.6915295778783985,
+          "still_open": 6,
+          "gross_win": 4206.67610690538,
+          "net_pnl": 2727.6530086865478,
+          "top5_pnl": 2909.0409524794222
+        },
+        "avg_names": 5.767234387672344,
+        "time_in_market": 0.9959448499594485,
+        "interest": 594.7069161704511,
+        "aftertax_wealth": 7526.783556099063,
+        "aftertax_spy": 7609.496178991016,
+        "aftertax_cagr": 0.08689283486112509,
+        "tax_paid": 737.3731950658155
+      }
+    },
+    "WF_MA": {
+      "TEST": {
+        "start": "2018-01-02",
+        "end": "2026-12-01",
+        "cagr": 0.1350112174038427,
+        "spy_cagr": 0.13735391260052676,
+        "end_wealth": 15456.64069293506,
+        "spy_wealth": 15743.282743354905,
+        "max_dd": -0.21744819493009426,
+        "spy_dd": -0.336904077876266,
+        "excess_t": 0.20316110431508388,
+        "n_periods": 107,
+        "months_ahead": 0.45794392523364486,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": -0.0313232630611181,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.14721740913731396,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.21213998760110941,
+            "spy": 0.18316605135810082,
+            "lagged": false
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.18138340862872915,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          },
+          {
+            "year": 2022,
+            "sleeve": -0.0040793231298117405,
+            "spy": -0.18164268065378486,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.09101749447091301,
+            "spy": 0.26161348951409846,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.2706179583173458,
+            "spy": 0.2487515683533652,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.12111095565174379,
+            "spy": 0.17712522444776235,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.2876340487656004,
+            "spy": 0.09221873980263817,
+            "lagged": false
+          }
+        ],
+        "years_lagged": 4,
+        "years_n": 9,
+        "trades": {
+          "n": 267,
+          "win_rate": 0.4943820224719101,
+          "avg_win": 0.19688727213102847,
+          "avg_loss": -0.104106797524692,
+          "avg_ret": 0.044699259383754075,
+          "avg_hold_days": 67.21722846441948,
+          "top5_share_of_net": 0.4836011777128643,
+          "top5_share_of_gross": 0.20173791218001697,
+          "still_open": 6,
+          "gross_win": 23431.31608163145,
+          "net_pnl": 9774.551849302996,
+          "top5_pnl": 4726.984785938384
+        },
+        "avg_names": 5.559125390450692,
+        "time_in_market": 0.9910754127621597,
+        "interest": 682.0888436320794,
+        "aftertax_wealth": 11589.15122194185,
+        "aftertax_spy": 13593.219258296382,
+        "aftertax_cagr": 0.09892115169301774,
+        "tax_paid": 2691.343456849489
+      },
+      "TEST_A": {
+        "start": "2018-01-02",
+        "end": "2021-12-31",
+        "cagr": 0.11615235842622629,
+        "spy_cagr": 0.17424145236928656,
+        "end_wealth": 7755.371562099298,
+        "spy_wealth": 9497.68285617534,
+        "max_dd": -0.16212402794122716,
+        "spy_dd": -0.336904077876266,
+        "excess_t": -0.7816453925991431,
+        "n_periods": 47,
+        "months_ahead": 0.3829787234042553,
+        "years": [
+          {
+            "year": 2018,
+            "sleeve": -0.0313232630611181,
+            "spy": -0.0964956062880511,
+            "lagged": false
+          },
+          {
+            "year": 2019,
+            "sleeve": 0.14721740913731396,
+            "spy": 0.31192627038948517,
+            "lagged": true
+          },
+          {
+            "year": 2020,
+            "sleeve": 0.21213998760110941,
+            "spy": 0.18316605135810082,
+            "lagged": false
+          },
+          {
+            "year": 2021,
+            "sleeve": 0.18138340862872915,
+            "spy": 0.2870847818071103,
+            "lagged": true
+          }
+        ],
+        "years_lagged": 2,
+        "years_n": 4,
+        "trades": {
+          "n": 108,
+          "win_rate": 0.5833333333333334,
+          "avg_win": 0.1281781123383787,
+          "avg_loss": -0.08415266738908703,
+          "avg_ret": 0.039706954118601305,
+          "avg_hold_days": 70.47222222222223,
+          "top5_share_of_net": 0.5899371371359785,
+          "top5_share_of_gross": 0.30277383157420995,
+          "still_open": 6,
+          "gross_win": 5230.500508009785,
+          "net_pnl": 2684.4532750545354,
+          "top5_pnl": 1583.6586798609742
+        },
+        "avg_names": 5.251984126984127,
+        "time_in_market": 0.9801587301587301,
+        "interest": 70.91828704476647,
+        "aftertax_wealth": 6919.621803031797,
+        "aftertax_spy": 8597.366411066832,
+        "aftertax_cagr": 0.08474197980192355,
+        "tax_paid": 784.0708772946791
+      },
+      "TEST_B": {
+        "start": "2022-01-03",
+        "end": "2026-12-01",
+        "cagr": 0.14888541016845847,
+        "spy_cagr": 0.10774796331925107,
+        "end_wealth": 9882.489766935261,
+        "spy_wealth": 8262.837038066313,
+        "max_dd": -0.21744819493009415,
+        "spy_dd": -0.24470877664681956,
+        "excess_t": 0.5098947175655656,
+        "n_periods": 59,
+        "months_ahead": 0.5254237288135594,
+        "years": [
+          {
+            "year": 2022,
+            "sleeve": 0.021205430677416093,
+            "spy": -0.13603009949353762,
+            "lagged": false
+          },
+          {
+            "year": 2023,
+            "sleeve": 0.09077997890071154,
+            "spy": 0.2614946428549505,
+            "lagged": true
+          },
+          {
+            "year": 2024,
+            "sleeve": 0.27061795831734536,
+            "spy": 0.2486583680408745,
+            "lagged": false
+          },
+          {
+            "year": 2025,
+            "sleeve": 0.12111095565174401,
+            "spy": 0.17707129300172042,
+            "lagged": true
+          },
+          {
+            "year": 2026,
+            "sleeve": 0.2876340487656017,
+            "spy": 0.09219857162757705,
+            "lagged": false
+          }
+        ],
+        "years_lagged": 2,
+        "years_n": 5,
+        "trades": {
+          "n": 162,
+          "win_rate": 0.4382716049382716,
+          "avg_win": 0.2522469062839714,
+          "avg_loss": -0.11345479646615458,
+          "avg_ret": 0.046821875726801854,
+          "avg_hold_days": 63.53086419753087,
+          "top5_share_of_net": 0.6729322750129844,
+          "top5_share_of_gross": 0.25782675781647196,
+          "still_open": 6,
+          "gross_win": 11722.15552321767,
+          "net_pnl": 4491.217712976162,
+          "top5_pnl": 3022.2853531716614
+        },
+        "avg_names": 5.792376317923763,
+        "time_in_market": 0.9959448499594485,
+        "interest": 391.2720539590946,
+        "aftertax_wealth": 8322.565344591936,
+        "aftertax_spy": 7609.496178991016,
+        "aftertax_cagr": 0.10937446905663517,
+        "tax_paid": 1357.104154833329
+      }
+    }
+  },
+  "rules": {
+    "ranked_features": [
+      "earn_gap",
+      "vol_2x",
+      "vol_expand",
+      "rs90",
+      "upgrade_20d",
+      "accum",
+      "obv_up",
+      "up_weeks_3",
+      "sector_top2",
+      "new_high_252",
+      "ma_stack",
+      "ath",
+      "new_high_756"
+    ],
+    "thin_menu": false,
+    "user_gap_feature": "earn_gap",
+    "family": [
+      {
+        "name": "TOP1_MA",
+        "parts": [
+          "earn_gap"
+        ],
+        "exit": "ma"
+      },
+      {
+        "name": "TOP2_MA",
+        "parts": [
+          "earn_gap",
+          "vol_2x"
+        ],
+        "exit": "ma"
+      },
+      {
+        "name": "TOP3_MA",
+        "parts": [
+          "earn_gap",
+          "vol_2x",
+          "vol_expand"
+        ],
+        "exit": "ma"
+      },
+      {
+        "name": "USER_MA",
+        "parts": [
+          "new_high_252",
+          "rs90",
+          "sector_top2",
+          "earn_gap"
+        ],
+        "exit": "ma"
+      },
+      {
+        "name": "BEST_PCT",
+        "parts": [
+          "earn_gap"
+        ],
+        "exit": "pct"
+      },
+      {
+        "name": "WF_MA",
+        "parts": [
+          "(re-ranked each year)"
+        ],
+        "exit": "ma"
+      }
+    ],
+    "best_entry_for_percent_exit": "TOP1_MA",
+    "train_cagr": [
+      {
+        "name": "TOP1_MA",
+        "parts": [
+          "earn_gap"
+        ],
+        "train_cagr": 0.07292707721084102
+      },
+      {
+        "name": "TOP2_MA",
+        "parts": [
+          "earn_gap",
+          "vol_2x"
+        ],
+        "train_cagr": 0.07027929054885629
+      },
+      {
+        "name": "TOP3_MA",
+        "parts": [
+          "earn_gap",
+          "vol_2x",
+          "vol_expand"
+        ],
+        "train_cagr": 0.0494943751215422
+      },
+      {
+        "name": "USER_MA",
+        "parts": [
+          "new_high_252",
+          "rs90",
+          "sector_top2",
+          "earn_gap"
+        ],
+        "train_cagr": 0.011212322830836507
+      }
+    ],
+    "walk_forward": {
+      "2018": {
+        "feature": "earn_gap",
+        "lift": 3.8364962059176766,
+        "precision": 0.010174418604651164,
+        "n": 688,
+        "base_rate": 0.0026520079933762056
+      },
+      "2019": {
+        "feature": "earn_gap",
+        "lift": 3.663275571682096,
+        "precision": 0.00878293601003764,
+        "n": 797,
+        "base_rate": 0.002397563557033933
+      },
+      "2020": {
+        "feature": "earn_gap",
+        "lift": 3.849265176888304,
+        "precision": 0.008547008547008548,
+        "n": 936,
+        "base_rate": 0.002220426017497147
+      },
+      "2021": {
+        "feature": "earn_gap",
+        "lift": 3.4316596117355136,
+        "precision": 0.007239819004524887,
+        "n": 1105,
+        "base_rate": 0.002109713614883689
+      },
+      "2022": {
+        "feature": "vol_expand",
+        "lift": 2.0627414710602037,
+        "precision": 0.012320378049956601,
+        "n": 41476,
+        "base_rate": 0.005972817351475558
+      },
+      "2023": {
+        "feature": "vol_expand",
+        "lift": 1.9904583878008653,
+        "precision": 0.011650837545617335,
+        "n": 44117,
+        "base_rate": 0.0058533439417890205
+      },
+      "2024": {
+        "feature": "vol_expand",
+        "lift": 1.9383142379288456,
+        "precision": 0.010812588648837544,
+        "n": 48647,
+        "base_rate": 0.005578346605136204
+      },
+      "2025": {
+        "feature": "vol_expand",
+        "lift": 1.9096593309454872,
+        "precision": 0.010469972354567378,
+        "n": 51003,
+        "base_rate": 0.005482638806254314
+      },
+      "2026": {
+        "feature": "vol_expand",
+        "lift": 1.8421384750375602,
+        "precision": 0.01024946464849827,
+        "n": 54637,
+        "base_rate": 0.00556389478173691
+      }
+    }
+  },
+  "precision": {
+    "train_features": {
+      "rs90": {
+        "n": 15870,
+        "n_base": 161101,
+        "precision": 0.003402646502835539,
+        "base_rate": 0.0026443038838989204,
+        "lift": 1.286783460688517,
+        "winners": 54,
+        "median_gain": 0.23825818039743218,
+        "base_median_gain": 0.23128428701633275
+      },
+      "new_high_252": {
+        "n": 6435,
+        "n_base": 161101,
+        "precision": 0.0012432012432012432,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.4701431067628251,
+        "winners": 8,
+        "median_gain": 0.2060577491824418,
+        "base_median_gain": 0.23128428701633275
+      },
+      "new_high_756": {
+        "n": 5032,
+        "n_base": 161101,
+        "precision": 0.000397456279809221,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.15030658247311107,
+        "winners": 2,
+        "median_gain": 0.200064462490118,
+        "base_median_gain": 0.23128428701633275
+      },
+      "ath": {
+        "n": 4052,
+        "n_base": 161101,
+        "precision": 0.0004935834155972359,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.18665911229138568,
+        "winners": 2,
+        "median_gain": 0.19751832269244363,
+        "base_median_gain": 0.23128428701633275
+      },
+      "ma_stack": {
+        "n": 73359,
+        "n_base": 161101,
+        "precision": 0.001117790591474802,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.4227163898525402,
+        "winners": 82,
+        "median_gain": 0.21602771706613466,
+        "base_median_gain": 0.23128428701633275
+      },
+      "vol_2x": {
+        "n": 8263,
+        "n_base": 161101,
+        "precision": 0.004598813990076243,
+        "base_rate": 0.0026443038838989204,
+        "lift": 1.7391397479231758,
+        "winners": 38,
+        "median_gain": 0.2374229922900466,
+        "base_median_gain": 0.23128428701633275
+      },
+      "accum": {
+        "n": 40472,
+        "n_base": 161101,
+        "precision": 0.002347301838307966,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.8876823320498866,
+        "winners": 95,
+        "median_gain": 0.21891784019496707,
+        "base_median_gain": 0.23128428701633275
+      },
+      "obv_up": {
+        "n": 93261,
+        "n_base": 161101,
+        "precision": 0.0022302999110024556,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.8434355539023629,
+        "winners": 208,
+        "median_gain": 0.22082808009739674,
+        "base_median_gain": 0.23128428701633275
+      },
+      "earn_gap": {
+        "n": 688,
+        "n_base": 161101,
+        "precision": 0.010174418604651164,
+        "base_rate": 0.0026443038838989204,
+        "lift": 3.8476737362157447,
+        "winners": 7,
+        "median_gain": 0.24061045142890958,
+        "base_median_gain": 0.23128428701633275
+      },
+      "sector_top2": {
+        "n": 22162,
+        "n_base": 161101,
+        "precision": 0.0014439130042414945,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.5460465467049508,
+        "winners": 32,
+        "median_gain": 0.22676384612306322,
+        "base_median_gain": 0.23128428701633275
+      },
+      "vol_expand": {
+        "n": 24207,
+        "n_base": 161101,
+        "precision": 0.004213657206593134,
+        "base_rate": 0.0026443038838989204,
+        "lift": 1.5934844827215036,
+        "winners": 102,
+        "median_gain": 0.2442097550130422,
+        "base_median_gain": 0.23128428701633275
+      },
+      "up_weeks_3": {
+        "n": 59770,
+        "n_base": 161101,
+        "precision": 0.0019909653672410908,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.7529260836335845,
+        "winners": 119,
+        "median_gain": 0.21875531879029486,
+        "base_median_gain": 0.23128428701633275
+      },
+      "upgrade_20d": {
+        "n": 6345,
+        "n_base": 161101,
+        "precision": 0.002364066193853428,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.8940221312112232,
+        "winners": 15,
+        "median_gain": 0.24051331276505428,
+        "base_median_gain": 0.23128428701633275
+      },
+      "rs80": {
+        "n": 31924,
+        "n_base": 161101,
+        "precision": 0.0021300588898634258,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.8055272704598304,
+        "winners": 68,
+        "median_gain": 0.2300538241301331,
+        "base_median_gain": 0.23128428701633275
+      },
+      "near_high": {
+        "n": 28568,
+        "n_base": 161101,
+        "precision": 0.0010151218146177542,
+        "base_rate": 0.0026443038838989204,
+        "lift": 0.3838899987247297,
+        "winners": 29,
+        "median_gain": 0.2036560186540367,
+        "base_median_gain": 0.23128428701633275
+      },
+      "vol_1_5": {
+        "n": 21224,
+        "n_base": 161101,
+        "precision": 0.003015454202789295,
+        "base_rate": 0.0026443038838989204,
+        "lift": 1.1403584214168034,
+        "winners": 64,
+        "median_gain": 0.236754608763183,
+        "base_median_gain": 0.23128428701633275
+      }
+    },
+    "test_features": {
+      "rs90": {
+        "n": 20026,
+        "n_base": 198752,
+        "precision": 0.02042344951562968,
+        "base_rate": 0.011335734986314603,
+        "lift": 1.8016872783534978,
+        "winners": 409,
+        "median_gain": 0.26724420236970503,
+        "base_median_gain": 0.22793894653594726
+      },
+      "new_high_252": {
+        "n": 6538,
+        "n_base": 198752,
+        "precision": 0.0053533190578158455,
+        "base_rate": 0.011335734986314603,
+        "lift": 0.4722516064709343,
+        "winners": 35,
+        "median_gain": 0.19869712879936752,
+        "base_median_gain": 0.22793894653594726
+      },
+      "new_high_756": {
+        "n": 5313,
+        "n_base": 198752,
+        "precision": 0.004893657067570111,
+        "base_rate": 0.011335734986314603,
+        "lift": 0.431701788501418,
+        "winners": 26,
+        "median_gain": 0.19737080856937617,
+        "base_median_gain": 0.22793894653594726
+      },
+      "ath": {
+        "n": 4968,
+        "n_base": 198752,
+        "precision": 0.004629629629629629,
+        "base_rate": 0.011335734986314603,
+        "lift": 0.4084101855961598,
+        "winners": 23,
+        "median_gain": 0.19657760714625117,
+        "base_median_gain": 0.22793894653594726
+      },
+      "ma_stack": {
+        "n": 77349,
+        "n_base": 198752,
+        "precision": 0.006735704404711115,
+        "base_rate": 0.011335734986314603,
+        "lift": 0.5942009417865706,
+        "winners": 521,
+        "median_gain": 0.2142658583449324,
+        "base_median_gain": 0.22793894653594726
+      },
+      "vol_2x": {
+        "n": 13230,
+        "n_base": 198752,
+        "precision": 0.01436130007558579,
+        "base_rate": 0.011335734986314603,
+        "lift": 1.2669050655227816,
+        "winners": 190,
+        "median_gain": 0.24160562455841073,
+        "base_median_gain": 0.22793894653594726
+      },
+      "accum": {
+        "n": 50259,
+        "n_base": 198752,
+        "precision": 0.008973517181002408,
+        "base_rate": 0.011335734986314603,
+        "lift": 0.7916131765462009,
+        "winners": 451,
+        "median_gain": 0.21523895631551104,
+        "base_median_gain": 0.22793894653594726
+      },
+      "obv_up": {
+        "n": 115053,
+        "n_base": 198752,
+        "precision": 0.009882402023415296,
+        "base_rate": 0.011335734986314603,
+        "lift": 0.8717919072160839,
+        "winners": 1137,
+        "median_gain": 0.21905628006237343,
+        "base_median_gain": 0.22793894653594726
+      },
+      "earn_gap": {
+        "n": 1296,
+        "n_base": 198752,
+        "precision": 0.016975308641975308,
+        "base_rate": 0.011335734986314603,
+        "lift": 1.4975040138525861,
+        "winners": 22,
+        "median_gain": 0.24885849341589739,
+        "base_median_gain": 0.22793894653594726
+      },
+      "sector_top2": {
+        "n": 35781,
+        "n_base": 198752,
+        "precision": 0.014281322489589446,
+        "base_rate": 0.011335734986314603,
+        "lift": 1.2598497148028769,
+        "winners": 511,
+        "median_gain": 0.2598163383480099,
+        "base_median_gain": 0.22793894653594726
+      },
+      "vol_expand": {
+        "n": 31831,
+        "n_base": 198752,
+        "precision": 0.01957211523357733,
+        "base_rate": 0.011335734986314603,
+        "lift": 1.7265854624518249,
+        "winners": 623,
+        "median_gain": 0.24358309597344574,
+        "base_median_gain": 0.22793894653594726
+      },
+      "up_weeks_3": {
+        "n": 73282,
+        "n_base": 198752,
+        "precision": 0.010425479653939576,
+        "base_rate": 0.011335734986314603,
+        "lift": 0.9197003693652013,
+        "winners": 764,
+        "median_gain": 0.21884413219437115,
+        "base_median_gain": 0.22793894653594726
+      },
+      "upgrade_20d": {
+        "n": 12573,
+        "n_base": 198752,
+        "precision": 0.018849916487711765,
+        "base_rate": 0.011335734986314603,
+        "lift": 1.6628755445031906,
+        "winners": 237,
+        "median_gain": 0.24311885127043187,
+        "base_median_gain": 0.22793894653594726
+      },
+      "rs80": {
+        "n": 39816,
+        "n_base": 198752,
+        "precision": 0.013687964637331726,
+        "base_rate": 0.011335734986314603,
+        "lift": 1.2075057024407259,
+        "winners": 545,
+        "median_gain": 0.2464144745821284,
+        "base_median_gain": 0.22793894653594726
+      },
+      "near_high": {
+        "n": 25071,
+        "n_base": 198752,
+        "precision": 0.003749351840772207,
+        "base_rate": 0.011335734986314603,
+        "lift": 0.3307550719294974,
+        "winners": 94,
+        "median_gain": 0.19481885557941303,
+        "base_median_gain": 0.22793894653594726
+      },
+      "vol_1_5": {
+        "n": 29598,
+        "n_base": 198752,
+        "precision": 0.013649570916953848,
+        "base_rate": 0.011335734986314603,
+        "lift": 1.2041187389642305,
+        "winners": 404,
+        "median_gain": 0.23926089104435277,
+        "base_median_gain": 0.22793894653594726
+      }
+    },
+    "rules": {
+      "TOP1_MA": {
+        "parts": [
+          "earn_gap"
+        ],
+        "train": {
+          "n": 688,
+          "n_base": 161101,
+          "precision": 0.010174418604651164,
+          "base_rate": 0.0026443038838989204,
+          "lift": 3.8476737362157447,
+          "winners": 7,
+          "median_gain": 0.24061045142890958,
+          "base_median_gain": 0.23128428701633275
+        },
+        "test": {
+          "n": 1296,
+          "n_base": 198752,
+          "precision": 0.016975308641975308,
+          "base_rate": 0.011335734986314603,
+          "lift": 1.4975040138525861,
+          "winners": 22,
+          "median_gain": 0.24885849341589739,
+          "base_median_gain": 0.22793894653594726
+        }
+      },
+      "TOP2_MA": {
+        "parts": [
+          "earn_gap",
+          "vol_2x"
+        ],
+        "train": {
+          "n": 247,
+          "n_base": 161101,
+          "precision": 0.020242914979757085,
+          "base_rate": 0.0026443038838989204,
+          "lift": 7.655290718671001,
+          "winners": 5,
+          "median_gain": 0.24327463015818407,
+          "base_median_gain": 0.23128428701633275
+        },
+        "test": {
+          "n": 395,
+          "n_base": 198752,
+          "precision": 0.007594936708860759,
+          "base_rate": 0.011335734986314603,
+          "lift": 0.6699994943450926,
+          "winners": 3,
+          "median_gain": 0.22530101232987154,
+          "base_median_gain": 0.22793894653594726
+        }
+      },
+      "TOP3_MA": {
+        "parts": [
+          "earn_gap",
+          "vol_2x",
+          "vol_expand"
+        ],
+        "train": {
+          "n": 130,
+          "n_base": 161101,
+          "precision": 0.023076923076923078,
+          "base_rate": 0.0026443038838989204,
+          "lift": 8.727031419284941,
+          "winners": 3,
+          "median_gain": 0.22493921176578446,
+          "base_median_gain": 0.23128428701633275
+        },
+        "test": {
+          "n": 217,
+          "n_base": 198752,
+          "precision": 0.004608294930875576,
+          "base_rate": 0.011335734986314603,
+          "lift": 0.4065281110081591,
+          "winners": 1,
+          "median_gain": 0.21691420380467297,
+          "base_median_gain": 0.22793894653594726
+        }
+      },
+      "USER_MA": {
+        "parts": [
+          "new_high_252",
+          "rs90",
+          "sector_top2",
+          "earn_gap"
+        ],
+        "train": {
+          "n": 22,
+          "n_base": 161101,
+          "precision": 0.0,
+          "base_rate": 0.0026443038838989204,
+          "lift": 0.0,
+          "winners": 0,
+          "median_gain": 0.35428227502626275,
+          "base_median_gain": 0.23128428701633275
+        },
+        "test": {
+          "n": 28,
+          "n_base": 198752,
+          "precision": 0.07142857142857142,
+          "base_rate": 0.011335734986314603,
+          "lift": 6.301185720626466,
+          "winners": 2,
+          "median_gain": 0.3361466408292232,
+          "base_median_gain": 0.22793894653594726
+        }
+      },
+      "BEST_PCT": {
+        "parts": [
+          "earn_gap"
+        ],
+        "train": {
+          "n": 688,
+          "n_base": 161101,
+          "precision": 0.010174418604651164,
+          "base_rate": 0.0026443038838989204,
+          "lift": 3.8476737362157447,
+          "winners": 7,
+          "median_gain": 0.24061045142890958,
+          "base_median_gain": 0.23128428701633275
+        },
+        "test": {
+          "n": 1296,
+          "n_base": 198752,
+          "precision": 0.016975308641975308,
+          "base_rate": 0.011335734986314603,
+          "lift": 1.4975040138525861,
+          "winners": 22,
+          "median_gain": 0.24885849341589739,
+          "base_median_gain": 0.22793894653594726
+        }
+      },
+      "WF_MA": {
+        "train": {
+          "n": 0,
+          "n_base": 161101,
+          "precision": null,
+          "base_rate": 0.0026443038838989204,
+          "lift": null,
+          "winners": 0,
+          "median_gain": null,
+          "base_median_gain": 0.23128428701633275
+        },
+        "test": {
+          "n": 15444,
+          "n_base": 198752,
+          "precision": 0.014115514115514115,
+          "base_rate": 0.011335734986314603,
+          "lift": 1.245222663775704,
+          "winners": 218,
+          "median_gain": 0.22605488908257143,
+          "base_median_gain": 0.22793894653594726
+        }
+      }
+    }
+  },
+  "recall": {
+    "TOP1_MA": {
+      "train": {
+        "runs": 291,
+        "caught": 6,
+        "recall": 0.020618556701030927,
+        "tradable_runs": 46,
+        "tradable_caught": 6,
+        "tradable_recall": 0.13043478260869565
+      },
+      "test": {
+        "runs": 591,
+        "caught": 23,
+        "recall": 0.038917089678511,
+        "tradable_runs": 238,
+        "tradable_caught": 23,
+        "tradable_recall": 0.09663865546218488
+      }
+    },
+    "TOP2_MA": {
+      "train": {
+        "runs": 291,
+        "caught": 4,
+        "recall": 0.013745704467353952,
+        "tradable_runs": 46,
+        "tradable_caught": 4,
+        "tradable_recall": 0.08695652173913043
+      },
+      "test": {
+        "runs": 591,
+        "caught": 6,
+        "recall": 0.01015228426395939,
+        "tradable_runs": 238,
+        "tradable_caught": 6,
+        "tradable_recall": 0.025210084033613446
+      }
+    },
+    "TOP3_MA": {
+      "train": {
+        "runs": 291,
+        "caught": 4,
+        "recall": 0.013745704467353952,
+        "tradable_runs": 46,
+        "tradable_caught": 4,
+        "tradable_recall": 0.08695652173913043
+      },
+      "test": {
+        "runs": 591,
+        "caught": 4,
+        "recall": 0.00676818950930626,
+        "tradable_runs": 238,
+        "tradable_caught": 4,
+        "tradable_recall": 0.01680672268907563
+      }
+    },
+    "USER_MA": {
+      "train": {
+        "runs": 291,
+        "caught": 0,
+        "recall": 0.0,
+        "tradable_runs": 46,
+        "tradable_caught": 0,
+        "tradable_recall": 0.0
+      },
+      "test": {
+        "runs": 591,
+        "caught": 2,
+        "recall": 0.00338409475465313,
+        "tradable_runs": 238,
+        "tradable_caught": 2,
+        "tradable_recall": 0.008403361344537815
+      }
+    },
+    "BEST_PCT": {
+      "train": {
+        "runs": 291,
+        "caught": 6,
+        "recall": 0.020618556701030927,
+        "tradable_runs": 46,
+        "tradable_caught": 6,
+        "tradable_recall": 0.13043478260869565
+      },
+      "test": {
+        "runs": 591,
+        "caught": 23,
+        "recall": 0.038917089678511,
+        "tradable_runs": 238,
+        "tradable_caught": 23,
+        "tradable_recall": 0.09663865546218488
+      }
+    },
+    "WF_MA": {
+      "train": {
+        "runs": 291,
+        "caught": 0,
+        "recall": 0.0,
+        "tradable_runs": 46,
+        "tradable_caught": 0,
+        "tradable_recall": 0.0
+      },
+      "test": {
+        "runs": 591,
+        "caught": 61,
+        "recall": 0.10321489001692047,
+        "tradable_runs": 238,
+        "tradable_caught": 61,
+        "tradable_recall": 0.25630252100840334
+      }
+    }
+  },
+  "runs": {
+    "n": 928,
+    "n_200": 379,
+    "n_names": 447,
+    "member_at_trough": 304,
+    "member_at_plus25": 301,
+    "eligible_at_plus25": 282,
+    "open_ended": 22,
+    "median_days": 240.0,
+    "median_days_to_plus25": 13.0,
+    "by_year": {
+      "2010": {
+        "n_150": 48,
+        "n_200": 16,
+        "eligible_plus25": 11,
+        "member_trough": 17
+      },
+      "2011": {
+        "n_150": 31,
+        "n_200": 11,
+        "eligible_plus25": 3,
+        "member_trough": 7
+      },
+      "2012": {
+        "n_150": 59,
+        "n_200": 20,
+        "eligible_plus25": 12,
+        "member_trough": 14
+      },
+      "2013": {
+        "n_150": 34,
+        "n_200": 10,
+        "eligible_plus25": 6,
+        "member_trough": 6
+      },
+      "2014": {
+        "n_150": 33,
+        "n_200": 20,
+        "eligible_plus25": 1,
+        "member_trough": 1
+      },
+      "2015": {
+        "n_150": 30,
+        "n_200": 16,
+        "eligible_plus25": 5,
+        "member_trough": 6
+      },
+      "2016": {
+        "n_150": 56,
+        "n_200": 27,
+        "eligible_plus25": 8,
+        "member_trough": 9
+      },
+      "2017": {
+        "n_150": 46,
+        "n_200": 19,
+        "eligible_plus25": 2,
+        "member_trough": 3
+      },
+      "2018": {
+        "n_150": 21,
+        "n_200": 7,
+        "eligible_plus25": 1,
+        "member_trough": 1
+      },
+      "2019": {
+        "n_150": 32,
+        "n_200": 9,
+        "eligible_plus25": 1,
+        "member_trough": 3
+      },
+      "2020": {
+        "n_150": 300,
+        "n_200": 141,
+        "eligible_plus25": 153,
+        "member_trough": 158
+      },
+      "2021": {
+        "n_150": 24,
+        "n_200": 8,
+        "eligible_plus25": 6,
+        "member_trough": 6
+      },
+      "2022": {
+        "n_150": 33,
+        "n_200": 6,
+        "eligible_plus25": 8,
+        "member_trough": 8
+      },
+      "2023": {
+        "n_150": 47,
+        "n_200": 19,
+        "eligible_plus25": 11,
+        "member_trough": 11
+      },
+      "2024": {
+        "n_150": 38,
+        "n_200": 15,
+        "eligible_plus25": 10,
+        "member_trough": 10
+      },
+      "2025": {
+        "n_150": 75,
+        "n_200": 26,
+        "eligible_plus25": 32,
+        "member_trough": 32
+      },
+      "2026": {
+        "n_150": 21,
+        "n_200": 9,
+        "eligible_plus25": 12,
+        "member_trough": 12
+      }
+    }
+  },
+  "portrait": {
+    "all_at_trough": {
+      "n": 928,
+      "rs_pct": 13.334020635909173,
+      "dist_high": 0.4394329570662226,
+      "new_high_252": 0.00646551724137931,
+      "new_high_756": 0.0021551724137931034,
+      "ath": 0.0021551724137931034,
+      "ma_stack": 0.05495689655172414,
+      "vol_ratio": 1.3156055222228695,
+      "ud_ratio": 0.48378172581319473,
+      "obv_up": 0.15517241379310345,
+      "earn_gap": 0.005387931034482759,
+      "sector_rank": 5.0,
+      "sector_top2": 0.07650862068965517,
+      "vol_expand_ratio": 1.2277004685399964,
+      "up_weeks": 1.0,
+      "upgrade_20d": 0.03879310344827586,
+      "eligible": 0.2974137931034483,
+      "member": 0.3275862068965517
+    },
+    "all_at_plus25": {
+      "n": 928,
+      "rs_pct": 28.834355828220858,
+      "dist_high": 0.6126470266851654,
+      "new_high_252": 0.10991379310344827,
+      "new_high_756": 0.0668103448275862,
+      "ath": 0.05064655172413793,
+      "ma_stack": 0.2252155172413793,
+      "vol_ratio": 1.4171536408058911,
+      "ud_ratio": 1.2916776050233088,
+      "obv_up": 0.6056034482758621,
+      "earn_gap": 0.04310344827586207,
+      "sector_rank": 5.0,
+      "sector_top2": 0.10452586206896551,
+      "vol_expand_ratio": 1.276594636207091,
+      "up_weeks": 2.0,
+      "upgrade_20d": 0.07004310344827586,
+      "eligible": 0.30387931034482757,
+      "member": 0.32435344827586204
+    },
+    "eligible_at_plus25": {
+      "n": 282,
+      "rs_pct": 28.834355828220858,
+      "dist_high": 0.630802078861983,
+      "new_high_252": 0.07446808510638298,
+      "new_high_756": 0.05673758865248227,
+      "ath": 0.03546099290780142,
+      "ma_stack": 0.17375886524822695,
+      "vol_ratio": 1.368072502674576,
+      "ud_ratio": 1.16809987438563,
+      "obv_up": 0.5070921985815603,
+      "earn_gap": 0.03900709219858156,
+      "sector_rank": 6.0,
+      "sector_top2": 0.1524822695035461,
+      "vol_expand_ratio": 1.5262372438837115,
+      "up_weeks": 2.0,
+      "upgrade_20d": 0.1453900709219858,
+      "eligible": 1.0,
+      "member": 1.0
+    },
+    "train_at_plus25": {
+      "n": 291,
+      "rs_pct": 25.150779453105034,
+      "dist_high": 0.6779661016949153,
+      "new_high_252": 0.14776632302405499,
+      "new_high_756": 0.09621993127147767,
+      "ath": 0.061855670103092786,
+      "ma_stack": 0.27147766323024053,
+      "vol_ratio": 1.514103031005872,
+      "ud_ratio": 1.632402881799961,
+      "obv_up": 0.718213058419244,
+      "earn_gap": 0.037800687285223365,
+      "sector_rank": 5.0,
+      "sector_top2": 0.048109965635738834,
+      "vol_expand_ratio": 1.2155642803138123,
+      "up_weeks": 2.0,
+      "upgrade_20d": 0.013745704467353952,
+      "eligible": 0.15807560137457044,
+      "member": 0.19931271477663232
+    }
+  },
+  "top_runs": [
+    {
+      "ticker": "GME",
+      "trough_date": "2020-11-30",
+      "plus25_date": "2020-12-28",
+      "peak_date": "2021-01-27",
+      "gain": 19.984904648114323,
+      "days": 39,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 4.139999866485596,
+      "price_peak": 86.87750244140625,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.939149861872972,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": true,
+        "vol_ratio": 0.8558147082265463,
+        "ud_ratio": 2.027275616170671,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.151102389411004,
+        "up_weeks": 3.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 5.247499942779541
+      }
+    },
+    {
+      "ticker": "ACS",
+      "trough_date": "2010-01-29",
+      "plus25_date": "2010-03-08",
+      "peak_date": "2010-12-31",
+      "gain": 19.95959595959596,
+      "days": 233,
+      "open_ended": false,
+      "member_trough": true,
+      "eligible_plus25": false,
+      "price_trough": 1.188,
+      "price_peak": 24.9,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.8856682769726248,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 2.2741898934964877,
+        "ud_ratio": null,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 0.5518279343436909,
+        "up_weeks": 3.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 22.0
+      }
+    },
+    {
+      "ticker": "CFC",
+      "trough_date": "2014-02-26",
+      "plus25_date": "2014-05-15",
+      "peak_date": "2014-09-23",
+      "gain": 19.8,
+      "days": 145,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 6.25,
+      "price_peak": 130.0,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.6208053691275167,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 8.215949788977818,
+        "ud_ratio": 53.43065021182538,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.7169771397665154,
+        "up_weeks": 2.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 9.25
+      }
+    },
+    {
+      "ticker": "TIN",
+      "trough_date": "2015-11-18",
+      "plus25_date": "2015-11-19",
+      "peak_date": "2016-04-05",
+      "gain": 19.5,
+      "days": 93,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.04,
+      "price_peak": 0.82,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.37105751391465674,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 0.0,
+        "ud_ratio": 2.968421052631579,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.558020795400235,
+        "up_weeks": 2.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 0.4
+      }
+    },
+    {
+      "ticker": "PSFT",
+      "trough_date": "2019-12-03",
+      "plus25_date": "2019-12-04",
+      "peak_date": "2020-01-24",
+      "gain": 19.0,
+      "days": 35,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.0015,
+      "price_peak": 0.03,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.8,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 20.95532325082923,
+        "ud_ratio": 0.5412845455529608,
+        "obv_up": false,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 2.4074688004181874,
+        "up_weeks": 0.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 0.002
+      }
+    },
+    {
+      "ticker": "WWY",
+      "trough_date": "2016-03-23",
+      "plus25_date": "2016-05-17",
+      "peak_date": "2016-05-17",
+      "gain": 18.997248427672954,
+      "days": 38,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.2544,
+      "price_peak": 5.0873,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 1.0,
+        "new_high_252": true,
+        "new_high_756": true,
+        "ath": false,
+        "ma_stack": true,
+        "vol_ratio": null,
+        "ud_ratio": null,
+        "obv_up": false,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 2.3644901296688667,
+        "up_weeks": 0.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 5.0873
+      }
+    },
+    {
+      "ticker": "TUP",
+      "trough_date": "2020-03-11",
+      "plus25_date": "2020-04-13",
+      "peak_date": "2021-01-07",
+      "gain": 18.98941798941799,
+      "days": 209,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 1.89,
+      "price_peak": 37.78,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.09099724690582779,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 2.1659393682615162,
+        "ud_ratio": 1.6579631993063422,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.6323078736902226,
+        "up_weeks": 2.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 2.39
+      }
+    },
+    {
+      "ticker": "MI",
+      "trough_date": "2021-02-23",
+      "plus25_date": "2021-03-11",
+      "peak_date": "2021-03-23",
+      "gain": 18.85239852398524,
+      "days": 20,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 135.5,
+      "price_peak": 2690.0,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.8285895216416154,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": true,
+        "vol_ratio": 6.981543522878185,
+        "ud_ratio": 5.0245080815179195,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.1041975611774704,
+        "up_weeks": 2.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 196.5
+      }
+    },
+    {
+      "ticker": "PLL",
+      "trough_date": "2020-03-23",
+      "plus25_date": "2020-03-30",
+      "peak_date": "2021-03-22",
+      "gain": 18.849868817413274,
+      "days": 251,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 4.1164,
+      "price_peak": 81.71,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": null,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 1.894830793986021,
+        "ud_ratio": 0.7864123895184258,
+        "obv_up": false,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.6108443679527955,
+        "up_weeks": 1.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 5.49
+      }
+    },
+    {
+      "ticker": "SNDK",
+      "trough_date": "2025-02-13",
+      "plus25_date": "2025-02-18",
+      "peak_date": "2026-02-03",
+      "gain": 18.319722493489582,
+      "days": 243,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 4.5,
+      "price_peak": 86.93875122070312,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": null,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": null,
+        "ud_ratio": null,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": 3.0,
+        "sector_top2": false,
+        "vol_expand_ratio": null,
+        "up_weeks": null,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 5.893750190734863
+      }
+    },
+    {
+      "ticker": "PENN",
+      "trough_date": "2020-03-17",
+      "plus25_date": "2020-03-23",
+      "peak_date": "2021-03-15",
+      "gain": 17.618008545858725,
+      "days": 250,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 7.329999923706055,
+      "price_peak": 136.47000122070312,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.25012761905058634,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 4.111832756939678,
+        "ud_ratio": 1.04215838302562,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 2.3823568506690376,
+        "up_weeks": 0.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 9.800000190734863
+      }
+    },
+    {
+      "ticker": "FNMA",
+      "trough_date": "2012-07-24",
+      "plus25_date": "2012-08-07",
+      "peak_date": "2013-05-28",
+      "gain": 17.545454299154358,
+      "days": 210,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.2199999988079071,
+      "price_peak": 4.079999923706055,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.7073170589875918,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 12.39604657113613,
+        "ud_ratio": 2.119861551459433,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.2149015642853875,
+        "up_weeks": 0.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 0.28999999165534973
+      }
+    },
+    {
+      "ticker": "ACS",
+      "trough_date": "2016-03-15",
+      "plus25_date": "2016-03-16",
+      "peak_date": "2017-03-13",
+      "gain": 17.376470588235293,
+      "days": 250,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 1.7,
+      "price_peak": 31.24,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.9791160757649344,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": true,
+        "vol_ratio": 0.477064772453648,
+        "ud_ratio": null,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.3516548642971067,
+        "up_weeks": 2.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 20.16
+      }
+    },
+    {
+      "ticker": "CPWR",
+      "trough_date": "2012-07-20",
+      "plus25_date": "2012-07-23",
+      "peak_date": "2013-03-08",
+      "gain": 17.181818865181885,
+      "days": 157,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.12686899304389954,
+      "price_peak": 2.306709051132202,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.2499998966412435,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 183.1730769230769,
+        "ud_ratio": null,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 2.2572002595335454,
+        "up_weeks": 0.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 0.5766770243644714
+      }
+    },
+    {
+      "ticker": "PBG",
+      "trough_date": "2017-06-30",
+      "plus25_date": "2017-07-24",
+      "peak_date": "2017-07-26",
+      "gain": 17.176470588235293,
+      "days": 17,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.17,
+      "price_peak": 3.09,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.3157894736842105,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 0.03918719274644539,
+        "ud_ratio": 1.249151723271237,
+        "obv_up": false,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.652299655761694,
+        "up_weeks": 1.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 3.0
+      }
+    },
+    {
+      "ticker": "CPWR",
+      "trough_date": "2025-02-24",
+      "plus25_date": "2025-09-25",
+      "peak_date": "2025-12-19",
+      "gain": 16.999998370185573,
+      "days": 208,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.0010000000474974513,
+      "price_peak": 0.017999999225139618,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.22000000372529038,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 1.701248501828459,
+        "ud_ratio": 0.12027833001988071,
+        "obv_up": false,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.553916507989218,
+        "up_weeks": 0.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 0.002199999988079071
+      }
+    },
+    {
+      "ticker": "ACS",
+      "trough_date": "2013-01-24",
+      "plus25_date": "2013-12-20",
+      "peak_date": "2013-12-20",
+      "gain": 16.98181818181818,
+      "days": 230,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 1.1,
+      "price_peak": 19.78,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 1.0,
+        "new_high_252": true,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": true,
+        "vol_ratio": 52.3,
+        "ud_ratio": null,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 2.5057820885493656,
+        "up_weeks": 1.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 19.78
+      }
+    },
+    {
+      "ticker": "FMCC",
+      "trough_date": "2012-07-24",
+      "plus25_date": "2012-08-07",
+      "peak_date": "2013-05-28",
+      "gain": 16.045454637817116,
+      "days": 210,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.2199999988079071,
+      "price_peak": 3.75,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.6904761921656646,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 12.895870553903586,
+        "ud_ratio": 2.6660953425659306,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.212353567218054,
+        "up_weeks": 0.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 0.28999999165534973
+      }
+    },
+    {
+      "ticker": "SLR",
+      "trough_date": "2014-05-15",
+      "plus25_date": "2014-06-18",
+      "peak_date": "2014-09-11",
+      "gain": 15.363636363636363,
+      "days": 82,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 1.1,
+      "price_peak": 18.0,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.07666666666666666,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 12.471349873336282,
+        "ud_ratio": null,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 0.12259163308712868,
+        "up_weeks": 3.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 1.38
+      }
+    },
+    {
+      "ticker": "PSFT",
+      "trough_date": "2020-11-13",
+      "plus25_date": "2020-11-16",
+      "peak_date": "2020-12-18",
+      "gain": 15.25,
+      "days": 24,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.01,
+      "price_peak": 0.1625,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.5,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 55.00235294117647,
+        "ud_ratio": null,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.4178611489757396,
+        "up_weeks": 0.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 0.015
+      }
+    },
+    {
+      "ticker": "SLR",
+      "trough_date": "2011-12-28",
+      "plus25_date": "2012-01-11",
+      "peak_date": "2012-02-23",
+      "gain": 15.148148148148149,
+      "days": 38,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 1.35,
+      "price_peak": 21.8,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.4004683840749415,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 1.8307473763686142,
+        "ud_ratio": 2.042200825309491,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.067987892638508,
+        "up_weeks": 2.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 1.71
+      }
+    },
+    {
+      "ticker": "QEP",
+      "trough_date": "2020-04-01",
+      "plus25_date": "2020-04-03",
+      "peak_date": "2021-03-11",
+      "gain": 14.749730312837109,
+      "days": 237,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 0.2781,
+      "price_peak": 4.38,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.04314602336401428,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 1.0925599990399806,
+        "ud_ratio": 0.5815666200169731,
+        "obv_up": false,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 2.2928930590003915,
+        "up_weeks": 0.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 0.3579
+      }
+    },
+    {
+      "ticker": "SOV",
+      "trough_date": "2016-03-18",
+      "plus25_date": "2016-05-26",
+      "peak_date": "2016-07-25",
+      "gain": 14.642380952380952,
+      "days": 88,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 6.3,
+      "price_peak": 98.547,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.9277142857142857,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 0.0,
+        "ud_ratio": 0.1336843056327887,
+        "obv_up": false,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.7380940394986306,
+        "up_weeks": 3.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 94.163
+      }
+    },
+    {
+      "ticker": "ACS",
+      "trough_date": "2017-07-24",
+      "plus25_date": "2017-07-25",
+      "peak_date": "2017-08-07",
+      "gain": 14.620967741935484,
+      "days": 10,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 1.24,
+      "price_peak": 19.37,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.2297383535417996,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": false,
+        "vol_ratio": 0.0,
+        "ud_ratio": null,
+        "obv_up": false,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 0.8810249207202981,
+        "up_weeks": 1.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 7.2
+      }
+    },
+    {
+      "ticker": "ACS",
+      "trough_date": "2014-08-21",
+      "plus25_date": "2014-09-18",
+      "peak_date": "2015-03-25",
+      "gain": 14.572519083969464,
+      "days": 148,
+      "open_ended": false,
+      "member_trough": false,
+      "eligible_plus25": false,
+      "price_trough": 1.31,
+      "price_peak": 20.4,
+      "at_plus25": {
+        "rs_pct": null,
+        "dist_high": 0.8088978766430738,
+        "new_high_252": false,
+        "new_high_756": false,
+        "ath": false,
+        "ma_stack": true,
+        "vol_ratio": 1.0054010656156485,
+        "ud_ratio": null,
+        "obv_up": true,
+        "earn_gap": false,
+        "sector_rank": null,
+        "sector_top2": false,
+        "vol_expand_ratio": 1.1627290148704774,
+        "up_weeks": 3.0,
+        "upgrade_20d": false,
+        "eligible": false,
+        "member": false,
+        "price": 16.0
+      }
+    }
+  ],
+  "named": [
+    {
+      "ticker": "MU",
+      "window": [
+        "2024-01-01",
+        "2026-12-31"
+      ],
+      "in_panel": true,
+      "sector": "Information Technology",
+      "subindustry": "Semiconductors",
+      "run": {
+        "trough_date": "2024-11-15",
+        "plus25_date": "2025-06-17",
+        "plus50_date": "2025-09-11",
+        "peak_date": "2025-11-10",
+        "gain": 1.6402073832143858,
+        "days": 245,
+        "open_ended": false,
+        "met_200": false,
+        "member_trough": true,
+        "member_plus25": true,
+        "eligible_trough": true,
+        "eligible_plus25": true,
+        "price_trough": 96.33999633789062,
+        "price_peak": 253.3000030517578,
+        "state": {
+          "trough": {
+            "rs_pct": 4.67479674796748,
+            "dist_high": 0.6127512317749196,
+            "new_high_252": false,
+            "new_high_756": false,
+            "ath": false,
+            "ma_stack": false,
+            "vol_ratio": 0.8055869013117655,
+            "ud_ratio": 0.594497182103667,
+            "obv_up": false,
+            "earn_gap": false,
+            "sector_rank": 5.0,
+            "sector_top2": false,
+            "vol_expand_ratio": 0.8407909423225952,
+            "up_weeks": 1.0,
+            "upgrade_20d": false,
+            "eligible": true,
+            "member": true,
+            "price": 96.33999633789062,
+            "adj_close": 95.83059692382812
+          },
+          "plus25": {
+            "rs_pct": 92.56198347107438,
+            "dist_high": 0.7673907782596927,
+            "new_high_252": false,
+            "new_high_756": false,
+            "ath": false,
+            "ma_stack": false,
+            "vol_ratio": 0.91023458600504,
+            "ud_ratio": 2.372324865667311,
+            "obv_up": true,
+            "earn_gap": false,
+            "sector_rank": 4.0,
+            "sector_top2": false,
+            "vol_expand_ratio": 0.4449249805250175,
+            "up_weeks": 3.0,
+            "upgrade_20d": false,
+            "eligible": true,
+            "member": true,
+            "price": 120.33999633789062,
+            "adj_close": 120.01528930664062
+          }
+        },
+        "controls": {
+          "TOP1_MA": {
+            "week": "2025-06-13",
+            "n_same_signal": 1,
+            "n_labeled": 1,
+            "n_winners": 0,
+            "precision": 0.0
+          },
+          "USER_MA": {
+            "week": "2025-06-13",
+            "n_same_signal": 0,
+            "n_labeled": 0,
+            "n_winners": 0,
+            "precision": null
+          },
+          "BEST_PCT": {
+            "week": "2025-06-13",
+            "n_same_signal": 1,
+            "n_labeled": 1,
+            "n_winners": 0,
+            "precision": 0.0
+          },
+          "WF_MA": {
+            "week": "2025-06-13",
+            "n_same_signal": 12,
+            "n_labeled": 12,
+            "n_winners": 0,
+            "precision": 0.0
+          }
+        }
+      },
+      "sector_etf": "XLK"
+    },
+    {
+      "ticker": "SNDK",
+      "window": [
+        "2025-01-01",
+        "2026-12-31"
+      ],
+      "in_panel": true,
+      "sector": "Information Technology",
+      "subindustry": "Technology Hardware, Storage & Peripherals",
+      "run": {
+        "trough_date": "2025-02-13",
+        "plus25_date": "2025-02-18",
+        "plus50_date": "2025-03-14",
+        "peak_date": "2026-02-03",
+        "gain": 18.319722493489582,
+        "days": 243,
+        "open_ended": false,
+        "met_200": true,
+        "member_trough": false,
+        "member_plus25": false,
+        "eligible_trough": false,
+        "eligible_plus25": false,
+        "price_trough": 4.5,
+        "price_peak": 86.93875122070312,
+        "state": {
+          "trough": {
+            "rs_pct": null,
+            "dist_high": null,
+            "new_high_252": false,
+            "new_high_756": false,
+            "ath": false,
+            "ma_stack": false,
+            "vol_ratio": null,
+            "ud_ratio": null,
+            "obv_up": false,
+            "earn_gap": false,
+            "sector_rank": 3.0,
+            "sector_top2": false,
+            "vol_expand_ratio": null,
+            "up_weeks": null,
+            "upgrade_20d": false,
+            "eligible": false,
+            "member": false,
+            "price": 4.5,
+            "adj_close": 4.5
+          },
+          "plus25": {
+            "rs_pct": null,
+            "dist_high": null,
+            "new_high_252": false,
+            "new_high_756": false,
+            "ath": false,
+            "ma_stack": false,
+            "vol_ratio": null,
+            "ud_ratio": null,
+            "obv_up": true,
+            "earn_gap": false,
+            "sector_rank": 3.0,
+            "sector_top2": false,
+            "vol_expand_ratio": null,
+            "up_weeks": null,
+            "upgrade_20d": false,
+            "eligible": false,
+            "member": false,
+            "price": 5.893750190734863,
+            "adj_close": 5.893750190734863
+          }
+        },
+        "controls": {
+          "TOP1_MA": {
+            "week": "2025-02-14",
+            "n_same_signal": 9,
+            "n_labeled": 9,
+            "n_winners": 0,
+            "precision": 0.0
+          },
+          "USER_MA": {
+            "week": "2025-02-14",
+            "n_same_signal": 0,
+            "n_labeled": 0,
+            "n_winners": 0,
+            "precision": null
+          },
+          "BEST_PCT": {
+            "week": "2025-02-14",
+            "n_same_signal": 9,
+            "n_labeled": 9,
+            "n_winners": 0,
+            "precision": 0.0
+          },
+          "WF_MA": {
+            "week": "2025-02-14",
+            "n_same_signal": 146,
+            "n_labeled": 146,
+            "n_winners": 3,
+            "precision": 0.02054794520547945
+          }
+        }
+      },
+      "sector_etf": "XLK"
+    },
+    {
+      "ticker": "PLTR",
+      "window": [
+        "2023-01-01",
+        "2024-12-31"
+      ],
+      "in_panel": true,
+      "sector": "Information Technology",
+      "subindustry": "Application Software",
+      "run": {
+        "trough_date": "2023-09-26",
+        "plus25_date": "2023-10-09",
+        "plus50_date": "2023-11-20",
+        "peak_date": "2024-09-23",
+        "gain": 1.7184814225814913,
+        "days": 249,
+        "open_ended": false,
+        "met_200": false,
+        "member_trough": false,
+        "member_plus25": false,
+        "eligible_trough": false,
+        "eligible_plus25": false,
+        "price_trough": 13.960000038146973,
+        "price_peak": 37.95000076293945,
+        "state": {
+          "trough": {
+            "rs_pct": null,
+            "dist_high": 0.6897233298424957,
+            "new_high_252": false,
+            "new_high_756": false,
+            "ath": false,
+            "ma_stack": false,
+            "vol_ratio": 0.5874460693802928,
+            "ud_ratio": 1.0319929752161325,
+            "obv_up": false,
+            "earn_gap": false,
+            "sector_rank": 3.0,
+            "sector_top2": false,
+            "vol_expand_ratio": 0.7896657453150246,
+            "up_weeks": 2.0,
+            "upgrade_20d": false,
+            "eligible": false,
+            "member": false,
+            "price": 13.960000038146973,
+            "adj_close": 13.960000038146973
+          },
+          "plus25": {
+            "rs_pct": null,
+            "dist_high": 0.8700593285322302,
+            "new_high_252": false,
+            "new_high_756": false,
+            "ath": false,
+            "ma_stack": true,
+            "vol_ratio": 1.6832559688079831,
+            "ud_ratio": 1.8165046431652416,
+            "obv_up": true,
+            "earn_gap": false,
+            "sector_rank": 1.0,
+            "sector_top2": true,
+            "vol_expand_ratio": 0.8463240951689306,
+            "up_weeks": 3.0,
+            "upgrade_20d": false,
+            "eligible": false,
+            "member": false,
+            "price": 17.610000610351562,
+            "adj_close": 17.610000610351562
+          }
+        },
+        "controls": {
+          "TOP1_MA": {
+            "week": "2023-10-06",
+            "n_same_signal": 1,
+            "n_labeled": 1,
+            "n_winners": 0,
+            "precision": 0.0
+          },
+          "USER_MA": {
+            "week": "2023-10-06",
+            "n_same_signal": 0,
+            "n_labeled": 0,
+            "n_winners": 0,
+            "precision": null
+          },
+          "BEST_PCT": {
+            "week": "2023-10-06",
+            "n_same_signal": 1,
+            "n_labeled": 1,
+            "n_winners": 0,
+            "precision": 0.0
+          },
+          "WF_MA": {
+            "week": "2023-10-06",
+            "n_same_signal": 50,
+            "n_labeled": 49,
+            "n_winners": 1,
+            "precision": 0.02040816326530612
+          }
+        }
+      },
+      "sector_etf": "XLK"
+    },
+    {
+      "ticker": "TSLA",
+      "window": [
+        "2019-06-01",
+        "2021-02-01"
+      ],
+      "in_panel": true,
+      "sector": "Consumer Discretionary",
+      "subindustry": "Automobile Manufacturers",
+      "run": {
+        "trough_date": "2020-03-18",
+        "plus25_date": "2020-03-24",
+        "plus50_date": "2020-04-07",
+        "peak_date": "2021-01-26",
+        "gain": 11.223714539575848,
+        "days": 216,
+        "open_ended": false,
+        "met_200": true,
+        "member_trough": false,
+        "member_plus25": false,
+        "eligible_trough": false,
+        "eligible_plus25": false,
+        "price_trough": 24.08133316040039,
+        "price_peak": 294.36334228515625,
+        "state": {
+          "trough": {
+            "rs_pct": null,
+            "dist_high": 0.3727798941888925,
+            "new_high_252": false,
+            "new_high_756": false,
+            "ath": false,
+            "ma_stack": false,
+            "vol_ratio": 1.1124794960518676,
+            "ud_ratio": 0.3289644896244936,
+            "obv_up": false,
+            "earn_gap": false,
+            "sector_rank": 5.0,
+            "sector_top2": false,
+            "vol_expand_ratio": 1.4371750148462512,
+            "up_weeks": 2.0,
+            "upgrade_20d": false,
+            "eligible": false,
+            "member": false,
+            "price": 24.08133316040039,
+            "adj_close": 24.08133316040039
+          },
+          "plus25": {
+            "rs_pct": null,
+            "dist_high": 0.521161217616666,
+            "new_high_252": false,
+            "new_high_756": false,
+            "ath": false,
+            "ma_stack": false,
+            "vol_ratio": 1.0597821131079206,
+            "ud_ratio": 0.574100971474761,
+            "obv_up": false,
+            "earn_gap": false,
+            "sector_rank": 4.0,
+            "sector_top2": false,
+            "vol_expand_ratio": 1.7479163651619616,
+            "up_weeks": 1.0,
+            "upgrade_20d": false,
+            "eligible": false,
+            "member": false,
+            "price": 33.66666793823242,
+            "adj_close": 33.66666793823242
+          }
+        },
+        "controls": {
+          "TOP1_MA": {
+            "week": "2020-03-20",
+            "n_same_signal": 1,
+            "n_labeled": 1,
+            "n_winners": 0,
+            "precision": 0.0
+          },
+          "USER_MA": {
+            "week": "2020-03-20",
+            "n_same_signal": 0,
+            "n_labeled": 0,
+            "n_winners": 0,
+            "precision": null
+          },
+          "BEST_PCT": {
+            "week": "2020-03-20",
+            "n_same_signal": 1,
+            "n_labeled": 1,
+            "n_winners": 0,
+            "precision": 0.0
+          },
+          "WF_MA": {
+            "week": "2020-03-20",
+            "n_same_signal": 1,
+            "n_labeled": 1,
+            "n_winners": 0,
+            "precision": 0.0
+          }
+        }
+      },
+      "sector_etf": "XLY"
+    }
+  ],
+  "sectors_unmapped": [
+    "Real Estate",
+    "Communication Services"
+  ],
+  "removed_missing": 218
+}
