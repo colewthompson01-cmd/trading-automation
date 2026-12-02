@@ -1,0 +1,396 @@
+{
+  "preregister_sha256": "52ff3f6c869886b11c3c31870c062d661e5a911d21e91b58852fd2906b90eb78",
+  "engine_sha256": "8bfb083ac350aa973fc43cee018b7942c148013b041c4a7405555577b97b9d1c",
+  "train_signal_end": "2016-12-31",
+  "thin_menu": false,
+  "ranked_features": [
+    "earn_gap",
+    "vol_2x",
+    "vol_expand",
+    "rs90",
+    "upgrade_20d",
+    "accum",
+    "obv_up",
+    "up_weeks_3",
+    "sector_top2",
+    "new_high_252",
+    "ma_stack",
+    "ath",
+    "new_high_756"
+  ],
+  "earnings_gap_in_user_rule": true,
+  "user_gap_feature": "earn_gap",
+  "train_feature_stats": {
+    "rs90": {
+      "n": 15870,
+      "n_base": 161101,
+      "precision": 0.003402646502835539,
+      "base_rate": 0.0026443038838989204,
+      "lift": 1.286783460688517,
+      "winners": 54,
+      "median_gain": 0.23825818039743218,
+      "base_median_gain": 0.23128428701633275
+    },
+    "new_high_252": {
+      "n": 6435,
+      "n_base": 161101,
+      "precision": 0.0012432012432012432,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.4701431067628251,
+      "winners": 8,
+      "median_gain": 0.2060577491824418,
+      "base_median_gain": 0.23128428701633275
+    },
+    "new_high_756": {
+      "n": 5032,
+      "n_base": 161101,
+      "precision": 0.000397456279809221,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.15030658247311107,
+      "winners": 2,
+      "median_gain": 0.200064462490118,
+      "base_median_gain": 0.23128428701633275
+    },
+    "ath": {
+      "n": 4052,
+      "n_base": 161101,
+      "precision": 0.0004935834155972359,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.18665911229138568,
+      "winners": 2,
+      "median_gain": 0.19751832269244363,
+      "base_median_gain": 0.23128428701633275
+    },
+    "ma_stack": {
+      "n": 73359,
+      "n_base": 161101,
+      "precision": 0.001117790591474802,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.4227163898525402,
+      "winners": 82,
+      "median_gain": 0.21602771706613466,
+      "base_median_gain": 0.23128428701633275
+    },
+    "vol_2x": {
+      "n": 8263,
+      "n_base": 161101,
+      "precision": 0.004598813990076243,
+      "base_rate": 0.0026443038838989204,
+      "lift": 1.7391397479231758,
+      "winners": 38,
+      "median_gain": 0.2374229922900466,
+      "base_median_gain": 0.23128428701633275
+    },
+    "accum": {
+      "n": 40472,
+      "n_base": 161101,
+      "precision": 0.002347301838307966,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.8876823320498866,
+      "winners": 95,
+      "median_gain": 0.21891784019496707,
+      "base_median_gain": 0.23128428701633275
+    },
+    "obv_up": {
+      "n": 93261,
+      "n_base": 161101,
+      "precision": 0.0022302999110024556,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.8434355539023629,
+      "winners": 208,
+      "median_gain": 0.22082808009739674,
+      "base_median_gain": 0.23128428701633275
+    },
+    "earn_gap": {
+      "n": 688,
+      "n_base": 161101,
+      "precision": 0.010174418604651164,
+      "base_rate": 0.0026443038838989204,
+      "lift": 3.8476737362157447,
+      "winners": 7,
+      "median_gain": 0.24061045142890958,
+      "base_median_gain": 0.23128428701633275
+    },
+    "sector_top2": {
+      "n": 22162,
+      "n_base": 161101,
+      "precision": 0.0014439130042414945,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.5460465467049508,
+      "winners": 32,
+      "median_gain": 0.22676384612306322,
+      "base_median_gain": 0.23128428701633275
+    },
+    "vol_expand": {
+      "n": 24207,
+      "n_base": 161101,
+      "precision": 0.004213657206593134,
+      "base_rate": 0.0026443038838989204,
+      "lift": 1.5934844827215036,
+      "winners": 102,
+      "median_gain": 0.2442097550130422,
+      "base_median_gain": 0.23128428701633275
+    },
+    "up_weeks_3": {
+      "n": 59770,
+      "n_base": 161101,
+      "precision": 0.0019909653672410908,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.7529260836335845,
+      "winners": 119,
+      "median_gain": 0.21875531879029486,
+      "base_median_gain": 0.23128428701633275
+    },
+    "upgrade_20d": {
+      "n": 6345,
+      "n_base": 161101,
+      "precision": 0.002364066193853428,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.8940221312112232,
+      "winners": 15,
+      "median_gain": 0.24051331276505428,
+      "base_median_gain": 0.23128428701633275
+    },
+    "rs80": {
+      "n": 31924,
+      "n_base": 161101,
+      "precision": 0.0021300588898634258,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.8055272704598304,
+      "winners": 68,
+      "median_gain": 0.2300538241301331,
+      "base_median_gain": 0.23128428701633275
+    },
+    "near_high": {
+      "n": 28568,
+      "n_base": 161101,
+      "precision": 0.0010151218146177542,
+      "base_rate": 0.0026443038838989204,
+      "lift": 0.3838899987247297,
+      "winners": 29,
+      "median_gain": 0.2036560186540367,
+      "base_median_gain": 0.23128428701633275
+    },
+    "vol_1_5": {
+      "n": 21224,
+      "n_base": 161101,
+      "precision": 0.003015454202789295,
+      "base_rate": 0.0026443038838989204,
+      "lift": 1.1403584214168034,
+      "winners": 64,
+      "median_gain": 0.236754608763183,
+      "base_median_gain": 0.23128428701633275
+    }
+  },
+  "train_cagr": [
+    {
+      "name": "TOP1_MA",
+      "parts": [
+        "earn_gap"
+      ],
+      "train_cagr": 0.07292707721084102,
+      "trades": {
+        "n": 181,
+        "win_rate": 0.580110497237569,
+        "avg_win": 0.09769760919105085,
+        "avg_loss": -0.07272564922815912,
+        "avg_ret": 0.02613867195425551,
+        "avg_hold_days": 74.9060773480663,
+        "top5_share_of_net": 0.48334765019223414,
+        "top5_share_of_gross": 0.21243003239787744,
+        "still_open": 0,
+        "gross_win": 8386.613170652901,
+        "net_pnl": 3685.894628517811,
+        "top5_pnl": 1781.5685075502615
+      }
+    },
+    {
+      "name": "TOP2_MA",
+      "parts": [
+        "earn_gap",
+        "vol_2x"
+      ],
+      "train_cagr": 0.07027929054885629,
+      "trades": {
+        "n": 149,
+        "win_rate": 0.5973154362416108,
+        "avg_win": 0.1075162500664763,
+        "avg_loss": -0.08220320538889574,
+        "avg_ret": 0.031119153909950646,
+        "avg_hold_days": 75.35570469798658,
+        "top5_share_of_net": 0.4569868133883891,
+        "top5_share_of_gross": 0.2176553899425842,
+        "still_open": 0,
+        "gross_win": 7374.757574204176,
+        "net_pnl": 3512.477140519213,
+        "top5_pnl": 1605.1557355454363
+      }
+    },
+    {
+      "name": "TOP3_MA",
+      "parts": [
+        "earn_gap",
+        "vol_2x",
+        "vol_expand"
+      ],
+      "train_cagr": 0.0494943751215422,
+      "trades": {
+        "n": 106,
+        "win_rate": 0.6037735849056604,
+        "avg_win": 0.10769792296308046,
+        "avg_loss": -0.07879571437208406,
+        "avg_ret": 0.03380421760386433,
+        "avg_hold_days": 73.68867924528301,
+        "top5_share_of_net": 0.6676095970558446,
+        "top5_share_of_gross": 0.3236467048950632,
+        "still_open": 0,
+        "gross_win": 4683.116124222937,
+        "net_pnl": 2270.301548883979,
+        "top5_pnl": 1515.675102245693
+      }
+    },
+    {
+      "name": "USER_MA",
+      "parts": [
+        "new_high_252",
+        "rs90",
+        "sector_top2",
+        "earn_gap"
+      ],
+      "train_cagr": 0.011212322830836507,
+      "trades": {
+        "n": 21,
+        "win_rate": 0.6190476190476191,
+        "avg_win": 0.10412272860176217,
+        "avg_loss": -0.09261588378617056,
+        "avg_ret": 0.029174685787311607,
+        "avg_hold_days": 74.19047619047619,
+        "top5_share_of_net": 1.5279481032378128,
+        "top5_share_of_gross": 0.6682651559748549,
+        "still_open": 0,
+        "gross_win": 879.7652584939876,
+        "net_pnl": 384.77515462921366,
+        "top5_pnl": 587.9164676887432
+      }
+    }
+  ],
+  "best_entry_for_percent_exit": "TOP1_MA",
+  "best_parts": [
+    "earn_gap"
+  ],
+  "family": [
+    {
+      "name": "TOP1_MA",
+      "parts": [
+        "earn_gap"
+      ],
+      "exit": "ma"
+    },
+    {
+      "name": "TOP2_MA",
+      "parts": [
+        "earn_gap",
+        "vol_2x"
+      ],
+      "exit": "ma"
+    },
+    {
+      "name": "TOP3_MA",
+      "parts": [
+        "earn_gap",
+        "vol_2x",
+        "vol_expand"
+      ],
+      "exit": "ma"
+    },
+    {
+      "name": "USER_MA",
+      "parts": [
+        "new_high_252",
+        "rs90",
+        "sector_top2",
+        "earn_gap"
+      ],
+      "exit": "ma"
+    },
+    {
+      "name": "BEST_PCT",
+      "parts": [
+        "earn_gap"
+      ],
+      "exit": "pct"
+    },
+    {
+      "name": "WF_MA",
+      "parts": [
+        "(re-ranked each year)"
+      ],
+      "exit": "ma"
+    }
+  ],
+  "walk_forward": {
+    "2018": {
+      "feature": "earn_gap",
+      "lift": 3.8364962059176766,
+      "precision": 0.010174418604651164,
+      "n": 688,
+      "base_rate": 0.0026520079933762056
+    },
+    "2019": {
+      "feature": "earn_gap",
+      "lift": 3.663275571682096,
+      "precision": 0.00878293601003764,
+      "n": 797,
+      "base_rate": 0.002397563557033933
+    },
+    "2020": {
+      "feature": "earn_gap",
+      "lift": 3.849265176888304,
+      "precision": 0.008547008547008548,
+      "n": 936,
+      "base_rate": 0.002220426017497147
+    },
+    "2021": {
+      "feature": "earn_gap",
+      "lift": 3.4316596117355136,
+      "precision": 0.007239819004524887,
+      "n": 1105,
+      "base_rate": 0.002109713614883689
+    },
+    "2022": {
+      "feature": "vol_expand",
+      "lift": 2.0627414710602037,
+      "precision": 0.012320378049956601,
+      "n": 41476,
+      "base_rate": 0.005972817351475558
+    },
+    "2023": {
+      "feature": "vol_expand",
+      "lift": 1.9904583878008653,
+      "precision": 0.011650837545617335,
+      "n": 44117,
+      "base_rate": 0.0058533439417890205
+    },
+    "2024": {
+      "feature": "vol_expand",
+      "lift": 1.9383142379288456,
+      "precision": 0.010812588648837544,
+      "n": 48647,
+      "base_rate": 0.005578346605136204
+    },
+    "2025": {
+      "feature": "vol_expand",
+      "lift": 1.9096593309454872,
+      "precision": 0.010469972354567378,
+      "n": 51003,
+      "base_rate": 0.005482638806254314
+    },
+    "2026": {
+      "feature": "vol_expand",
+      "lift": 1.8421384750375602,
+      "precision": 0.01024946464849827,
+      "n": 54637,
+      "base_rate": 0.00556389478173691
+    }
+  }
+}

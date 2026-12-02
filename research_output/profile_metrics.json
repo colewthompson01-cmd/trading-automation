@@ -1,0 +1,4104 @@
+{
+  "preregister_sha256": "15c65a1090634f9d96145a8f8d100d6a4235a5f8779376dd1acf8dbf4034006f",
+  "critical_t": 2.7343687865331767,
+  "oos_testable": false,
+  "untestable": "2005-2009 has no point-in-time XBRL revenue filing. It was not run.",
+  "survivor_gate": "The tape is the December 2026 listing list plus former S&P names. Dead small caps that were never in the S&P are missing. No variant is confirmed.",
+  "coverage": {
+    "oos_rebalances": 6,
+    "oos_price_names": 3082,
+    "median_oos_with_revenue": 188.5,
+    "early_tickers": 1278,
+    "signal_rows": 257915,
+    "universe": 7420
+  },
+  "results": {
+    "family": {
+      "ANN_ALL": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": 0.10793215445129967,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.8422059730821335,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.6530916636024985,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.3585621295985637
+            },
+            {
+              "year": 2017,
+              "ret": 0.5263156201298613
+            },
+            {
+              "year": 2018,
+              "ret": 0.02882369416348629
+            },
+            {
+              "year": 2019,
+              "ret": -0.03375760684607243
+            },
+            {
+              "year": 2020,
+              "ret": 1.0287498476085335
+            },
+            {
+              "year": 2021,
+              "ret": 0.36542892419151674
+            },
+            {
+              "year": 2022,
+              "ret": -0.6530916636024985
+            },
+            {
+              "year": 2023,
+              "ret": 0.36818913403671005
+            },
+            {
+              "year": 2024,
+              "ret": 0.05960560168561413
+            },
+            {
+              "year": 2025,
+              "ret": 0.672473656212013
+            },
+            {
+              "year": 2026,
+              "ret": -0.21226124939460078
+            }
+          ],
+          "excess_t": 0.6307710927060656,
+          "n_months": 130,
+          "avg_names": 9.3124316441852,
+          "trades": {
+            "n": 97,
+            "hit_100": 0.14432989690721648,
+            "top5_names": 1.824328910151661,
+            "top5": [
+              {
+                "ticker": "FLNA",
+                "pnl": 7127.464978888689
+              },
+              {
+                "ticker": "CRIS",
+                "pnl": 3588.365936656411
+              },
+              {
+                "ticker": "HALO",
+                "pnl": 2828.4059042923973
+              },
+              {
+                "ticker": "BE",
+                "pnl": 2613.0104484490676
+              },
+              {
+                "ticker": "VSAT",
+                "pnl": 2310.5750472220097
+              }
+            ],
+            "net": 10123.077156066829,
+            "win_rate": 0.4845360824742268
+          },
+          "n_rebalances": 11,
+          "median_names": 11.0,
+          "min_names": 0,
+          "picks": {
+            "2016-01-04": [
+              "LGIH",
+              "GPRO",
+              "AX",
+              "UVE",
+              "TREE"
+            ],
+            "2017-01-03": [
+              "HALO",
+              "TXMD"
+            ],
+            "2018-01-02": [],
+            "2019-01-02": [
+              "AXGN",
+              "CENX"
+            ],
+            "2020-01-02": [
+              "PBYI",
+              "TLRY",
+              "BE",
+              "SM",
+              "BOOM",
+              "MED",
+              "PTGX",
+              "CRIS",
+              "MMSI"
+            ],
+            "2021-01-04": [
+              "CODX",
+              "TLRY",
+              "FLNA",
+              "UAVS",
+              "PTEN",
+              "DTIL",
+              "CYRX",
+              "FABC",
+              "ARCT",
+              "RVP",
+              "PUMP"
+            ],
+            "2022-01-03": [
+              "CLSK",
+              "EDIT",
+              "FLNA",
+              "SRTA",
+              "SWBI",
+              "SLQT",
+              "VUZI",
+              "PTGX",
+              "QTRX",
+              "PRPL",
+              "LOVE",
+              "EHTH",
+              "SFIX",
+              "CSTL"
+            ],
+            "2023-01-03": [
+              "BBIO",
+              "RCUS",
+              "FLNA",
+              "UPST",
+              "RXRX",
+              "NVAX",
+              "CNK",
+              "ARVN",
+              "KYMR",
+              "MGNI",
+              "AGNT",
+              "OM",
+              "RILY",
+              "CLFD",
+              "HOOD"
+            ],
+            "2024-01-02": [
+              "APLD",
+              "FLNA",
+              "LMND",
+              "BCRX",
+              "ULCC",
+              "AMC",
+              "JBLU",
+              "MATV",
+              "AMRC",
+              "CRBU",
+              "HRMY",
+              "NRDS",
+              "APPS",
+              "SG",
+              "PHR"
+            ],
+            "2025-01-02": [
+              "CAPR",
+              "APLD",
+              "ARDX",
+              "AGIO",
+              "VSAT",
+              "ANAB",
+              "HROW",
+              "EVH",
+              "PGNY",
+              "ATEC",
+              "SMCI",
+              "ASPN",
+              "SDGR",
+              "AEHR",
+              "SEZL"
+            ],
+            "2026-01-02": [
+              "ASPI",
+              "SERV",
+              "VSTM",
+              "SSII",
+              "ARVN",
+              "AMPX",
+              "AEVA",
+              "SOUN",
+              "AESI",
+              "NTLA",
+              "FUN",
+              "ASTH",
+              "APPS",
+              "AGIO",
+              "OUST"
+            ]
+          },
+          "iwm_cagr": 0.10026183767423325,
+          "aftertax": 10135.661067002515,
+          "spy_aftertax": 18384.270700842702
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      },
+      "ANN_XPHARMA": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": -0.021503221832588237,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.8642273379515909,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.6817335464844273,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.3585621295985637
+            },
+            {
+              "year": 2017,
+              "ret": 0.024112326832864683
+            },
+            {
+              "year": 2018,
+              "ret": 0.01928164167992441
+            },
+            {
+              "year": 2019,
+              "ret": -0.033757606846071764
+            },
+            {
+              "year": 2020,
+              "ret": 0.7855016243100537
+            },
+            {
+              "year": 2021,
+              "ret": -0.2001559993252886
+            },
+            {
+              "year": 2022,
+              "ret": -0.6817335464844273
+            },
+            {
+              "year": 2023,
+              "ret": 0.1648529417333615
+            },
+            {
+              "year": 2024,
+              "ret": 0.11892719364383564
+            },
+            {
+              "year": 2025,
+              "ret": 0.6708270050406429
+            },
+            {
+              "year": 2026,
+              "ret": -0.28027158778010286
+            }
+          ],
+          "excess_t": -0.556062580468574,
+          "n_months": 130,
+          "avg_names": 7.229310973386803,
+          "trades": {
+            "n": 78,
+            "hit_100": 0.08974358974358974,
+            "top5_names": null,
+            "top5": [
+              {
+                "ticker": "BE",
+                "pnl": 3126.5842858179794
+              },
+              {
+                "ticker": "VSAT",
+                "pnl": 1088.3868814774812
+              },
+              {
+                "ticker": "PTEN",
+                "pnl": 969.2082247920587
+              },
+              {
+                "ticker": "MED",
+                "pnl": 954.4170966986692
+              },
+              {
+                "ticker": "MMSI",
+                "pnl": 846.827582174079
+              }
+            ],
+            "net": -1216.0336225867545,
+            "win_rate": 0.4358974358974359
+          },
+          "n_rebalances": 11,
+          "median_names": 6.0,
+          "min_names": 0,
+          "picks": {
+            "2016-01-04": [
+              "LGIH",
+              "GPRO",
+              "AX",
+              "UVE",
+              "TREE"
+            ],
+            "2017-01-03": [],
+            "2018-01-02": [],
+            "2019-01-02": [
+              "AXGN",
+              "CENX"
+            ],
+            "2020-01-02": [
+              "BE",
+              "SM",
+              "BOOM",
+              "MED",
+              "MMSI"
+            ],
+            "2021-01-04": [
+              "CODX",
+              "UAVS",
+              "PTEN",
+              "FABC",
+              "RVP",
+              "PUMP"
+            ],
+            "2022-01-03": [
+              "CLSK",
+              "SRTA",
+              "SWBI",
+              "SLQT",
+              "VUZI",
+              "QTRX",
+              "PRPL",
+              "LOVE",
+              "EHTH",
+              "SFIX",
+              "CSTL"
+            ],
+            "2023-01-03": [
+              "UPST",
+              "CNK",
+              "MGNI",
+              "AGNT",
+              "OM",
+              "RILY",
+              "CLFD",
+              "HOOD",
+              "VCYT",
+              "RELY",
+              "ONT",
+              "PACB",
+              "RYZ",
+              "WTI",
+              "MLKN"
+            ],
+            "2024-01-02": [
+              "APLD",
+              "LMND",
+              "ULCC",
+              "AMC",
+              "JBLU",
+              "MATV",
+              "AMRC",
+              "NRDS",
+              "APPS",
+              "SG",
+              "PHR",
+              "TRUP",
+              "CTKB",
+              "AEHR",
+              "XPEL"
+            ],
+            "2025-01-02": [
+              "APLD",
+              "VSAT",
+              "EVH",
+              "PGNY",
+              "ATEC",
+              "SMCI",
+              "ASPN",
+              "AEHR",
+              "SEZL"
+            ],
+            "2026-01-02": [
+              "ASPI",
+              "SERV",
+              "SSII",
+              "AMPX",
+              "AEVA",
+              "SOUN",
+              "AESI",
+              "FUN",
+              "ASTH",
+              "APPS",
+              "OUST",
+              "TNDM"
+            ]
+          },
+          "iwm_cagr": 0.10026183767423325,
+          "aftertax": 3365.8677893647314,
+          "spy_aftertax": 18384.270700842702
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      },
+      "ANN_TREND": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": 0.05324105467136109,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.9400318538569219,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.6801412447458719,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.002824279920325523
+            },
+            {
+              "year": 2017,
+              "ret": 0.00919148923288704
+            },
+            {
+              "year": 2018,
+              "ret": 0.019281641679925077
+            },
+            {
+              "year": 2019,
+              "ret": 0.020672260510174567
+            },
+            {
+              "year": 2020,
+              "ret": 0.8055543966280772
+            },
+            {
+              "year": 2021,
+              "ret": -0.2215903824227723
+            },
+            {
+              "year": 2022,
+              "ret": -0.6801412447458719
+            },
+            {
+              "year": 2023,
+              "ret": 0.18518494625135218
+            },
+            {
+              "year": 2024,
+              "ret": 0.11926922791738215
+            },
+            {
+              "year": 2025,
+              "ret": 0.6526616981213402
+            },
+            {
+              "year": 2026,
+              "ret": 0.6964009820955153
+            }
+          ],
+          "excess_t": 0.08350034121773488,
+          "n_months": 130,
+          "avg_names": 4.099526066350711,
+          "trades": {
+            "n": 45,
+            "hit_100": 0.1111111111111111,
+            "top5_names": 3.028383355109312,
+            "top5": [
+              {
+                "ticker": "TWST",
+                "pnl": 4610.98031085578
+              },
+              {
+                "ticker": "BE",
+                "pnl": 2940.843465223733
+              },
+              {
+                "ticker": "ATEC",
+                "pnl": 1329.812393746243
+              },
+              {
+                "ticker": "PTEN",
+                "pnl": 931.0869692016299
+              },
+              {
+                "ticker": "MED",
+                "pnl": 897.7180927619788
+              }
+            ],
+            "net": 3536.686071702029,
+            "win_rate": 0.6
+          },
+          "n_rebalances": 11,
+          "median_names": 3.0,
+          "min_names": 0,
+          "picks": {
+            "2016-01-04": [],
+            "2017-01-03": [],
+            "2018-01-02": [],
+            "2019-01-02": [],
+            "2020-01-02": [
+              "PBYI",
+              "BE",
+              "SM",
+              "MED",
+              "MMSI"
+            ],
+            "2021-01-04": [
+              "TLRY",
+              "UAVS",
+              "PTEN",
+              "FABC",
+              "RVP",
+              "PUMP"
+            ],
+            "2022-01-03": [
+              "PTGX"
+            ],
+            "2023-01-03": [
+              "MGNI",
+              "OM",
+              "RELY",
+              "ONT",
+              "RYZ",
+              "MLKN",
+              "BRZE",
+              "MTUS",
+              "EVCM",
+              "VCEL",
+              "VICR",
+              "CENX"
+            ],
+            "2024-01-02": [
+              "APLD",
+              "FLNA",
+              "LMND",
+              "BCRX",
+              "ULCC",
+              "JBLU",
+              "MATV",
+              "AMRC",
+              "CRBU",
+              "HRMY",
+              "NRDS",
+              "APPS",
+              "SG",
+              "PHR",
+              "TRUP"
+            ],
+            "2025-01-02": [
+              "PGNY",
+              "ATEC",
+              "AEHR"
+            ],
+            "2026-01-02": [
+              "ARVN",
+              "TNDM",
+              "TWST"
+            ]
+          },
+          "iwm_cagr": 0.10026183767423325,
+          "aftertax": 7605.061734423153,
+          "spy_aftertax": 18384.270700842702
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      },
+      "ANN_XPHARMA_TREND": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": 0.1038377396675767,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.6193324374916431,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.2323045400434396,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.002824279920325523
+            },
+            {
+              "year": 2017,
+              "ret": 0.00919148923288704
+            },
+            {
+              "year": 2018,
+              "ret": 0.019281641679925077
+            },
+            {
+              "year": 2019,
+              "ret": 0.020672260510174567
+            },
+            {
+              "year": 2020,
+              "ret": 0.970581188070365
+            },
+            {
+              "year": 2021,
+              "ret": -0.2323045400434396
+            },
+            {
+              "year": 2022,
+              "ret": 0.024388155950290535
+            },
+            {
+              "year": 2023,
+              "ret": 0.1597247834410913
+            },
+            {
+              "year": 2024,
+              "ret": 0.17639620712511528
+            },
+            {
+              "year": 2025,
+              "ret": 0.6538835818813098
+            },
+            {
+              "year": 2026,
+              "ret": -0.20244219570838318
+            }
+          ],
+          "excess_t": 0.18041520139624512,
+          "n_months": 130,
+          "avg_names": 3.5658038643820635,
+          "trades": {
+            "n": 38,
+            "hit_100": 0.10526315789473684,
+            "top5_names": 1.3861407546210254,
+            "top5": [
+              {
+                "ticker": "ATEC",
+                "pnl": 4717.202526277051
+              },
+              {
+                "ticker": "BE",
+                "pnl": 4017.692697146589
+              },
+              {
+                "ticker": "PGNY",
+                "pnl": 1696.4716283438397
+              },
+              {
+                "ticker": "PTEN",
+                "pnl": 1220.800315028774
+              },
+              {
+                "ticker": "SG",
+                "pnl": 1178.3065234355713
+              }
+            ],
+            "net": 9256.256009686196,
+            "win_rate": 0.6052631578947368
+          },
+          "n_rebalances": 11,
+          "median_names": 1.0,
+          "min_names": 0,
+          "picks": {
+            "2016-01-04": [],
+            "2017-01-03": [],
+            "2018-01-02": [],
+            "2019-01-02": [],
+            "2020-01-02": [
+              "BE",
+              "SM",
+              "MED",
+              "MMSI"
+            ],
+            "2021-01-04": [
+              "UAVS",
+              "PTEN",
+              "FABC",
+              "RVP",
+              "PUMP"
+            ],
+            "2022-01-03": [],
+            "2023-01-03": [
+              "MGNI",
+              "OM",
+              "RELY",
+              "ONT",
+              "RYZ",
+              "MLKN",
+              "BRZE",
+              "MTUS",
+              "EVCM",
+              "VICR",
+              "CENX"
+            ],
+            "2024-01-02": [
+              "APLD",
+              "LMND",
+              "ULCC",
+              "JBLU",
+              "MATV",
+              "AMRC",
+              "NRDS",
+              "APPS",
+              "SG",
+              "PHR",
+              "TRUP",
+              "CTKB",
+              "AEHR",
+              "XPEL",
+              "BE"
+            ],
+            "2025-01-02": [
+              "PGNY",
+              "ATEC",
+              "AEHR"
+            ],
+            "2026-01-02": [
+              "TNDM"
+            ]
+          },
+          "iwm_cagr": 0.10026183767423325,
+          "aftertax": 11585.28756597047,
+          "spy_aftertax": 18384.270700842702
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      },
+      "QTR_ALL": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": 0.0749669296247677,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.7839746955913923,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.5090309890596371,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.12583578060196854
+            },
+            {
+              "year": 2017,
+              "ret": 0.4978670770744609
+            },
+            {
+              "year": 2018,
+              "ret": -0.3420681740588404
+            },
+            {
+              "year": 2019,
+              "ret": -0.06686635729024903
+            },
+            {
+              "year": 2020,
+              "ret": 0.4674656207831791
+            },
+            {
+              "year": 2021,
+              "ret": 0.3913455893145936
+            },
+            {
+              "year": 2022,
+              "ret": -0.5090309890596371
+            },
+            {
+              "year": 2023,
+              "ret": 0.27404684434956605
+            },
+            {
+              "year": 2024,
+              "ret": 0.21783697250012257
+            },
+            {
+              "year": 2025,
+              "ret": 1.3003043676339812
+            },
+            {
+              "year": 2026,
+              "ret": -0.26522474101283255
+            }
+          ],
+          "excess_t": 0.4405717446469474,
+          "n_months": 130,
+          "avg_names": 9.893547211082756,
+          "trades": {
+            "n": 297,
+            "hit_100": 0.050505050505050504,
+            "top5_names": 2.161262015375416,
+            "top5": [
+              {
+                "ticker": "FLNA",
+                "pnl": 3985.7758472673104
+              },
+              {
+                "ticker": "PRAX",
+                "pnl": 3822.5426395040818
+              },
+              {
+                "ticker": "CRIS",
+                "pnl": 1783.8903382982573
+              },
+              {
+                "ticker": "HALO",
+                "pnl": 1577.1366439813019
+              },
+              {
+                "ticker": "IONQ",
+                "pnl": 1571.0028061156313
+              }
+            ],
+            "net": 5894.865215106071,
+            "win_rate": 0.4983164983164983
+          },
+          "n_rebalances": 44,
+          "median_names": 13.0,
+          "min_names": 0,
+          "picks": {
+            "2016-01-04": [
+              "LGIH",
+              "GPRO",
+              "AX",
+              "UVE",
+              "TREE"
+            ],
+            "2016-04-01": [
+              "HALO",
+              "WT",
+              "PCTY",
+              "TXMD",
+              "QLYS"
+            ],
+            "2016-07-01": [
+              "HALO",
+              "WT"
+            ],
+            "2016-10-03": [
+              "FTFT"
+            ],
+            "2017-01-03": [
+              "HALO",
+              "TXMD"
+            ],
+            "2017-04-03": [
+              "SRPT"
+            ],
+            "2017-07-03": [],
+            "2017-10-02": [],
+            "2018-01-02": [],
+            "2018-04-02": [
+              "UCTT",
+              "OMER",
+              "CENX"
+            ],
+            "2018-07-02": [],
+            "2018-10-01": [
+              "AXGN",
+              "CENX"
+            ],
+            "2019-01-02": [
+              "AXGN",
+              "CENX"
+            ],
+            "2019-04-01": [
+              "PBYI",
+              "AXGN",
+              "TCMD",
+              "CRIS",
+              "NTRA"
+            ],
+            "2019-07-01": [
+              "PBYI",
+              "SM",
+              "CHRD",
+              "INGN",
+              "STAA",
+              "GTN-A"
+            ],
+            "2019-10-01": [
+              "PBYI",
+              "PTEN",
+              "TALO",
+              "TLRY",
+              "SM",
+              "MTDR",
+              "ZS",
+              "CDNA",
+              "PAYS",
+              "INGN",
+              "EHTH",
+              "MMSI"
+            ],
+            "2020-01-02": [
+              "PBYI",
+              "TLRY",
+              "BE",
+              "SM",
+              "BOOM",
+              "MED",
+              "PTGX",
+              "CRIS",
+              "MMSI"
+            ],
+            "2020-04-01": [
+              "TLRY",
+              "XNCR",
+              "CRK",
+              "FATE",
+              "CASH",
+              "BE",
+              "GTN",
+              "PEB",
+              "HRTX",
+              "VISN",
+              "WSFS",
+              "CDNA",
+              "RWT",
+              "UCTT",
+              "FFBC"
+            ],
+            "2020-07-01": [
+              "CODX",
+              "TLRY",
+              "XNCR",
+              "ARVN",
+              "GTN",
+              "PEB",
+              "HRTX",
+              "VISN",
+              "WSFS",
+              "RWT",
+              "FFBC",
+              "ABCB",
+              "REAL",
+              "PAYS",
+              "EPRT"
+            ],
+            "2020-10-01": [
+              "CODX",
+              "UCTT",
+              "MUR",
+              "CDLX",
+              "ARCT",
+              "EHTH",
+              "CRIS",
+              "CENX"
+            ],
+            "2021-01-04": [
+              "CODX",
+              "TLRY",
+              "FLNA",
+              "UAVS",
+              "PTEN",
+              "DTIL",
+              "CYRX",
+              "FABC",
+              "ARCT",
+              "RVP",
+              "PUMP"
+            ],
+            "2021-04-01": [
+              "ANAB",
+              "RCUS",
+              "OCUL",
+              "FLNA",
+              "UAVS",
+              "CLSK",
+              "CLDX",
+              "INO",
+              "WKHS",
+              "ATER",
+              "QTRX",
+              "LFMD",
+              "FABC",
+              "EHTH",
+              "KRRO"
+            ],
+            "2021-07-01": [
+              "RCUS",
+              "GBR",
+              "UAVS",
+              "OCUL",
+              "CLSK",
+              "CURI",
+              "AHCO",
+              "INO",
+              "VUZI",
+              "ATER",
+              "ACRS",
+              "PRSO",
+              "IRTC",
+              "BEEM",
+              "CSTL"
+            ],
+            "2021-10-01": [
+              "CLSK",
+              "INO",
+              "WKHS",
+              "MGNX",
+              "ATER",
+              "PTGX",
+              "LOVE",
+              "IRTC",
+              "SFIX",
+              "CENX"
+            ],
+            "2022-01-03": [
+              "CLSK",
+              "EDIT",
+              "FLNA",
+              "SRTA",
+              "SWBI",
+              "SLQT",
+              "VUZI",
+              "PTGX",
+              "QTRX",
+              "PRPL",
+              "LOVE",
+              "EHTH",
+              "SFIX",
+              "CSTL"
+            ],
+            "2022-04-01": [
+              "BBIO",
+              "CLSK",
+              "FLNA",
+              "FUBO",
+              "CYRX",
+              "PRCH",
+              "RXRX",
+              "FLGT",
+              "GRWG",
+              "MGNI",
+              "AMC",
+              "GDYN",
+              "VCYT",
+              "OSG",
+              "RSI"
+            ],
+            "2022-07-01": [
+              "BCRX",
+              "BBIO",
+              "RCUS",
+              "PRCT",
+              "FLNA",
+              "DCGO",
+              "PLAY",
+              "CYRX",
+              "RXRX",
+              "TALO",
+              "KYMR",
+              "MGNI",
+              "AGNT",
+              "OM",
+              "AMC"
+            ],
+            "2022-10-03": [
+              "BBIO",
+              "FLNA",
+              "UPST",
+              "AEHR",
+              "CYRX",
+              "RXRX",
+              "NVAX",
+              "TALO",
+              "KYMR",
+              "AGNT",
+              "AMC",
+              "VCYT",
+              "SLNG",
+              "AGIO",
+              "CLAR"
+            ],
+            "2023-01-03": [
+              "BBIO",
+              "RCUS",
+              "FLNA",
+              "UPST",
+              "RXRX",
+              "NVAX",
+              "CNK",
+              "ARVN",
+              "KYMR",
+              "MGNI",
+              "AGNT",
+              "OM",
+              "RILY",
+              "CLFD",
+              "HOOD"
+            ],
+            "2023-04-03": [
+              "IONQ",
+              "ACRS",
+              "RXRX",
+              "FLNA",
+              "ARVN",
+              "NVTS",
+              "LMND",
+              "CLFD",
+              "XMTR",
+              "NVAX",
+              "WTI",
+              "AMC",
+              "TWST",
+              "MCB",
+              "ASPN"
+            ],
+            "2023-07-03": [
+              "RXRX",
+              "HPK",
+              "ARVN",
+              "NXTT",
+              "PRCT",
+              "LMND",
+              "CLFD",
+              "XMTR",
+              "NVAX",
+              "TWST",
+              "MCB",
+              "CSTL",
+              "PLUG",
+              "APPS",
+              "CRIS"
+            ],
+            "2023-10-02": [
+              "APLD",
+              "RXRX",
+              "HPK",
+              "LMND",
+              "NVAX",
+              "TWST",
+              "VIR",
+              "PLUG",
+              "SG",
+              "PHR",
+              "HE",
+              "SDGR",
+              "LVWR",
+              "PTCT",
+              "TRUP"
+            ],
+            "2024-01-02": [
+              "APLD",
+              "FLNA",
+              "LMND",
+              "BCRX",
+              "ULCC",
+              "AMC",
+              "JBLU",
+              "MATV",
+              "AMRC",
+              "CRBU",
+              "HRMY",
+              "NRDS",
+              "APPS",
+              "SG",
+              "PHR"
+            ],
+            "2024-04-01": [
+              "XOS",
+              "EDIT",
+              "CRBU",
+              "SMR",
+              "LMND",
+              "SOUN",
+              "SDGR",
+              "MED",
+              "AEHR",
+              "TRUP",
+              "BCRX",
+              "XMTR"
+            ],
+            "2024-07-01": [
+              "FDMT",
+              "APLD",
+              "FLNA",
+              "OUST",
+              "SRRK",
+              "VSAT",
+              "RILY",
+              "ATEC",
+              "POWL",
+              "MED",
+              "AEHR",
+              "ATRC"
+            ],
+            "2024-10-01": [
+              "FDMT",
+              "FLNA",
+              "ARDX",
+              "IONQ",
+              "VSAT",
+              "LMND",
+              "PVLA",
+              "RILY",
+              "TNGX",
+              "ROOT",
+              "PGNY",
+              "ATEC",
+              "BRZE",
+              "SDGR",
+              "AEHR"
+            ],
+            "2025-01-02": [
+              "CAPR",
+              "APLD",
+              "ARDX",
+              "AGIO",
+              "VSAT",
+              "ANAB",
+              "HROW",
+              "EVH",
+              "PGNY",
+              "ATEC",
+              "SMCI",
+              "ASPN",
+              "SDGR",
+              "AEHR",
+              "SEZL"
+            ],
+            "2025-04-01": [
+              "SERV",
+              "ANAB",
+              "PRAX",
+              "ARVN",
+              "APLD",
+              "CLSK",
+              "BYRN",
+              "ASPN",
+              "SOUN",
+              "SEZL",
+              "HUT",
+              "VSAT",
+              "UCTT",
+              "NTLA",
+              "HROW"
+            ],
+            "2025-07-01": [
+              "SERV",
+              "CGON",
+              "SSII",
+              "PRAX",
+              "ARVN",
+              "NRIX",
+              "NUTX",
+              "PNRG",
+              "AESI",
+              "HUT",
+              "ABX",
+              "UCTT",
+              "TVTX",
+              "NTLA",
+              "HROW"
+            ],
+            "2025-10-01": [
+              "SERV",
+              "SSII",
+              "PRAX",
+              "TSSI",
+              "AEVA",
+              "NUTX",
+              "ASPN",
+              "PNRG",
+              "RIGL",
+              "SRPT",
+              "ASTH",
+              "EVH",
+              "TNXP",
+              "PDYN",
+              "TNDM"
+            ],
+            "2026-01-02": [
+              "ASPI",
+              "SERV",
+              "VSTM",
+              "SSII",
+              "ARVN",
+              "AMPX",
+              "AEVA",
+              "SOUN",
+              "AESI",
+              "NTLA",
+              "FUN",
+              "ASTH",
+              "APPS",
+              "AGIO",
+              "OUST"
+            ],
+            "2026-04-01": [
+              "SBET",
+              "CRMD",
+              "VSTM",
+              "PHAT",
+              "BNAI",
+              "UMAC",
+              "ZBIO",
+              "SOUN",
+              "AEVA",
+              "QUBT",
+              "NUTX",
+              "IA",
+              "TSSI",
+              "NVAX",
+              "GLUE"
+            ],
+            "2026-07-01": [
+              "NUVB",
+              "EOSE",
+              "INBX",
+              "ASPI",
+              "ALMU",
+              "AMPX",
+              "BNAI",
+              "AMPG",
+              "LWLG",
+              "HYLN",
+              "ASST",
+              "UMAC",
+              "ZBIO",
+              "SOUN",
+              "STI"
+            ],
+            "2026-10-01": [
+              "INBX",
+              "ASMB",
+              "PHAT",
+              "AMPX",
+              "CUE",
+              "ABTC",
+              "ANAB",
+              "LWLG",
+              "BETA",
+              "ASST",
+              "AEVA",
+              "QUBT",
+              "GLUE",
+              "BBNX",
+              "PSIX"
+            ]
+          },
+          "iwm_cagr": 0.10026183767423325,
+          "aftertax": 8391.179003926909,
+          "spy_aftertax": 18384.270700842702
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      },
+      "QTR_XPHARMA": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": -0.06992300880706148,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.8766800024352976,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.5590285802596947,
+          "years": [
+            {
+              "year": 2016,
+              "ret": -0.02880087369312001
+            },
+            {
+              "year": 2017,
+              "ret": 0.07014307362014804
+            },
+            {
+              "year": 2018,
+              "ret": -0.482633007766067
+            },
+            {
+              "year": 2019,
+              "ret": 0.18644528219546985
+            },
+            {
+              "year": 2020,
+              "ret": 0.061058505900920546
+            },
+            {
+              "year": 2021,
+              "ret": -0.29808215830163853
+            },
+            {
+              "year": 2022,
+              "ret": -0.5590285802596947
+            },
+            {
+              "year": 2023,
+              "ret": 0.42846966077521365
+            },
+            {
+              "year": 2024,
+              "ret": 0.4346854162065996
+            },
+            {
+              "year": 2025,
+              "ret": 0.5969541456425616
+            },
+            {
+              "year": 2026,
+              "ret": -0.1814682336483624
+            }
+          ],
+          "excess_t": -0.9000933063516808,
+          "n_months": 130,
+          "avg_names": 8.684651841049945,
+          "trades": {
+            "n": 270,
+            "hit_100": 0.05555555555555555,
+            "top5_names": null,
+            "top5": [
+              {
+                "ticker": "PCTY",
+                "pnl": 487.27476101683055
+              },
+              {
+                "ticker": "OUST",
+                "pnl": 486.47234687186193
+              },
+              {
+                "ticker": "IONQ",
+                "pnl": 399.40405141492147
+              },
+              {
+                "ticker": "SEZL",
+                "pnl": 384.2185623260587
+              },
+              {
+                "ticker": "CDLX",
+                "pnl": 345.3332383596568
+              }
+            ],
+            "net": -2805.237111479265,
+            "win_rate": 0.48148148148148145
+          },
+          "n_rebalances": 44,
+          "median_names": 9.5,
+          "min_names": 0,
+          "picks": {
+            "2016-01-04": [
+              "LGIH",
+              "GPRO",
+              "AX",
+              "UVE",
+              "TREE"
+            ],
+            "2016-04-01": [
+              "WT",
+              "PCTY",
+              "QLYS"
+            ],
+            "2016-07-01": [
+              "WT"
+            ],
+            "2016-10-03": [
+              "FTFT"
+            ],
+            "2017-01-03": [],
+            "2017-04-03": [],
+            "2017-07-03": [],
+            "2017-10-02": [],
+            "2018-01-02": [],
+            "2018-04-02": [
+              "UCTT",
+              "CENX"
+            ],
+            "2018-07-02": [],
+            "2018-10-01": [
+              "AXGN",
+              "CENX"
+            ],
+            "2019-01-02": [
+              "AXGN",
+              "CENX"
+            ],
+            "2019-04-01": [
+              "AXGN",
+              "TCMD",
+              "NTRA"
+            ],
+            "2019-07-01": [
+              "SM",
+              "CHRD",
+              "INGN",
+              "STAA",
+              "GTN-A"
+            ],
+            "2019-10-01": [
+              "PTEN",
+              "TALO",
+              "SM",
+              "MTDR",
+              "ZS",
+              "CDNA",
+              "PAYS",
+              "INGN",
+              "EHTH",
+              "MMSI"
+            ],
+            "2020-01-02": [
+              "BE",
+              "SM",
+              "BOOM",
+              "MED",
+              "MMSI"
+            ],
+            "2020-04-01": [
+              "CRK",
+              "CASH",
+              "BE",
+              "GTN",
+              "PEB",
+              "VISN",
+              "WSFS",
+              "CDNA",
+              "RWT",
+              "UCTT",
+              "FFBC",
+              "ZS",
+              "MUR",
+              "ABCB",
+              "PINS"
+            ],
+            "2020-07-01": [
+              "CODX",
+              "GTN",
+              "PEB",
+              "VISN",
+              "WSFS",
+              "RWT",
+              "FFBC",
+              "ABCB",
+              "REAL",
+              "PAYS",
+              "EPRT",
+              "CDLX",
+              "NMIH",
+              "EVH",
+              "GPMT"
+            ],
+            "2020-10-01": [
+              "CODX",
+              "UCTT",
+              "MUR",
+              "CDLX",
+              "EHTH",
+              "CENX"
+            ],
+            "2021-01-04": [
+              "CODX",
+              "UAVS",
+              "PTEN",
+              "FABC",
+              "RVP",
+              "PUMP"
+            ],
+            "2021-04-01": [
+              "UAVS",
+              "CLSK",
+              "INO",
+              "WKHS",
+              "ATER",
+              "QTRX",
+              "LFMD",
+              "FABC",
+              "EHTH",
+              "LASR",
+              "BEEM",
+              "CSTL",
+              "PSNL"
+            ],
+            "2021-07-01": [
+              "GBR",
+              "UAVS",
+              "CLSK",
+              "CURI",
+              "AHCO",
+              "INO",
+              "VUZI",
+              "ATER",
+              "PRSO",
+              "IRTC",
+              "BEEM",
+              "CSTL",
+              "KOPN",
+              "PSNL",
+              "CENX"
+            ],
+            "2021-10-01": [
+              "CLSK",
+              "INO",
+              "WKHS",
+              "ATER",
+              "LOVE",
+              "IRTC",
+              "SFIX",
+              "CENX"
+            ],
+            "2022-01-03": [
+              "CLSK",
+              "SRTA",
+              "SWBI",
+              "SLQT",
+              "VUZI",
+              "QTRX",
+              "PRPL",
+              "LOVE",
+              "EHTH",
+              "SFIX",
+              "CSTL"
+            ],
+            "2022-04-01": [
+              "CLSK",
+              "FUBO",
+              "PRCH",
+              "FLGT",
+              "GRWG",
+              "MGNI",
+              "AMC",
+              "GDYN",
+              "VCYT",
+              "OSG",
+              "RSI",
+              "WKHS",
+              "PLBY",
+              "ONT",
+              "UCTT"
+            ],
+            "2022-07-01": [
+              "PRCT",
+              "DCGO",
+              "PLAY",
+              "TALO",
+              "MGNI",
+              "AGNT",
+              "OM",
+              "AMC",
+              "RILY",
+              "GDYN",
+              "HOOD",
+              "VCYT",
+              "PR",
+              "METC",
+              "CLAR"
+            ],
+            "2022-10-03": [
+              "UPST",
+              "AEHR",
+              "TALO",
+              "AGNT",
+              "AMC",
+              "VCYT",
+              "SLNG",
+              "CLAR",
+              "PACB",
+              "RYZ",
+              "WTI",
+              "BRZE",
+              "LXU",
+              "LOVE",
+              "DUOL"
+            ],
+            "2023-01-03": [
+              "UPST",
+              "CNK",
+              "MGNI",
+              "AGNT",
+              "OM",
+              "RILY",
+              "CLFD",
+              "HOOD",
+              "VCYT",
+              "RELY",
+              "ONT",
+              "PACB",
+              "RYZ",
+              "WTI",
+              "MLKN"
+            ],
+            "2023-04-03": [
+              "IONQ",
+              "NVTS",
+              "LMND",
+              "CLFD",
+              "XMTR",
+              "WTI",
+              "AMC",
+              "MCB",
+              "ASPN",
+              "APPS",
+              "SG",
+              "VCYT",
+              "ALGT",
+              "SBCF",
+              "TALO"
+            ],
+            "2023-07-03": [
+              "HPK",
+              "NXTT",
+              "PRCT",
+              "LMND",
+              "CLFD",
+              "XMTR",
+              "MCB",
+              "CSTL",
+              "PLUG",
+              "APPS",
+              "AFRM",
+              "TRUP",
+              "CTKB",
+              "LYFT",
+              "BE"
+            ],
+            "2023-10-02": [
+              "APLD",
+              "HPK",
+              "LMND",
+              "PLUG",
+              "SG",
+              "PHR",
+              "HE",
+              "LVWR",
+              "TRUP",
+              "LYFT",
+              "HLIT",
+              "MGNI",
+              "RIOT",
+              "ASLE"
+            ],
+            "2024-01-02": [
+              "APLD",
+              "LMND",
+              "ULCC",
+              "AMC",
+              "JBLU",
+              "MATV",
+              "AMRC",
+              "NRDS",
+              "APPS",
+              "SG",
+              "PHR",
+              "TRUP",
+              "CTKB",
+              "AEHR",
+              "XPEL"
+            ],
+            "2024-04-01": [
+              "XOS",
+              "SMR",
+              "LMND",
+              "SOUN",
+              "MED",
+              "AEHR",
+              "TRUP",
+              "XMTR"
+            ],
+            "2024-07-01": [
+              "APLD",
+              "OUST",
+              "VSAT",
+              "RILY",
+              "ATEC",
+              "POWL",
+              "MED",
+              "AEHR",
+              "ATRC"
+            ],
+            "2024-10-01": [
+              "IONQ",
+              "VSAT",
+              "LMND",
+              "RILY",
+              "ROOT",
+              "PGNY",
+              "ATEC",
+              "BRZE",
+              "AEHR",
+              "XPEL",
+              "COUR",
+              "MYRG"
+            ],
+            "2025-01-02": [
+              "APLD",
+              "VSAT",
+              "EVH",
+              "PGNY",
+              "ATEC",
+              "SMCI",
+              "ASPN",
+              "AEHR",
+              "SEZL"
+            ],
+            "2025-04-01": [
+              "SERV",
+              "APLD",
+              "CLSK",
+              "BYRN",
+              "ASPN",
+              "SOUN",
+              "SEZL",
+              "HUT",
+              "VSAT",
+              "UCTT",
+              "AGX",
+              "NN",
+              "ASTH",
+              "OUST",
+              "AMRC"
+            ],
+            "2025-07-01": [
+              "SERV",
+              "SSII",
+              "NUTX",
+              "PNRG",
+              "AESI",
+              "HUT",
+              "ABX",
+              "UCTT",
+              "HP",
+              "TALO",
+              "EVH",
+              "CODI",
+              "AEHR",
+              "PDYN",
+              "BRZE"
+            ],
+            "2025-10-01": [
+              "SERV",
+              "SSII",
+              "TSSI",
+              "AEVA",
+              "NUTX",
+              "ASPN",
+              "PNRG",
+              "ASTH",
+              "EVH",
+              "PDYN",
+              "TNDM",
+              "AI"
+            ],
+            "2026-01-02": [
+              "ASPI",
+              "SERV",
+              "SSII",
+              "AMPX",
+              "AEVA",
+              "SOUN",
+              "AESI",
+              "FUN",
+              "ASTH",
+              "APPS",
+              "OUST",
+              "TNDM"
+            ],
+            "2026-04-01": [
+              "SBET",
+              "BNAI",
+              "UMAC",
+              "SOUN",
+              "AEVA",
+              "QUBT",
+              "NUTX",
+              "IA",
+              "TSSI",
+              "BBNX",
+              "OMDA",
+              "OUST",
+              "PSIX",
+              "HNGE",
+              "SERV"
+            ],
+            "2026-07-01": [
+              "EOSE",
+              "ASPI",
+              "ALMU",
+              "AMPX",
+              "BNAI",
+              "AMPG",
+              "LWLG",
+              "HYLN",
+              "ASST",
+              "UMAC",
+              "SOUN",
+              "STI",
+              "ASTI",
+              "TSSI",
+              "BBNX"
+            ],
+            "2026-10-01": [
+              "AMPX",
+              "ABTC",
+              "LWLG",
+              "BETA",
+              "ASST",
+              "AEVA",
+              "QUBT",
+              "BBNX",
+              "PSIX",
+              "ALHC",
+              "RUN",
+              "GLXY",
+              "PRCT",
+              "BNC",
+              "SEDG"
+            ]
+          },
+          "iwm_cagr": 0.10026183767423325,
+          "aftertax": 2171.142580034568,
+          "spy_aftertax": 18384.270700842702
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      },
+      "QTR_TREND": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": 0.11303208412173649,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.8888537739366078,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.6212246002661921,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.14012092714566227
+            },
+            {
+              "year": 2017,
+              "ret": 0.00919148923288815
+            },
+            {
+              "year": 2018,
+              "ret": 0.019281641679923966
+            },
+            {
+              "year": 2019,
+              "ret": -0.39246071841562535
+            },
+            {
+              "year": 2020,
+              "ret": 3.5838484367721275
+            },
+            {
+              "year": 2021,
+              "ret": 0.026898318827880185
+            },
+            {
+              "year": 2022,
+              "ret": -0.6212246002661921
+            },
+            {
+              "year": 2023,
+              "ret": -0.001825344219841707
+            },
+            {
+              "year": 2024,
+              "ret": 1.2139670643765519
+            },
+            {
+              "year": 2025,
+              "ret": 1.1863113553162679
+            },
+            {
+              "year": 2026,
+              "ret": -0.47632193901692155
+            }
+          ],
+          "excess_t": 0.6584655113070841,
+          "n_months": 130,
+          "avg_names": 4.6062705067444405,
+          "trades": {
+            "n": 192,
+            "hit_100": 0.041666666666666664,
+            "top5_names": 3.966692024714717,
+            "top5": [
+              {
+                "ticker": "PRAX",
+                "pnl": 12127.560894262175
+              },
+              {
+                "ticker": "CRIS",
+                "pnl": 11994.376669380626
+              },
+              {
+                "ticker": "IONQ",
+                "pnl": 8713.695534923643
+              },
+              {
+                "ticker": "TWST",
+                "pnl": 5405.979328830762
+              },
+              {
+                "ticker": "TLRY",
+                "pnl": 4840.608280108572
+              }
+            ],
+            "net": 10860.994611903161,
+            "win_rate": 0.40625
+          },
+          "n_rebalances": 44,
+          "median_names": 3.0,
+          "min_names": 0,
+          "picks": {
+            "2016-01-04": [],
+            "2016-04-01": [
+              "HALO",
+              "PCTY",
+              "QLYS"
+            ],
+            "2016-07-01": [],
+            "2016-10-03": [],
+            "2017-01-03": [],
+            "2017-04-03": [],
+            "2017-07-03": [],
+            "2017-10-02": [],
+            "2018-01-02": [],
+            "2018-04-02": [],
+            "2018-07-02": [],
+            "2018-10-01": [],
+            "2019-01-02": [],
+            "2019-04-01": [
+              "PBYI",
+              "AXGN",
+              "CRIS",
+              "NTRA"
+            ],
+            "2019-07-01": [
+              "CHRD",
+              "STAA"
+            ],
+            "2019-10-01": [
+              "PBYI",
+              "MTDR"
+            ],
+            "2020-01-02": [
+              "PBYI",
+              "BE",
+              "SM",
+              "MED",
+              "MMSI"
+            ],
+            "2020-04-01": [
+              "ZS"
+            ],
+            "2020-07-01": [
+              "CODX",
+              "XNCR",
+              "GTN",
+              "PEB",
+              "WSFS",
+              "RWT",
+              "FFBC",
+              "PAYS",
+              "EPRT",
+              "APVO",
+              "CDLX",
+              "NMIH",
+              "EVH",
+              "GPMT",
+              "AUB"
+            ],
+            "2020-10-01": [
+              "EHTH",
+              "CRIS"
+            ],
+            "2021-01-04": [
+              "TLRY",
+              "UAVS",
+              "PTEN",
+              "FABC",
+              "RVP",
+              "PUMP"
+            ],
+            "2021-04-01": [
+              "EHTH"
+            ],
+            "2021-07-01": [
+              "GBR",
+              "CURI",
+              "AHCO",
+              "INO",
+              "PRSO",
+              "BEEM",
+              "CSTL",
+              "KOPN",
+              "PSNL"
+            ],
+            "2021-10-01": [
+              "ATER",
+              "LOVE",
+              "IRTC",
+              "CENX"
+            ],
+            "2022-01-03": [
+              "PTGX"
+            ],
+            "2022-04-01": [
+              "BBIO",
+              "CLSK",
+              "FLGT",
+              "GRWG",
+              "MGNI",
+              "AMC",
+              "VCYT",
+              "WKHS",
+              "ONT",
+              "LOVE",
+              "CDXS",
+              "BILL",
+              "CSTL",
+              "DBI",
+              "LMND"
+            ],
+            "2022-07-01": [
+              "BCRX",
+              "BBIO",
+              "RCUS",
+              "FLNA",
+              "DCGO",
+              "CYRX",
+              "RXRX",
+              "AMC",
+              "GDYN",
+              "VCYT",
+              "AGIO",
+              "ADPT",
+              "DUOL",
+              "XMTR",
+              "TWST"
+            ],
+            "2022-10-03": [
+              "FLNA",
+              "RXRX",
+              "SLNG",
+              "AGIO",
+              "PHR",
+              "LYEL"
+            ],
+            "2023-01-03": [
+              "MGNI",
+              "OM",
+              "RELY",
+              "ONT",
+              "RYZ",
+              "MLKN",
+              "BRZE",
+              "MTUS",
+              "EVCM",
+              "VCEL",
+              "VICR",
+              "CENX"
+            ],
+            "2023-04-03": [
+              "IONQ",
+              "NVTS",
+              "LOVE",
+              "RIOT",
+              "ADPT"
+            ],
+            "2023-07-03": [
+              "RXRX",
+              "PRCT",
+              "LMND",
+              "CLFD",
+              "XMTR",
+              "TWST",
+              "MCB",
+              "PLUG",
+              "CRIS",
+              "AFRM",
+              "LYFT",
+              "BE"
+            ],
+            "2023-10-02": [
+              "HPK",
+              "ASLE"
+            ],
+            "2024-01-02": [
+              "APLD",
+              "FLNA",
+              "LMND",
+              "BCRX",
+              "ULCC",
+              "JBLU",
+              "MATV",
+              "AMRC",
+              "CRBU",
+              "HRMY",
+              "NRDS",
+              "APPS",
+              "SG",
+              "PHR",
+              "TRUP"
+            ],
+            "2024-04-01": [
+              "XOS",
+              "SMR",
+              "SOUN"
+            ],
+            "2024-07-01": [
+              "APLD",
+              "ATRC"
+            ],
+            "2024-10-01": [
+              "FLNA",
+              "ARDX",
+              "IONQ",
+              "PVLA",
+              "XPEL"
+            ],
+            "2025-01-02": [
+              "PGNY",
+              "ATEC",
+              "AEHR"
+            ],
+            "2025-04-01": [
+              "ANAB",
+              "VSAT",
+              "NN",
+              "CRVO"
+            ],
+            "2025-07-01": [
+              "SERV",
+              "CGON",
+              "PRAX",
+              "NRIX",
+              "HUT",
+              "UCTT",
+              "NTLA",
+              "HROW",
+              "TALO",
+              "EVH",
+              "TNXP",
+              "AEHR",
+              "PDYN",
+              "AI"
+            ],
+            "2025-10-01": [
+              "SERV",
+              "PRAX",
+              "NUTX",
+              "PNRG",
+              "SRPT",
+              "ASTH",
+              "PDYN"
+            ],
+            "2026-01-02": [
+              "ARVN",
+              "TNDM",
+              "TWST"
+            ],
+            "2026-04-01": [
+              "BNAI",
+              "TSSI",
+              "BRZE"
+            ],
+            "2026-07-01": [
+              "NUVB",
+              "ASPI",
+              "AMPG",
+              "HYLN",
+              "UMAC",
+              "ZBIO",
+              "BBNX",
+              "CHYM",
+              "PAR",
+              "PRGS",
+              "VIA",
+              "MNTN",
+              "VITL",
+              "ATEC",
+              "TREE"
+            ],
+            "2026-10-01": [
+              "ABTC",
+              "BETA",
+              "ASST",
+              "QUBT",
+              "BBNX",
+              "PSIX",
+              "BNC"
+            ]
+          },
+          "iwm_cagr": 0.10026183767423325,
+          "aftertax": 12433.613272520563,
+          "spy_aftertax": 18384.270700842702
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      },
+      "QTR_XPHARMA_TREND": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": 0.04577681820478685,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.7393643151877136,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.5853232860561106,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.250704345219505
+            },
+            {
+              "year": 2017,
+              "ret": 0.009191489232887484
+            },
+            {
+              "year": 2018,
+              "ret": 0.019281641679924855
+            },
+            {
+              "year": 2019,
+              "ret": -0.12183250520276068
+            },
+            {
+              "year": 2020,
+              "ret": -0.08775328363696488
+            },
+            {
+              "year": 2021,
+              "ret": -0.14337532828615773
+            },
+            {
+              "year": 2022,
+              "ret": -0.3667931652332652
+            },
+            {
+              "year": 2023,
+              "ret": 0.12124413370268483
+            },
+            {
+              "year": 2024,
+              "ret": 3.1494682610426254
+            },
+            {
+              "year": 2025,
+              "ret": 0.5102747680157222
+            },
+            {
+              "year": 2026,
+              "ret": -0.5853232860561106
+            }
+          ],
+          "excess_t": 0.1005996100778924,
+          "n_months": 130,
+          "avg_names": 3.7772511848341233,
+          "trades": {
+            "n": 161,
+            "hit_100": 0.031055900621118012,
+            "top5_names": 6.409104093981699,
+            "top5": [
+              {
+                "ticker": "IONQ",
+                "pnl": 9285.987536495633
+              },
+              {
+                "ticker": "ZS",
+                "pnl": 2682.884983633484
+              },
+              {
+                "ticker": "NUTX",
+                "pnl": 2489.680452672067
+              },
+              {
+                "ticker": "VSAT",
+                "pnl": 2326.265887247583
+              },
+              {
+                "ticker": "HUT",
+                "pnl": 1869.060167560608
+              }
+            ],
+            "net": 2910.5283287762186,
+            "win_rate": 0.40372670807453415
+          },
+          "n_rebalances": 44,
+          "median_names": 2.0,
+          "min_names": 0,
+          "picks": {
+            "2016-01-04": [],
+            "2016-04-01": [
+              "PCTY",
+              "QLYS"
+            ],
+            "2016-07-01": [],
+            "2016-10-03": [],
+            "2017-01-03": [],
+            "2017-04-03": [],
+            "2017-07-03": [],
+            "2017-10-02": [],
+            "2018-01-02": [],
+            "2018-04-02": [],
+            "2018-07-02": [],
+            "2018-10-01": [],
+            "2019-01-02": [],
+            "2019-04-01": [
+              "AXGN",
+              "NTRA"
+            ],
+            "2019-07-01": [
+              "CHRD",
+              "STAA"
+            ],
+            "2019-10-01": [
+              "MTDR"
+            ],
+            "2020-01-02": [
+              "BE",
+              "SM",
+              "MED",
+              "MMSI"
+            ],
+            "2020-04-01": [
+              "ZS"
+            ],
+            "2020-07-01": [
+              "CODX",
+              "GTN",
+              "PEB",
+              "WSFS",
+              "RWT",
+              "FFBC",
+              "PAYS",
+              "EPRT",
+              "CDLX",
+              "NMIH",
+              "EVH",
+              "GPMT",
+              "AUB",
+              "EGHT",
+              "RHP"
+            ],
+            "2020-10-01": [
+              "EHTH"
+            ],
+            "2021-01-04": [
+              "UAVS",
+              "PTEN",
+              "FABC",
+              "RVP",
+              "PUMP"
+            ],
+            "2021-04-01": [
+              "EHTH"
+            ],
+            "2021-07-01": [
+              "GBR",
+              "CURI",
+              "AHCO",
+              "INO",
+              "PRSO",
+              "BEEM",
+              "CSTL",
+              "KOPN",
+              "PSNL"
+            ],
+            "2021-10-01": [
+              "ATER",
+              "LOVE",
+              "IRTC",
+              "CENX"
+            ],
+            "2022-01-03": [],
+            "2022-04-01": [
+              "CLSK",
+              "FLGT",
+              "GRWG",
+              "MGNI",
+              "AMC",
+              "VCYT",
+              "WKHS",
+              "ONT",
+              "LOVE",
+              "CDXS",
+              "BILL",
+              "CSTL",
+              "DBI",
+              "LMND",
+              "ARRY"
+            ],
+            "2022-07-01": [
+              "DCGO",
+              "AMC",
+              "GDYN",
+              "VCYT",
+              "DUOL",
+              "XMTR",
+              "PHR",
+              "AI",
+              "CTKB",
+              "PI",
+              "PAR",
+              "CHWY"
+            ],
+            "2022-10-03": [
+              "SLNG",
+              "PHR"
+            ],
+            "2023-01-03": [
+              "MGNI",
+              "OM",
+              "RELY",
+              "ONT",
+              "RYZ",
+              "MLKN",
+              "BRZE",
+              "MTUS",
+              "EVCM",
+              "VICR",
+              "CENX"
+            ],
+            "2023-04-03": [
+              "IONQ",
+              "NVTS",
+              "LOVE",
+              "RIOT"
+            ],
+            "2023-07-03": [
+              "PRCT",
+              "LMND",
+              "CLFD",
+              "XMTR",
+              "MCB",
+              "PLUG",
+              "AFRM",
+              "LYFT",
+              "BE"
+            ],
+            "2023-10-02": [
+              "HPK",
+              "ASLE"
+            ],
+            "2024-01-02": [
+              "APLD",
+              "LMND",
+              "ULCC",
+              "JBLU",
+              "MATV",
+              "AMRC",
+              "NRDS",
+              "APPS",
+              "SG",
+              "PHR",
+              "TRUP",
+              "CTKB",
+              "AEHR",
+              "XPEL",
+              "BE"
+            ],
+            "2024-04-01": [
+              "XOS",
+              "SMR",
+              "SOUN"
+            ],
+            "2024-07-01": [
+              "APLD",
+              "ATRC"
+            ],
+            "2024-10-01": [
+              "IONQ",
+              "XPEL"
+            ],
+            "2025-01-02": [
+              "PGNY",
+              "ATEC",
+              "AEHR"
+            ],
+            "2025-04-01": [
+              "VSAT",
+              "NN"
+            ],
+            "2025-07-01": [
+              "SERV",
+              "HUT",
+              "UCTT",
+              "TALO",
+              "EVH",
+              "AEHR",
+              "PDYN",
+              "AI"
+            ],
+            "2025-10-01": [
+              "SERV",
+              "NUTX",
+              "PNRG",
+              "ASTH",
+              "PDYN"
+            ],
+            "2026-01-02": [
+              "TNDM"
+            ],
+            "2026-04-01": [
+              "BNAI",
+              "TSSI",
+              "BRZE"
+            ],
+            "2026-07-01": [
+              "ASPI",
+              "AMPG",
+              "HYLN",
+              "UMAC",
+              "BBNX",
+              "CHYM",
+              "PAR",
+              "PRGS",
+              "VIA",
+              "MNTN",
+              "VITL",
+              "ATEC",
+              "TREE",
+              "CMCO"
+            ],
+            "2026-10-01": [
+              "ABTC",
+              "BETA",
+              "ASST",
+              "QUBT",
+              "BBNX",
+              "PSIX",
+              "BNC"
+            ]
+          },
+          "iwm_cagr": 0.10026183767423325,
+          "aftertax": 6035.064630915583,
+          "spy_aftertax": 18384.270700842702
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      }
+    },
+    "random": {
+      "ANN_RANDOM": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": 0.09669350685420741,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.4461098159244925,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.229659476498413,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.4314185094741916
+            },
+            {
+              "year": 2017,
+              "ret": 0.05847942307256182
+            },
+            {
+              "year": 2018,
+              "ret": -0.229659476498413
+            },
+            {
+              "year": 2019,
+              "ret": 0.2327453524228209
+            },
+            {
+              "year": 2020,
+              "ret": 0.4683569104147609
+            },
+            {
+              "year": 2021,
+              "ret": 0.19788769061742872
+            },
+            {
+              "year": 2022,
+              "ret": -0.13775279465396317
+            },
+            {
+              "year": 2023,
+              "ret": 0.5308691767994693
+            },
+            {
+              "year": 2024,
+              "ret": -0.14195267364903164
+            },
+            {
+              "year": 2025,
+              "ret": -0.056154517022035
+            },
+            {
+              "year": 2026,
+              "ret": 0.1344808499643131
+            }
+          ],
+          "excess_t": -0.2217571326936863,
+          "n_months": 130,
+          "avg_names": 15.0,
+          "trades": {
+            "n": 160,
+            "hit_100": 0.05625,
+            "top5_names": 1.1693622309036693,
+            "top5": [
+              {
+                "ticker": "BBIO",
+                "pnl": 2651.8941235226716
+              },
+              {
+                "ticker": "AFRM",
+                "pnl": 2445.5619179978457
+              },
+              {
+                "ticker": "SM",
+                "pnl": 2370.6064768949395
+              },
+              {
+                "ticker": "FATE",
+                "pnl": 1544.87348606685
+              },
+              {
+                "ticker": "DNTH",
+                "pnl": 1134.319876898122
+              }
+            ],
+            "net": 8677.598449146719,
+            "win_rate": 0.51875
+          },
+          "n_rebalances": 11,
+          "median_names": 15.0,
+          "min_names": 15,
+          "picks": {
+            "2016-01-04": [
+              "BHE",
+              "GPI",
+              "BCPC",
+              "CVSA",
+              "MLKN",
+              "ROP",
+              "MTDR",
+              "INN",
+              "AMN",
+              "DORM",
+              "TTEK",
+              "MGEE",
+              "KLIC",
+              "MCRB",
+              "FFIN"
+            ],
+            "2017-01-03": [
+              "TBI",
+              "PLNT",
+              "FTK",
+              "SSTK",
+              "OTTR",
+              "DIN",
+              "MATV",
+              "WDFC",
+              "MTW",
+              "CWT",
+              "TPC",
+              "ROCK",
+              "PRKS",
+              "SYBT",
+              "MMSI"
+            ],
+            "2018-01-02": [
+              "RRGB",
+              "DNOW",
+              "NWBI",
+              "FET",
+              "SAIA",
+              "CMCT",
+              "OMCL",
+              "UCTT",
+              "TBI",
+              "INN",
+              "RWT",
+              "GIC",
+              "WATT",
+              "ECPG",
+              "EAT"
+            ],
+            "2019-01-02": [
+              "CASK",
+              "HAIN",
+              "LNN",
+              "AX",
+              "PGEN",
+              "WABC",
+              "PRSU",
+              "VC",
+              "HTH",
+              "TRTX",
+              "NWBI",
+              "BJRI",
+              "AIR",
+              "SFBS",
+              "SKY"
+            ],
+            "2020-01-02": [
+              "BGS",
+              "UEIC",
+              "FATE",
+              "NBHC",
+              "AMRC",
+              "UNFI",
+              "ZWS",
+              "MDGL",
+              "HCAT",
+              "GOSS",
+              "CMTL",
+              "STBA",
+              "CSW",
+              "BOOM",
+              "WMK"
+            ],
+            "2021-01-04": [
+              "CRVL",
+              "GTY",
+              "CXW",
+              "AMSC",
+              "GRWG",
+              "MDGL",
+              "PGEN",
+              "XPEL",
+              "NBTB",
+              "NWBI",
+              "LKFN",
+              "SM",
+              "PAR",
+              "FABC",
+              "SLDB"
+            ],
+            "2022-01-03": [
+              "SHEN",
+              "PRCH",
+              "ORMP",
+              "AEHR",
+              "KYNB",
+              "PFS",
+              "MNTK",
+              "AXSM",
+              "TALO",
+              "XGPU",
+              "CTOS",
+              "TBCH",
+              "HCC",
+              "SXI",
+              "HYFM"
+            ],
+            "2023-01-03": [
+              "WTI",
+              "MNRO",
+              "ALGT",
+              "OPLN",
+              "HFWA",
+              "BWIN",
+              "RWAYL",
+              "PLAB",
+              "HOPE",
+              "PLMR",
+              "ADPT",
+              "BBIO",
+              "MATW",
+              "GOGO",
+              "AFRM"
+            ],
+            "2024-01-02": [
+              "GPRE",
+              "ALGT",
+              "BMEA",
+              "MRTN",
+              "LYFT",
+              "CAL",
+              "BJRI",
+              "RWT",
+              "OXSQG",
+              "DDD",
+              "MGR",
+              "TCBK",
+              "IE",
+              "ALT",
+              "PAY"
+            ],
+            "2025-01-02": [
+              "TRAW",
+              "BKV",
+              "CSWC",
+              "ALT",
+              "IMNM",
+              "EFC",
+              "HTO",
+              "COUR",
+              "MLKN",
+              "FNKO",
+              "ARVN",
+              "UTI",
+              "NGVT",
+              "BUSE",
+              "PDM"
+            ],
+            "2026-01-02": [
+              "DNTH",
+              "ASIX",
+              "DEI",
+              "JACK",
+              "GPGI",
+              "UZF",
+              "RLAY",
+              "IART",
+              "EPC",
+              "QS",
+              "LMB",
+              "AMPX",
+              "TRIN",
+              "INBX",
+              "NTST"
+            ]
+          }
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      },
+      "QTR_RANDOM": {
+        "IS": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": 0.15502294170148567,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.3902033019914659,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.1845342088358488,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.412935643894661
+            },
+            {
+              "year": 2017,
+              "ret": 0.06064892013025536
+            },
+            {
+              "year": 2018,
+              "ret": -0.015248820259603724
+            },
+            {
+              "year": 2019,
+              "ret": 0.48899841727794113
+            },
+            {
+              "year": 2020,
+              "ret": 1.149623869144762
+            },
+            {
+              "year": 2021,
+              "ret": 0.07627678758623646
+            },
+            {
+              "year": 2022,
+              "ret": -0.18265193820572523
+            },
+            {
+              "year": 2023,
+              "ret": 0.23418629426511495
+            },
+            {
+              "year": 2024,
+              "ret": 0.10269752450116831
+            },
+            {
+              "year": 2025,
+              "ret": -0.1845342088358488
+            },
+            {
+              "year": 2026,
+              "ret": 0.1737806649637752
+            }
+          ],
+          "excess_t": 0.6931585069175281,
+          "n_months": 130,
+          "avg_names": 15.0,
+          "trades": {
+            "n": 641,
+            "hit_100": 0.0109204368174727,
+            "top5_names": 0.6019812751345144,
+            "top5": [
+              {
+                "ticker": "MGNI",
+                "pnl": 3141.561699098239
+              },
+              {
+                "ticker": "WOLF",
+                "pnl": 2716.191501955454
+              },
+              {
+                "ticker": "AXSM",
+                "pnl": 1999.3191167681746
+              },
+              {
+                "ticker": "FSLY",
+                "pnl": 1829.3552179886512
+              },
+              {
+                "ticker": "DBI",
+                "pnl": 1791.8849224741691
+              }
+            ],
+            "net": 19067.557301877583,
+            "win_rate": 0.5491419656786272
+          },
+          "n_rebalances": 44,
+          "median_names": 15.0,
+          "min_names": 15,
+          "picks": {
+            "2016-01-04": [
+              "ATRA",
+              "UNFI",
+              "RTX",
+              "RNST",
+              "EXEL",
+              "HQY",
+              "AUB",
+              "GVA",
+              "HTH",
+              "SSTK",
+              "MLKN",
+              "ATI",
+              "CNS",
+              "GLPI",
+              "TRMK"
+            ],
+            "2016-04-01": [
+              "WHLRP",
+              "BANC",
+              "FELE",
+              "PRIM",
+              "SFNC",
+              "LGIH",
+              "REX",
+              "CMCT",
+              "UVV",
+              "LXU",
+              "RWT",
+              "IVR",
+              "ICUI",
+              "VRTS",
+              "GATX"
+            ],
+            "2016-07-01": [
+              "MTW",
+              "GPI",
+              "COLB",
+              "CBU",
+              "AXON",
+              "FOSL",
+              "EXPO",
+              "WERN",
+              "ABCB",
+              "RNST",
+              "PLXS",
+              "TTEC",
+              "NTGR",
+              "OTTR",
+              "PFS"
+            ],
+            "2016-10-03": [
+              "CDE",
+              "HTLD",
+              "PRAA",
+              "THRM",
+              "DIOD",
+              "INDB",
+              "WMS",
+              "WMK",
+              "CLW",
+              "MEI",
+              "FWRD",
+              "BANF",
+              "GVA",
+              "SMP",
+              "PENN"
+            ],
+            "2017-01-03": [
+              "ABCB",
+              "LNN",
+              "CPS",
+              "VIAV",
+              "PLNT",
+              "ROG",
+              "RMBS",
+              "HALO",
+              "ESE",
+              "CTRE",
+              "TREX",
+              "AX",
+              "GLPI",
+              "FWRD",
+              "ALRM"
+            ],
+            "2017-04-03": [
+              "GPRE",
+              "FSP",
+              "TXMD",
+              "BCRX",
+              "TPC",
+              "CHCO",
+              "EGBN",
+              "SITE",
+              "LZB",
+              "HASI",
+              "WSBC",
+              "ROP",
+              "ROG",
+              "HCKT",
+              "HTLD"
+            ],
+            "2017-07-03": [
+              "LNTH",
+              "AZZ",
+              "OMCL",
+              "RNST",
+              "PRK",
+              "INVX",
+              "FORM",
+              "MDXG",
+              "UVV",
+              "SRPT",
+              "NBTB",
+              "HRI",
+              "SPSC",
+              "WDFC",
+              "ECPG"
+            ],
+            "2017-10-02": [
+              "PRIM",
+              "EBS",
+              "BL",
+              "KRNY",
+              "APOG",
+              "SHEN",
+              "KLIC",
+              "AAOI",
+              "WDFC",
+              "LZB",
+              "VRNS",
+              "BHE",
+              "ROP",
+              "BCRX",
+              "NPKI"
+            ],
+            "2018-01-02": [
+              "AUB",
+              "VIAV",
+              "OIS",
+              "CTS",
+              "PGEN",
+              "COLL",
+              "AZZ",
+              "RNG",
+              "BUSE",
+              "TSN",
+              "GOGO",
+              "CHRD",
+              "USNA",
+              "STRA",
+              "AVAV"
+            ],
+            "2018-04-02": [
+              "PRGS",
+              "BJRI",
+              "UPLD",
+              "MAGN",
+              "KALU",
+              "NWBI",
+              "UFPI",
+              "SKT",
+              "HRTX",
+              "SCOR",
+              "ARWR",
+              "EDIT",
+              "UVE",
+              "ADC",
+              "PLNT"
+            ],
+            "2018-07-02": [
+              "BKD",
+              "SHEN",
+              "WKC",
+              "FBK",
+              "BJRI",
+              "PIPR",
+              "NTLA",
+              "BANF",
+              "THRM",
+              "OMER",
+              "ESE",
+              "TBI",
+              "INSP",
+              "GOLF",
+              "TREX"
+            ],
+            "2018-10-01": [
+              "LTC",
+              "NSIT",
+              "FNKO",
+              "SYNA",
+              "PRIM",
+              "NXH",
+              "PLNT",
+              "APOG",
+              "PBYI",
+              "MLI",
+              "MRTN",
+              "BOOT",
+              "AAOI",
+              "BMI",
+              "SAIA"
+            ],
+            "2019-01-02": [
+              "APOG",
+              "HASI",
+              "ROCK",
+              "TRTX",
+              "PBI",
+              "MATW",
+              "TCBK",
+              "DLX",
+              "SBSI",
+              "OSIS",
+              "PFS",
+              "THRM",
+              "IOVA",
+              "BOOT",
+              "SMP"
+            ],
+            "2019-04-01": [
+              "MTH",
+              "ABCB",
+              "HOS",
+              "TALO",
+              "FORM",
+              "BKE",
+              "TRS",
+              "NXH",
+              "VCYT",
+              "CHRD",
+              "CG",
+              "NTRA",
+              "CAL",
+              "SFBS",
+              "WGO"
+            ],
+            "2019-07-01": [
+              "CORT",
+              "INSP",
+              "SYNA",
+              "ATRA",
+              "SPG",
+              "FRME",
+              "LNTH",
+              "FATE",
+              "INSM",
+              "UPWK",
+              "EHTH",
+              "TCRT",
+              "SM",
+              "ROCK",
+              "DHC"
+            ],
+            "2019-10-01": [
+              "GME",
+              "PUMP",
+              "BGS",
+              "CARS",
+              "ANF",
+              "AXSM",
+              "USPH",
+              "ICFI",
+              "HASI",
+              "WOR",
+              "IRWD",
+              "MHO",
+              "NXH",
+              "NTGR",
+              "GCO"
+            ],
+            "2020-01-02": [
+              "IRTC",
+              "MATV",
+              "BFS",
+              "EHTH",
+              "BUSE",
+              "CNX",
+              "MSEX",
+              "MRTN",
+              "EIG",
+              "SCHL",
+              "CTS",
+              "CNDT",
+              "SPSC",
+              "PRK",
+              "ICFI"
+            ],
+            "2020-04-01": [
+              "WABC",
+              "ENTA",
+              "ANAB",
+              "WD",
+              "PRK",
+              "OPCH",
+              "PAHC",
+              "TRUP",
+              "INGN",
+              "SKT",
+              "TRS",
+              "FSLY",
+              "ALRM",
+              "WSM",
+              "WTFC"
+            ],
+            "2020-07-01": [
+              "MWA",
+              "OVID",
+              "PHR",
+              "CVLT",
+              "TBCH",
+              "CYRX",
+              "CUE",
+              "CDLX",
+              "KURA",
+              "PSN",
+              "WSBC",
+              "JELD",
+              "EVH",
+              "NGNE",
+              "SSB"
+            ],
+            "2020-10-01": [
+              "FRME",
+              "MBI",
+              "ATRA",
+              "EPAC",
+              "ONTO",
+              "CNXN",
+              "MGNI",
+              "MGR",
+              "SPG",
+              "RWT",
+              "LOVE",
+              "PDM",
+              "BDN",
+              "CDE",
+              "UCB"
+            ],
+            "2021-01-04": [
+              "DBI",
+              "GRPN",
+              "LKFN",
+              "WMG",
+              "UPLD",
+              "SFIX",
+              "LADR",
+              "RMBS",
+              "PRAX",
+              "GCMG",
+              "CLNE",
+              "MEI",
+              "WKC",
+              "LAB",
+              "CYRX"
+            ],
+            "2021-04-01": [
+              "PLRX",
+              "MTRN",
+              "CERS",
+              "KURA",
+              "IRLA",
+              "MX",
+              "VRTS",
+              "GOGO",
+              "VCTR",
+              "RCUS",
+              "ANNX",
+              "PRGS",
+              "CMCO",
+              "ATOM",
+              "MATV"
+            ],
+            "2021-07-01": [
+              "BV",
+              "PLAY",
+              "MGRC",
+              "CHRS",
+              "EVH",
+              "MTUS",
+              "TSN",
+              "HOPE",
+              "ADUS",
+              "RXRX",
+              "OCFC",
+              "PFS",
+              "FTCI",
+              "COHU",
+              "OSIS"
+            ],
+            "2021-10-01": [
+              "PTEN",
+              "PMT",
+              "BRSP",
+              "ANGO",
+              "THRY",
+              "ARQT",
+              "ORGO",
+              "FCF",
+              "ELF",
+              "GEO",
+              "BFS",
+              "RTX",
+              "FRMEP",
+              "BKSY",
+              "SHEN"
+            ],
+            "2022-01-03": [
+              "COHU",
+              "PRTS",
+              "SIGIP",
+              "PRCT",
+              "GBX",
+              "PLMR",
+              "BILL",
+              "NHC",
+              "SRCE",
+              "PLNT",
+              "ACET",
+              "MGRD",
+              "SWAG",
+              "BUSE",
+              "STRA"
+            ],
+            "2022-04-01": [
+              "MSEX",
+              "CSW",
+              "OIS",
+              "PRAA",
+              "NIC",
+              "ADPT",
+              "SAFT",
+              "HNST",
+              "MNTK",
+              "INVA",
+              "DK",
+              "WMK",
+              "TW",
+              "SD",
+              "GTY"
+            ],
+            "2022-07-01": [
+              "GVA",
+              "DX",
+              "TNC",
+              "GRPN",
+              "BLNK",
+              "AMSF",
+              "WSBC",
+              "EBS",
+              "FC",
+              "CTOS",
+              "EDIT",
+              "OPLN",
+              "RELY",
+              "TW",
+              "SMP"
+            ],
+            "2022-10-03": [
+              "WKC",
+              "CNK",
+              "RVMD",
+              "NXRT",
+              "PRGS",
+              "LGND",
+              "TDW",
+              "UE",
+              "CRSR",
+              "ITRI",
+              "AEHR",
+              "PL",
+              "NTST",
+              "DRS",
+              "ECPG"
+            ],
+            "2023-01-03": [
+              "COUR",
+              "TDS",
+              "ANDE",
+              "CENX",
+              "CLNE",
+              "RYZ",
+              "HTH",
+              "ENVA",
+              "AIZN",
+              "SMTC",
+              "ZUMZ",
+              "NMIH",
+              "SNEX",
+              "PLNT",
+              "NWBI"
+            ],
+            "2023-04-03": [
+              "SDGR",
+              "TRMK",
+              "LMND",
+              "SHOE",
+              "CXW",
+              "MYGN",
+              "SMTC",
+              "OFLX",
+              "HURN",
+              "PAHC",
+              "CXM",
+              "MCY",
+              "RVMD",
+              "BANR",
+              "GBX"
+            ],
+            "2023-07-03": [
+              "FBK",
+              "DIN",
+              "RCKT",
+              "NMFC",
+              "HWCPZ",
+              "KN",
+              "IRON",
+              "CODI",
+              "TFIN",
+              "CNNE",
+              "PLAB",
+              "HPK",
+              "ADEA",
+              "TVTX",
+              "CVSA"
+            ],
+            "2023-10-02": [
+              "IDYA",
+              "IRWD",
+              "FCF",
+              "BUSE",
+              "ATEC",
+              "ROAD",
+              "HWKN",
+              "NRC",
+              "CIM",
+              "FOR",
+              "RXST",
+              "NTGR",
+              "UNFI",
+              "GOLD",
+              "ENTA"
+            ],
+            "2024-01-02": [
+              "WT",
+              "PAY",
+              "RLAY",
+              "SYBT",
+              "MATW",
+              "HWKN",
+              "PTGX",
+              "PHR",
+              "AVPT",
+              "GSBD",
+              "HRMY",
+              "MNRO",
+              "BDN",
+              "EPC",
+              "VRDN"
+            ],
+            "2024-04-01": [
+              "XMTR",
+              "NX",
+              "MATV",
+              "BJRI",
+              "WT",
+              "LGND",
+              "YOU",
+              "AI",
+              "SYBT",
+              "AGNT",
+              "VRDN",
+              "GRPN",
+              "DX",
+              "CENX",
+              "CRBP"
+            ],
+            "2024-07-01": [
+              "TTMI",
+              "OCSL",
+              "VSAT",
+              "NRDS",
+              "CNXN",
+              "WNC",
+              "MGNI",
+              "FRME",
+              "IMNM",
+              "VSEC",
+              "SCCG",
+              "SYBT",
+              "TFIN",
+              "FCF",
+              "PAHC"
+            ],
+            "2024-10-01": [
+              "FSUN",
+              "TTMI",
+              "LGND",
+              "RZC",
+              "RNST",
+              "BBW",
+              "RWT",
+              "KMPB",
+              "RXRX",
+              "BBT",
+              "NMFC",
+              "PCT",
+              "HROW",
+              "OWL",
+              "BCSF"
+            ],
+            "2025-01-02": [
+              "SHOE",
+              "DK",
+              "XMTR",
+              "CXM",
+              "ASTH",
+              "PAHC",
+              "ECG",
+              "SEZL",
+              "REAL",
+              "CAL",
+              "TPC",
+              "TVTX",
+              "KALU",
+              "BE",
+              "LZB"
+            ],
+            "2025-04-01": [
+              "EXTR",
+              "PMT",
+              "CNMD",
+              "VRTS",
+              "NATL",
+              "AAT",
+              "TNC",
+              "OXSQG",
+              "IMNM",
+              "CNXN",
+              "BCRX",
+              "SAFT",
+              "REAL",
+              "NAGE",
+              "DIN"
+            ],
+            "2025-07-01": [
+              "BYRN",
+              "PHR",
+              "CSR",
+              "UFPT",
+              "NRIX",
+              "JANX",
+              "DXPE",
+              "PD",
+              "PLAY",
+              "MGRE",
+              "LYFT",
+              "YEXT",
+              "AIZN",
+              "BJRI",
+              "VAC"
+            ],
+            "2025-10-01": [
+              "CRMD",
+              "OCFC",
+              "QS",
+              "AEVA",
+              "BYRN",
+              "METC",
+              "UPB",
+              "WTTR",
+              "LQDT",
+              "DAKT",
+              "VRTS",
+              "BBNX",
+              "PMI",
+              "HNRG",
+              "MSDL"
+            ],
+            "2026-01-02": [
+              "TDOC",
+              "TSN",
+              "VIR",
+              "SNDX",
+              "ROG",
+              "BANR",
+              "FOR",
+              "VELO",
+              "ARVN",
+              "LTBR",
+              "CRVS",
+              "BMNR",
+              "DSGR",
+              "MBIN",
+              "NKTR"
+            ],
+            "2026-04-01": [
+              "SPG",
+              "YELP",
+              "GTM",
+              "WOLF",
+              "VRTS",
+              "STRA",
+              "ZBIO",
+              "KDK",
+              "CNXC",
+              "DLX",
+              "VTRS",
+              "PAR",
+              "BRZE",
+              "LTC",
+              "FUN"
+            ],
+            "2026-07-01": [
+              "NXH",
+              "ATRC",
+              "TMP",
+              "BKSY",
+              "FRVO",
+              "PUMP",
+              "DEA",
+              "TIC",
+              "EIG",
+              "NEOG",
+              "BIOA",
+              "AVLN",
+              "LIND",
+              "SONO",
+              "JACK"
+            ],
+            "2026-10-01": [
+              "UPWK",
+              "BKSY",
+              "HOPE",
+              "METC",
+              "SOUN",
+              "UVSP",
+              "BH",
+              "XNCR",
+              "USPH",
+              "WTFCN",
+              "CENTA",
+              "LYFT",
+              "FLS",
+              "VREX",
+              "BBT"
+            ]
+          }
+        },
+        "OOS": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_A": {
+          "skipped": "oos window too thin or prices missing"
+        },
+        "OOS_B": {
+          "skipped": "oos window too thin or prices missing"
+        }
+      }
+    },
+    "benchmarks": {
+      "IS": {
+        "spy": {
+          "start": "2016-01-04",
+          "end": "2026-11-30",
+          "cagr": 0.14424455967990557,
+          "spy_cagr": 0.14424455967990557,
+          "max_dd": -0.3371725882604557,
+          "spy_dd": -0.3371725882604557,
+          "worst_year": -0.18175368909662692,
+          "years": [
+            {
+              "year": 2016,
+              "ret": 0.17866063530824916
+            },
+            {
+              "year": 2017,
+              "ret": 0.21705424446962662
+            },
+            {
+              "year": 2018,
+              "ret": -0.04569000679765234
+            },
+            {
+              "year": 2019,
+              "ret": 0.3122384168597674
+            },
+            {
+              "year": 2020,
+              "ret": 0.18331639678551426
+            },
+            {
+              "year": 2021,
+              "ret": 0.2872874221635162
+            },
+            {
+              "year": 2022,
+              "ret": -0.18175368909662692
+            },
+            {
+              "year": 2023,
+              "ret": 0.26175792523599695
+            },
+            {
+              "year": 2024,
+              "ret": 0.24886471226613383
+            },
+            {
+              "year": 2025,
+              "ret": 0.17719063776702626
+            },
+            {
+              "year": 2026,
+              "ret": 0.08318365489841817
+            }
+          ],
+          "excess_t": null,
+          "n_months": 130,
+          "avg_names": 1.0,
+          "trades": {
+            "n": 1,
+            "hit_100": 1.0,
+            "top5_names": 1.0,
+            "top5": [
+              {
+                "ticker": "SPY",
+                "pnl": 16732.5116272161
+              }
+            ],
+            "net": 16732.5116272161,
+            "win_rate": 1.0
+          }
+        },
+        "spy_aftertax": 18384.270700842702,
+        "iwm_cagr": 0.10026183767423325,
+        "iwm_dd": -0.4113327406938764,
+        "iwm_aftertax": 12337.705201675348,
+        "iwm_worst": -0.20484798875379973,
+        "spy_cagr": 0.14424455967990557,
+        "spy_dd": -0.3371725882604557,
+        "spy_worst": -0.18175368909662692
+      },
+      "OOS": {
+        "spy": {
+          "start": "2010-01-04",
+          "end": "2015-12-31",
+          "cagr": 0.12730261468440807,
+          "spy_cagr": 0.12730261468440807,
+          "max_dd": -0.1860550870837283,
+          "spy_dd": -0.1860550870837283,
+          "worst_year": 0.01234312401759663,
+          "years": [
+            {
+              "year": 2010,
+              "ret": 0.19395320132522786
+            },
+            {
+              "year": 2011,
+              "ret": 0.0189494243476922
+            },
+            {
+              "year": 2012,
+              "ret": 0.15990340028668948
+            },
+            {
+              "year": 2013,
+              "ret": 0.32307831101191753
+            },
+            {
+              "year": 2014,
+              "ret": 0.13463731651555277
+            },
+            {
+              "year": 2015,
+              "ret": 0.01234312401759663
+            }
+          ],
+          "excess_t": null,
+          "n_months": 71,
+          "avg_names": 1.0,
+          "trades": {
+            "n": 1,
+            "hit_100": 1.0,
+            "top5_names": 1.0,
+            "top5": [
+              {
+                "ticker": "SPY",
+                "pnl": 5246.414818287658
+              }
+            ],
+            "net": 5246.414818287658,
+            "win_rate": 1.0
+          }
+        },
+        "spy_aftertax": 9196.312141444663,
+        "iwm_cagr": 0.11734711340503101,
+        "iwm_dd": -0.28914790603672624,
+        "iwm_aftertax": 8772.335418526443,
+        "iwm_worst": -0.04478905525608157,
+        "spy_cagr": 0.12730261468440807,
+        "spy_dd": -0.1860550870837283,
+        "spy_worst": 0.01234312401759663
+      },
+      "OOS_A": {
+        "spy": {
+          "start": "2010-01-04",
+          "end": "2012-12-31",
+          "cagr": 0.10516165939549116,
+          "spy_cagr": 0.10516165939549116,
+          "max_dd": -0.1860550870837283,
+          "spy_dd": -0.1860550870837283,
+          "worst_year": 0.0189494243476922,
+          "years": [
+            {
+              "year": 2010,
+              "ret": 0.19395320132522786
+            },
+            {
+              "year": 2011,
+              "ret": 0.0189494243476922
+            },
+            {
+              "year": 2012,
+              "ret": 0.15990340028668948
+            }
+          ],
+          "excess_t": null,
+          "n_months": 35,
+          "avg_names": 1.0,
+          "trades": {
+            "n": 1,
+            "hit_100": 0.0,
+            "top5_names": 1.0,
+            "top5": [
+              {
+                "ticker": "SPY",
+                "pnl": 1742.1992606221802
+              }
+            ],
+            "net": 1742.1992606221802,
+            "win_rate": 1.0
+          }
+        },
+        "spy_aftertax": 6393.220032556895,
+        "iwm_cagr": 0.11817420885154029,
+        "iwm_dd": -0.28914790603672624,
+        "iwm_aftertax": 6585.305444468213,
+        "iwm_worst": -0.044267418823030535,
+        "spy_cagr": 0.10516165939549116,
+        "spy_dd": -0.1860550870837283,
+        "spy_worst": 0.0189494243476922
+      },
+      "OOS_B": {
+        "spy": {
+          "start": "2013-01-02",
+          "end": "2015-12-31",
+          "cagr": 0.1428842222908151,
+          "spy_cagr": 0.1428842222908151,
+          "max_dd": -0.11910253857679287,
+          "spy_dd": -0.11910253857679287,
+          "worst_year": 0.012343124017596407,
+          "years": [
+            {
+              "year": 2013,
+              "ret": 0.2586484223642478
+            },
+            {
+              "year": 2014,
+              "ret": 0.134637316515553
+            },
+            {
+              "year": 2015,
+              "ret": 0.012343124017596407
+            }
+          ],
+          "excess_t": null,
+          "n_months": 35,
+          "avg_names": 1.0,
+          "trades": {
+            "n": 1,
+            "hit_100": 0.0,
+            "top5_names": 1.0,
+            "top5": [
+              {
+                "ticker": "SPY",
+                "pnl": 2456.585672203787
+              }
+            ],
+            "net": 2456.585672203787,
+            "win_rate": 1.0
+          }
+        },
+        "spy_aftertax": 6964.672010909253,
+        "iwm_cagr": 0.10791122316542823,
+        "iwm_dd": -0.1605607418456989,
+        "iwm_aftertax": 6434.960139490563,
+        "iwm_worst": -0.04478905525608201,
+        "spy_cagr": 0.1428842222908151,
+        "spy_dd": -0.11910253857679287,
+        "spy_worst": 0.012343124017596407
+      }
+    }
+  },
+  "share_scale": 1.0
+}
