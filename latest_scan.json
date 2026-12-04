@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T15:44:51",
+  "generated_at": "2026-12-04T16:29:48",
   "go_count": 0,
   "watch_count": 1,
   "market": {
-    "vix": 21.44,
-    "vix_chg": 2.98,
-    "futures_pct": -1.29,
-    "futures_price": 7319.5,
-    "spy_price": 731.58,
+    "vix": 20.67,
+    "vix_chg": 2.21,
+    "futures_pct": -1.12,
+    "futures_price": 7332.8,
+    "spy_price": 731.53,
     "spy_premkt": -1.03,
     "spy_rsi": 41.4
   },
@@ -17,29 +17,29 @@
       "pct": -1.46
     },
     "DXY": {
-      "price": 104.89,
-      "pct": -0.14
+      "price": 104.82,
+      "pct": -0.21
     },
     "Oil (WTI)": {
-      "price": 82.05,
-      "pct": -2.74
+      "price": 82.4,
+      "pct": -2.32
     },
     "Gold": {
-      "price": 3751.8,
-      "pct": -0.51
+      "price": 3782.1,
+      "pct": 0.3
     },
     "Bitcoin": {
-      "price": 51022.29,
-      "pct": -3.3
+      "price": 51027.86,
+      "pct": -3.28
     }
   },
   "sectors": {
-    "Tech": -3.47,
-    "Financials": 0.53,
-    "Energy": -0.49,
-    "Healthcare": 1.71,
-    "Comms": 0.35,
-    "Industrials": -0.1
+    "Tech": -3.15,
+    "Financials": 0.13,
+    "Energy": -0.36,
+    "Healthcare": 1.85,
+    "Comms": 0.18,
+    "Industrials": -0.52
   },
   "catalysts": [
     "Non-Farm Payrolls (Jobs Report)",
@@ -53,24 +53,24 @@
       "conviction": 6.1,
       "tier": "WATCH",
       "go_nogo": "WATCH",
-      "price": 267.82,
+      "price": 268.33,
       "premkt": -0.23,
-      "intraday": -1.17,
+      "intraday": -0.98,
       "exp_date": "2026-12-04",
       "signals": [
         {
           "label": "S&P Futures",
-          "value": "-1.29%",
+          "value": "-1.12%",
           "vote": -1
         },
         {
           "label": "Intraday Move",
-          "value": "-1.17%",
+          "value": "-0.98%",
           "vote": -1
         },
         {
           "label": "VIX Direction",
-          "value": "+2.98",
+          "value": "+2.21",
           "vote": -1
         },
         {
@@ -80,7 +80,7 @@
         },
         {
           "label": "DXY",
-          "value": "-0.14%",
+          "value": "-0.21%",
           "vote": 0
         },
         {
@@ -95,7 +95,7 @@
         },
         {
           "label": "RSI (14)",
-          "value": "64.8",
+          "value": "65.0",
           "vote": -1
         },
         {
@@ -105,12 +105,12 @@
         },
         {
           "label": "VIX IVR",
-          "value": "36th pctile",
+          "value": "32th pctile",
           "vote": 0
         },
         {
           "label": "Put/Call Ratio",
-          "value": "1.47",
+          "value": "1.27",
           "vote": -1
         },
         {
@@ -122,31 +122,22 @@
       "chain": [
         {
           "strike": 265.0,
-          "lastPrice": 1.33,
-          "bid": 1.2,
-          "ask": 1.35,
-          "volume": 1354,
+          "lastPrice": 1.16,
+          "bid": 1.24,
+          "ask": 1.37,
+          "volume": 1674,
           "openInterest": 1127,
-          "iv": 45.1
-        },
-        {
-          "strike": 260.0,
-          "lastPrice": 0.45,
-          "bid": 0.29,
-          "ask": 0.39,
-          "volume": 962,
-          "openInterest": 1274,
-          "iv": 48.0
+          "iv": 48.8
         }
       ],
       "recommended": {
         "strike": 265.0,
         "direction": "PUT",
-        "limit": 1.27,
-        "cost_per_contract": 127.0,
-        "stop": 0.64,
-        "target_50": 1.91,
-        "target_100": 2.54
+        "limit": 1.31,
+        "cost_per_contract": 131.0,
+        "stop": 0.66,
+        "target_50": 1.97,
+        "target_100": 2.62
       }
     }
   ],
@@ -170,7 +161,7 @@
     {
       "ticker": "META",
       "direction": "NO TRADE",
-      "conviction": 2.6,
+      "conviction": 3.2,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
       "has_0dte": true
@@ -185,10 +176,10 @@
     },
     {
       "ticker": "MU",
-      "direction": "PUT",
-      "conviction": 4.3,
+      "direction": "NO TRADE",
+      "conviction": 3.3,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f GATE FAIL",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
       "has_0dte": true
     },
     {
@@ -226,7 +217,7 @@
     {
       "ticker": "PLTR",
       "direction": "PUT",
-      "conviction": 4.3,
+      "conviction": 4.7,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
@@ -266,7 +257,7 @@
     {
       "ticker": "UVXY",
       "direction": "NO TRADE",
-      "conviction": 3.2,
+      "conviction": 2.6,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
       "has_0dte": true
