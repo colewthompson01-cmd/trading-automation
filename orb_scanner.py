@@ -25,8 +25,9 @@ import pandas as pd
 import numpy as np
 
 # ── Config ────────────────────────────────────────────────────
-GMAIL_USER  = "cwthompsonusa@gmail.com"
-GMAIL_TO    = "cwthompsonusa@gmail.com"
+EMAIL_TO           = "cole.w.thompson.01@gmail.com"
+EMAIL_FROM         = "cole.w.thompson.01@gmail.com"
+GMAIL_APP_PASSWORD = os.environ.get("GMAIL_APP_PASSWORD", "")
 
 MIN_GAP_PCT       = 3.0    # backtest shows 2-3% gaps are noise — 3%+ only
 MAX_GAP_PCT       = 12.0   # skip if gapped too far (chasing risk)
@@ -367,23 +368,35 @@ def build_html(candidates):
 # ── Send Email ───────────────────────────────────────────────
 
 def send_email(html, n):
-    password = os.environ.get('GMAIL_APP_PASSWORD')
-    if not password:
-        print('[email] GMAIL_APP_PASSWORD not set — skipping')
+    if not GMAIL_APP_PASSWORD:
+        print('[email] GMAIL_APP_PASSWORD not set — skipping email.')
         return
 
     subject = f"🔔 ORB Watchlist: {n} setup{'s' if n!=1 else ''} today" if n else "🟡 ORB: No setups today"
 
     msg = MIMEMultipart('alternative')
     msg['Subject'] = subject
-    msg['From']    = GMAIL_USER
-    msg['To']      = GMAIL_TO
+    msg['From']    = EMAIL_FROM
+    msg['To']      = EMAIL_TO
     msg.attach(MIMEText(html, 'html'))
 
-    with smtplib.SMTP_SSL('smtp.gmail.com', 465) as s:
-        s.login(GMAIL_USER, password)
-        s.send_message(msg)
-    print(f'[email] Sent: {subject}')
+    stage = 'connect'
+    try:
+        with smtplib.SMTP_SSL('smtp.gmail.com', 465) as s:
+            stage = 'login'
+            s.login(EMAIL_FROM, GMAIL_APP_PASSWORD)
+            stage = 'send'
+            s.sendmail(EMAIL_FROM, EMAIL_TO, msg.as_string())
+    except OSError as exc:
+        sys.stdout.flush()
+        print(
+            f'[email] Gmail SMTP {stage} failed for {EMAIL_FROM} -> {EMAIL_TO}: '
+            f'{type(exc).__name__}: {exc}',
+            file=sys.stderr,
+            flush=True,
+        )
+        raise
+    print(f'[email] Sent to {EMAIL_TO}: {subject}')
 
 # ── Main ─────────────────────────────────────────────────────
 
