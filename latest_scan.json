@@ -1,172 +1,275 @@
 {
-  "generated_at": "2026-12-03T17:30:15",
+  "generated_at": "2026-12-04T15:44:51",
   "go_count": 0,
-  "watch_count": 0,
+  "watch_count": 1,
   "market": {
-    "vix": 18.38,
-    "vix_chg": 0.0,
-    "futures_pct": 0.03,
-    "futures_price": 7417.2,
-    "spy_price": 739.6,
-    "spy_premkt": 0.1,
-    "spy_rsi": 43.2
+    "vix": 21.44,
+    "vix_chg": 2.98,
+    "futures_pct": -1.29,
+    "futures_price": 7319.5,
+    "spy_price": 731.58,
+    "spy_premkt": -1.03,
+    "spy_rsi": 41.4
   },
   "cross": {
     "10Y Yield": {
-      "price": 5.09,
-      "pct": 0.33
+      "price": 5.0,
+      "pct": -1.46
     },
     "DXY": {
-      "price": 105.03,
-      "pct": 0.18
+      "price": 104.89,
+      "pct": -0.14
     },
     "Oil (WTI)": {
-      "price": 85.41,
-      "pct": -1.82
+      "price": 82.05,
+      "pct": -2.74
     },
     "Gold": {
-      "price": 3769.1,
-      "pct": 2.44
+      "price": 3751.8,
+      "pct": -0.51
     },
     "Bitcoin": {
-      "price": 53377.53,
-      "pct": -9.33
+      "price": 51022.29,
+      "pct": -3.3
     }
   },
   "sectors": {
-    "Tech": 2.27,
-    "Financials": -1.16,
-    "Energy": -1.0,
-    "Healthcare": -1.3,
-    "Comms": -1.64,
-    "Industrials": 1.16
+    "Tech": -3.47,
+    "Financials": 0.53,
+    "Energy": -0.49,
+    "Healthcare": 1.71,
+    "Comms": 0.35,
+    "Industrials": -0.1
   },
   "catalysts": [
-    "Jobs / unemployment data",
-    "Retail sales data"
+    "Non-Farm Payrolls (Jobs Report)",
+    "Jobs / unemployment data"
   ],
   "go_signals": [],
-  "watch_signals": [],
+  "watch_signals": [
+    {
+      "ticker": "CRWD",
+      "direction": "PUT",
+      "conviction": 6.1,
+      "tier": "WATCH",
+      "go_nogo": "WATCH",
+      "price": 267.82,
+      "premkt": -0.23,
+      "intraday": -1.17,
+      "exp_date": "2026-12-04",
+      "signals": [
+        {
+          "label": "S&P Futures",
+          "value": "-1.29%",
+          "vote": -1
+        },
+        {
+          "label": "Intraday Move",
+          "value": "-1.17%",
+          "vote": -1
+        },
+        {
+          "label": "VIX Direction",
+          "value": "+2.98",
+          "vote": -1
+        },
+        {
+          "label": "10Y Yield",
+          "value": "-1.46%",
+          "vote": 1
+        },
+        {
+          "label": "DXY",
+          "value": "-0.14%",
+          "vote": 0
+        },
+        {
+          "label": "News Sentiment",
+          "value": "BEARISH",
+          "vote": -1
+        },
+        {
+          "label": "Sector Pulse",
+          "value": "3 up / 3 dn",
+          "vote": 0
+        },
+        {
+          "label": "RSI (14)",
+          "value": "64.8",
+          "vote": -1
+        },
+        {
+          "label": "BB %B",
+          "value": "1.07",
+          "vote": -1
+        },
+        {
+          "label": "VIX IVR",
+          "value": "36th pctile",
+          "vote": 0
+        },
+        {
+          "label": "Put/Call Ratio",
+          "value": "1.47",
+          "vote": -1
+        },
+        {
+          "label": "Gap ATR",
+          "value": "-0.04x ATR (small)",
+          "vote": 0
+        }
+      ],
+      "chain": [
+        {
+          "strike": 265.0,
+          "lastPrice": 1.33,
+          "bid": 1.2,
+          "ask": 1.35,
+          "volume": 1354,
+          "openInterest": 1127,
+          "iv": 45.1
+        },
+        {
+          "strike": 260.0,
+          "lastPrice": 0.45,
+          "bid": 0.29,
+          "ask": 0.39,
+          "volume": 962,
+          "openInterest": 1274,
+          "iv": 48.0
+        }
+      ],
+      "recommended": {
+        "strike": 265.0,
+        "direction": "PUT",
+        "limit": 1.27,
+        "cost_per_contract": 127.0,
+        "stop": 0.64,
+        "target_50": 1.91,
+        "target_100": 2.54
+      }
+    }
+  ],
   "all_results": [
     {
       "ticker": "NVDA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 5.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "TSLA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "NO TRADE",
+      "conviction": 3.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "META",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "NO TRADE",
+      "conviction": 2.6,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
+      "has_0dte": true
     },
     {
       "ticker": "AMZN",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 4.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "MU",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 4.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f GATE FAIL",
+      "has_0dte": true
     },
     {
       "ticker": "NFLX",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 5.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "MSTR",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 4.8,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "HOOD",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 4.9,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "QQQ",
-      "direction": "NO TRADE",
-      "conviction": 2.7,
+      "direction": "PUT",
+      "conviction": 4.3,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
     },
     {
       "ticker": "PLTR",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 4.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "CRWD",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 6.1,
+      "tier": "WATCH",
+      "go_nogo": "WATCH",
+      "has_0dte": true
     },
     {
       "ticker": "ARM",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 4.9,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "COIN",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 5.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "SMCI",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 4.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
     },
     {
       "ticker": "UVXY",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "NO TRADE",
+      "conviction": 3.2,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f YIELD VETO",
+      "has_0dte": true
     }
   ]
 }
