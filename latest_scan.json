@@ -1,88 +1,315 @@
 {
-  "generated_at": "2026-11-19T20:00:48",
+  "generated_at": "2026-12-07T15:47:59",
   "go_count": 0,
-  "watch_count": 0,
+  "watch_count": 2,
   "market": {
-    "vix": 28.44,
-    "vix_chg": 3.88,
-    "futures_pct": -2.2,
-    "futures_price": 7179.2,
-    "spy_price": 714.99,
-    "spy_premkt": -2.08,
-    "spy_rsi": null
+    "vix": 22.56,
+    "vix_chg": 0.89,
+    "futures_pct": 0,
+    "futures_price": 7254.0,
+    "spy_price": 722.1,
+    "spy_premkt": -0.82,
+    "spy_rsi": 43.0
   },
   "cross": {
     "10Y Yield": {
-      "price": 5.05,
-      "pct": -0.28
+      "price": 5.02,
+      "pct": -0.04
     },
-    "DXY": {
-      "price": 103.93,
-      "pct": 0.06
-    },
-    "Oil (WTI)": {
-      "price": 82.99,
-      "pct": -0.32
-    },
-    "Gold": {
-      "price": 3571.0,
-      "pct": -4.57
+    "Bitcoin": {
+      "price": 47535.46,
+      "pct": 2.43
     }
   },
   "sectors": {
-    "Tech": null,
-    "Financials": null,
-    "Energy": null,
-    "Healthcare": null,
-    "Comms": null,
-    "Industrials": null
+    "Tech": -2.4,
+    "Financials": 0.12,
+    "Energy": 0.46,
+    "Healthcare": -0.09,
+    "Comms": 1.99,
+    "Industrials": -1.79
   },
   "catalysts": [
-    "Fed rate decision / FOMC",
     "Jobs / unemployment data"
   ],
   "go_signals": [],
-  "watch_signals": [],
-  "all_results": [
+  "watch_signals": [
     {
-      "ticker": "NVDA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
-    },
-    {
-      "ticker": "TSLA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
-    },
-    {
-      "ticker": "META",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
-    },
-    {
-      "ticker": "AMZN",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "ticker": "QQQ",
+      "direction": "PUT",
+      "conviction": 6.5,
+      "tier": "WATCH",
+      "go_nogo": "WATCH",
+      "price": 644.54,
+      "premkt": -1.16,
+      "intraday": -0.35,
+      "exp_date": "2026-12-07",
+      "signals": [
+        {
+          "label": "S&P Futures",
+          "value": "+0.00%",
+          "vote": 0
+        },
+        {
+          "label": "Intraday Move",
+          "value": "-0.35%",
+          "vote": -1
+        },
+        {
+          "label": "VIX Direction",
+          "value": "+0.89",
+          "vote": -1
+        },
+        {
+          "label": "10Y Yield",
+          "value": "-0.04%",
+          "vote": 0
+        },
+        {
+          "label": "News Sentiment",
+          "value": "BULLISH",
+          "vote": 1
+        },
+        {
+          "label": "Sector Pulse",
+          "value": "3 up / 3 dn",
+          "vote": 0
+        },
+        {
+          "label": "RSI (14)",
+          "value": "45.5",
+          "vote": 0
+        },
+        {
+          "label": "BB %B",
+          "value": "0.32",
+          "vote": 0
+        },
+        {
+          "label": "VIX IVR",
+          "value": "40th pctile",
+          "vote": 0
+        },
+        {
+          "label": "Put/Call Ratio",
+          "value": "1.51",
+          "vote": -1
+        },
+        {
+          "label": "Gap ATR",
+          "value": "-0.36x ATR",
+          "vote": -1
+        },
+        {
+          "label": "Trend Regime",
+          "value": "Bearish",
+          "vote": -1
+        }
+      ],
+      "chain": [
+        {
+          "strike": 645.0,
+          "lastPrice": 1.86,
+          "bid": 1.85,
+          "ask": 1.88,
+          "volume": 78037,
+          "openInterest": 5476,
+          "iv": 12.5
+        },
+        {
+          "strike": 644.0,
+          "lastPrice": 1.44,
+          "bid": 1.43,
+          "ask": 1.44,
+          "volume": 58837,
+          "openInterest": 1916,
+          "iv": 12.9
+        },
+        {
+          "strike": 643.0,
+          "lastPrice": 1.21,
+          "bid": 1.21,
+          "ask": 1.22,
+          "volume": 57100,
+          "openInterest": 2402,
+          "iv": 14.3
+        },
+        {
+          "strike": 642.0,
+          "lastPrice": 0.86,
+          "bid": 0.91,
+          "ask": 0.92,
+          "volume": 39935,
+          "openInterest": 5690,
+          "iv": 14.6
+        }
+      ],
+      "recommended": {
+        "strike": 645.0,
+        "direction": "PUT",
+        "limit": 1.86,
+        "cost_per_contract": 186.0,
+        "stop": 0.93,
+        "target_50": 2.79,
+        "target_100": 3.72
+      }
     },
     {
       "ticker": "MU",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 6.0,
+      "tier": "WATCH",
+      "go_nogo": "WATCH",
+      "price": 672.02,
+      "premkt": -6.18,
+      "intraday": -1.48,
+      "exp_date": "2026-12-07",
+      "signals": [
+        {
+          "label": "S&P Futures",
+          "value": "+0.00%",
+          "vote": 0
+        },
+        {
+          "label": "Intraday Move",
+          "value": "-1.48%",
+          "vote": -1
+        },
+        {
+          "label": "VIX Direction",
+          "value": "+0.89",
+          "vote": -1
+        },
+        {
+          "label": "10Y Yield",
+          "value": "-0.04%",
+          "vote": 0
+        },
+        {
+          "label": "News Sentiment",
+          "value": "BULLISH",
+          "vote": 1
+        },
+        {
+          "label": "Sector Pulse",
+          "value": "3 up / 3 dn",
+          "vote": 0
+        },
+        {
+          "label": "RSI (14)",
+          "value": "46.2",
+          "vote": 0
+        },
+        {
+          "label": "BB %B",
+          "value": "0.35",
+          "vote": 0
+        },
+        {
+          "label": "VIX IVR",
+          "value": "40th pctile",
+          "vote": 0
+        },
+        {
+          "label": "Put/Call Ratio",
+          "value": "1.51",
+          "vote": -1
+        },
+        {
+          "label": "Gap ATR",
+          "value": "-0.67x ATR",
+          "vote": -1
+        }
+      ],
+      "chain": [
+        {
+          "strike": 672.5,
+          "lastPrice": 7.02,
+          "bid": 6.75,
+          "ask": 7.15,
+          "volume": 1405,
+          "openInterest": 75,
+          "iv": 48.6
+        },
+        {
+          "strike": 670.0,
+          "lastPrice": 5.84,
+          "bid": 5.55,
+          "ask": 5.9,
+          "volume": 3883,
+          "openInterest": 520,
+          "iv": 48.4
+        },
+        {
+          "strike": 667.5,
+          "lastPrice": 5.2,
+          "bid": 4.85,
+          "ask": 5.2,
+          "volume": 1699,
+          "openInterest": 144,
+          "iv": 51.2
+        },
+        {
+          "strike": 665.0,
+          "lastPrice": 4.01,
+          "bid": 3.8,
+          "ask": 3.95,
+          "volume": 3871,
+          "openInterest": 718,
+          "iv": 49.0
+        }
+      ],
+      "recommended": {
+        "strike": 672.5,
+        "direction": "PUT",
+        "limit": 6.95,
+        "cost_per_contract": 695.0,
+        "stop": 3.48,
+        "target_50": 10.43,
+        "target_100": 13.9
+      }
+    }
+  ],
+  "all_results": [
+    {
+      "ticker": "NVDA",
+      "direction": "PUT",
+      "conviction": 4.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f GATE FAIL",
+      "has_0dte": true
+    },
+    {
+      "ticker": "TSLA",
+      "direction": "PUT",
+      "conviction": 4.2,
+      "tier": "NO",
+      "go_nogo": "NO TRADE",
+      "has_0dte": true
+    },
+    {
+      "ticker": "META",
+      "direction": "NO TRADE",
+      "conviction": 3.2,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
+    },
+    {
+      "ticker": "AMZN",
+      "direction": "NO TRADE",
+      "conviction": 3.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
+      "has_0dte": true
+    },
+    {
+      "ticker": "MU",
+      "direction": "PUT",
+      "conviction": 6.0,
+      "tier": "WATCH",
+      "go_nogo": "WATCH",
+      "has_0dte": true
     },
     {
       "ticker": "NFLX",
@@ -110,11 +337,11 @@
     },
     {
       "ticker": "QQQ",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 6.5,
+      "tier": "WATCH",
+      "go_nogo": "WATCH",
+      "has_0dte": true
     },
     {
       "ticker": "PLTR",
