@@ -1,49 +1,47 @@
 {
-  "generated_at": "2026-12-08T15:42:46",
+  "generated_at": "2026-12-08T16:34:04",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 22.47,
-    "vix_chg": -0.79,
-    "futures_pct": 0.19,
-    "futures_price": 7245.0,
-    "spy_price": 720.07,
-    "spy_premkt": -0.15,
+    "vix": 23.02,
+    "vix_chg": -0.24,
+    "futures_pct": -0.11,
+    "futures_price": 7223.5,
+    "spy_price": 720.15,
+    "spy_premkt": -0.14,
     "spy_rsi": 45.0
   },
   "cross": {
     "10Y Yield": {
-      "price": 5.0,
-      "pct": -0.16
+      "price": 4.97,
+      "pct": -0.58
     },
     "DXY": {
-      "price": 104.88,
-      "pct": 0.23
+      "price": 104.65,
+      "pct": 0.01
     },
     "Oil (WTI)": {
-      "price": 81.93,
-      "pct": 0.42
+      "price": 81.41,
+      "pct": -0.22
     },
     "Gold": {
-      "price": 3796.8,
-      "pct": 0.32
+      "price": 3806.6,
+      "pct": 0.58
     },
     "Bitcoin": {
-      "price": 46544.42,
-      "pct": -1.81
+      "price": 46333.4,
+      "pct": -2.26
     }
   },
   "sectors": {
-    "Tech": 0.48,
-    "Financials": -0.68,
-    "Energy": -0.12,
-    "Healthcare": -0.14,
-    "Comms": 0.76,
-    "Industrials": -0.92
+    "Tech": 0.51,
+    "Financials": -0.6,
+    "Energy": -0.25,
+    "Healthcare": 0.03,
+    "Comms": 0.96,
+    "Industrials": -1.04
   },
-  "catalysts": [
-    "Jobs / unemployment data"
-  ],
+  "catalysts": [],
   "go_signals": [],
   "watch_signals": [],
   "all_results": [
@@ -114,7 +112,7 @@
     {
       "ticker": "QQQ",
       "direction": "NO TRADE",
-      "conviction": 1.6,
+      "conviction": 1.4,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
