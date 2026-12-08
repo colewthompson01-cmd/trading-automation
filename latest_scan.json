@@ -1,307 +1,91 @@
 {
-  "generated_at": "2026-12-07T16:32:32",
-  "go_count": 1,
-  "watch_count": 1,
+  "generated_at": "2026-12-08T15:42:46",
+  "go_count": 0,
+  "watch_count": 0,
   "market": {
-    "vix": 23.47,
-    "vix_chg": 1.8,
-    "futures_pct": 0,
-    "futures_price": 7235.2,
-    "spy_price": 720.86,
-    "spy_premkt": -0.99,
-    "spy_rsi": 42.6
+    "vix": 22.47,
+    "vix_chg": -0.79,
+    "futures_pct": 0.19,
+    "futures_price": 7245.0,
+    "spy_price": 720.07,
+    "spy_premkt": -0.15,
+    "spy_rsi": 45.0
   },
   "cross": {
     "10Y Yield": {
-      "price": 5.01,
+      "price": 5.0,
       "pct": -0.16
     },
+    "DXY": {
+      "price": 104.88,
+      "pct": 0.23
+    },
+    "Oil (WTI)": {
+      "price": 81.93,
+      "pct": 0.42
+    },
+    "Gold": {
+      "price": 3796.8,
+      "pct": 0.32
+    },
     "Bitcoin": {
-      "price": 47601.72,
-      "pct": 2.57
+      "price": 46544.42,
+      "pct": -1.81
     }
   },
   "sectors": {
-    "Tech": -2.61,
-    "Financials": -0.07,
-    "Energy": -0.17,
-    "Healthcare": -0.33,
-    "Comms": 1.95,
-    "Industrials": -2.02
+    "Tech": 0.48,
+    "Financials": -0.68,
+    "Energy": -0.12,
+    "Healthcare": -0.14,
+    "Comms": 0.76,
+    "Industrials": -0.92
   },
   "catalysts": [
     "Jobs / unemployment data"
   ],
-  "go_signals": [
-    {
-      "ticker": "QQQ",
-      "direction": "PUT",
-      "conviction": 7.4,
-      "tier": "GO",
-      "go_nogo": "GO \u2b50 SUPER FILTER",
-      "price": 643.53,
-      "premkt": -1.16,
-      "intraday": -0.51,
-      "exp_date": "2026-12-07",
-      "signals": [
-        {
-          "label": "S&P Futures",
-          "value": "+0.00%",
-          "vote": 0
-        },
-        {
-          "label": "Intraday Move",
-          "value": "-0.51%",
-          "vote": -1
-        },
-        {
-          "label": "VIX Direction",
-          "value": "+1.80",
-          "vote": -1
-        },
-        {
-          "label": "10Y Yield",
-          "value": "-0.16%",
-          "vote": 0
-        },
-        {
-          "label": "News Sentiment",
-          "value": "BULLISH",
-          "vote": 1
-        },
-        {
-          "label": "Sector Pulse",
-          "value": "1 up / 5 dn",
-          "vote": -1
-        },
-        {
-          "label": "RSI (14)",
-          "value": "45.3",
-          "vote": 0
-        },
-        {
-          "label": "BB %B",
-          "value": "0.3",
-          "vote": 0
-        },
-        {
-          "label": "VIX IVR",
-          "value": "45th pctile",
-          "vote": 0
-        },
-        {
-          "label": "Put/Call Ratio",
-          "value": "1.55",
-          "vote": -1
-        },
-        {
-          "label": "Gap ATR",
-          "value": "-0.36x ATR",
-          "vote": -1
-        },
-        {
-          "label": "Trend Regime",
-          "value": "Bearish",
-          "vote": -1
-        }
-      ],
-      "chain": [
-        {
-          "strike": 644.0,
-          "lastPrice": 1.82,
-          "bid": 1.81,
-          "ask": 1.82,
-          "volume": 108153,
-          "openInterest": 1916,
-          "iv": 11.6
-        },
-        {
-          "strike": 643.0,
-          "lastPrice": 1.43,
-          "bid": 1.44,
-          "ask": 1.45,
-          "volume": 90247,
-          "openInterest": 2402,
-          "iv": 12.6
-        },
-        {
-          "strike": 642.0,
-          "lastPrice": 1.14,
-          "bid": 1.14,
-          "ask": 1.15,
-          "volume": 61829,
-          "openInterest": 5690,
-          "iv": 13.5
-        },
-        {
-          "strike": 641.0,
-          "lastPrice": 0.86,
-          "bid": 0.87,
-          "ask": 0.88,
-          "volume": 55730,
-          "openInterest": 1254,
-          "iv": 14.0
-        }
-      ],
-      "recommended": {
-        "strike": 644.0,
-        "direction": "PUT",
-        "limit": 1.81,
-        "cost_per_contract": 181.0,
-        "stop": 0.91,
-        "target_50": 2.71,
-        "target_100": 3.62
-      }
-    }
-  ],
-  "watch_signals": [
-    {
-      "ticker": "AMZN",
-      "direction": "PUT",
-      "conviction": 5.8,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f GATE FAIL",
-      "price": 255.98,
-      "premkt": 0.6,
-      "intraday": -0.03,
-      "exp_date": "2026-12-07",
-      "signals": [
-        {
-          "label": "S&P Futures",
-          "value": "+0.00%",
-          "vote": 0
-        },
-        {
-          "label": "Intraday Move",
-          "value": "-0.03%",
-          "vote": 0
-        },
-        {
-          "label": "VIX Direction",
-          "value": "+1.80",
-          "vote": -1
-        },
-        {
-          "label": "10Y Yield",
-          "value": "-0.16%",
-          "vote": 0
-        },
-        {
-          "label": "News Sentiment",
-          "value": "BULLISH",
-          "vote": 1
-        },
-        {
-          "label": "Sector Pulse",
-          "value": "1 up / 5 dn",
-          "vote": -1
-        },
-        {
-          "label": "RSI (14)",
-          "value": "48.9",
-          "vote": 0
-        },
-        {
-          "label": "BB %B",
-          "value": "0.39",
-          "vote": 0
-        },
-        {
-          "label": "VIX IVR",
-          "value": "45th pctile",
-          "vote": 0
-        },
-        {
-          "label": "Put/Call Ratio",
-          "value": "1.55",
-          "vote": -1
-        },
-        {
-          "label": "Gap ATR",
-          "value": "0.15x ATR (small)",
-          "vote": 0
-        }
-      ],
-      "chain": [
-        {
-          "strike": 255.0,
-          "lastPrice": 0.65,
-          "bid": 0.63,
-          "ask": 0.65,
-          "volume": 14356,
-          "openInterest": 1907,
-          "iv": 19.9
-        },
-        {
-          "strike": 252.5,
-          "lastPrice": 0.16,
-          "bid": 0.15,
-          "ask": 0.17,
-          "volume": 4942,
-          "openInterest": 1859,
-          "iv": 22.0
-        },
-        {
-          "strike": 250.0,
-          "lastPrice": 0.06,
-          "bid": 0.04,
-          "ask": 0.06,
-          "volume": 3666,
-          "openInterest": 4150,
-          "iv": 26.2
-        }
-      ],
-      "recommended": {
-        "strike": 255.0,
-        "direction": "PUT",
-        "limit": 0.64,
-        "cost_per_contract": 64.0,
-        "stop": 0.32,
-        "target_50": 0.96,
-        "target_100": 1.28
-      }
-    }
-  ],
+  "go_signals": [],
+  "watch_signals": [],
   "all_results": [
     {
       "ticker": "NVDA",
-      "direction": "PUT",
-      "conviction": 5.0,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "TSLA",
-      "direction": "PUT",
-      "conviction": 5.3,
-      "tier": "NO",
-      "go_nogo": "NO TRADE",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "META",
-      "direction": "PUT",
-      "conviction": 4.5,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f GATE FAIL",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "AMZN",
-      "direction": "PUT",
-      "conviction": 5.8,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f GATE FAIL",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "MU",
-      "direction": "PUT",
-      "conviction": 5.1,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "NFLX",
@@ -329,10 +113,10 @@
     },
     {
       "ticker": "QQQ",
-      "direction": "PUT",
-      "conviction": 7.4,
-      "tier": "GO",
-      "go_nogo": "GO \u2b50 SUPER FILTER",
+      "direction": "NO TRADE",
+      "conviction": 1.6,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
     },
     {
