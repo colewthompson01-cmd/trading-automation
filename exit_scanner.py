@@ -9,9 +9,11 @@ Usage:
 """
 
 import os, sys, smtplib
-from datetime import datetime, date
+from datetime import datetime
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
+
+from scanner_time import ct_today, format_ct, now_ct
 
 import yfinance as yf
 
@@ -26,7 +28,7 @@ def get_option(ticker, strike, direction):
         exps = t.options
         if not exps:
             return None
-        today = date.today().strftime("%Y-%m-%d")
+        today = ct_today().strftime("%Y-%m-%d")
         exp   = today if today in exps else exps[0]
         chain = t.option_chain(exp)
         df    = chain.calls if direction == "CALL" else chain.puts
@@ -70,8 +72,8 @@ def _sec(title, color="#1F4E79"):
 
 def build_html(ticker, strike, direction, entry, contracts, opt, u_price, u_pct):
     NAV, POS, NEG = "#1F4E79", "#276221", "#9C0006"
-    now      = datetime.now()
-    time_str = now.strftime("%I:%M %p CT")
+    now      = now_ct()
+    time_str = format_ct(now)
 
     if not opt or "error" in opt:
         err = opt.get("error", "Could not fetch option data") if opt else "No data returned"
@@ -105,7 +107,7 @@ def build_html(ticker, strike, direction, entry, contracts, opt, u_price, u_pct)
             status_bg = NAV
             banner    = f"&#x1F4CA; IN POSITION — {pnl_pct:+.1f}%"
 
-        # Time warning (CST)
+        # Chicago clock: 3:00 PM CT is the cash close (DST-aware).
         hour = now.hour
         if hour >= 15:
             warn_msg = "&#x1F6A8; Market close in &lt;1 hour — close position or let expire"
@@ -296,7 +298,7 @@ def main():
         print(f"  Current: ${mid:.2f}  |  P&L: {arrow} ${abs(pnl_total):.2f} ({pnl_pct:+.1f}%)")
         subject = (f"\U0001f4ca Exit Check: {ticker} ${strike:.0f} {direction} — "
                    f"{arrow} ${abs(pnl_total):.2f} ({pnl_pct:+.1f}%) — "
-                   f"{datetime.now().strftime('%I:%M %p CT')}")
+                   f"{format_ct()}")
     else:
         print(f"  Error: {opt}")
         subject = f"\U0001f4ca Exit Check: {ticker} ${strike:.0f} {direction} — Error"
