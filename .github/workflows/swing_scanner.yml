@@ -1,9 +1,7 @@
 name: Weekly Swing Scanner
 
 on:
-  schedule:
-    - cron: '0 0 * * 1'   # Sunday 6:00 PM CST (Monday 00:00 UTC)
-  workflow_dispatch:        # manual trigger button on GitHub
+  workflow_dispatch:        # manual trigger only — scanner paused Dec 2026
 
 permissions:
   contents: write
@@ -11,7 +9,7 @@ permissions:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
 
     steps:
       - name: Checkout

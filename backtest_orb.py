@@ -1,6 +1,13 @@
 #!/usr/bin/env python3
 """
-backtest_orb.py — Historical ORB accuracy test for the orb_scanner watchlist
+backtest_orb.py — Historical gap study for the orb_scanner watchlist.
+
+This is not an options backtest. "Win" means the stock moved in the gap's
+direction by the exit clock. The option return is a constant delta and a
+constant premium, capped at -50% and +100%, with no theta and no spread.
+The entry check is "the next bar opened near the first bar's high," which is
+not a break of the opening range. Do not treat the printed win rate as a
+0DTE result. The daily open-to-close study is in backtest_swing.py and REPORT.md.
 
 Uses 5-minute intraday data (last 60 days via yfinance) to replay
 Opening Range Breakout setups and measure:

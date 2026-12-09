@@ -22,8 +22,6 @@ POST_MODE = "--post" in sys.argv
 import yfinance as yf
 
 _SSL_CTX = ssl.create_default_context()
-_SSL_CTX.check_hostname = False
-_SSL_CTX.verify_mode    = ssl.CERT_NONE
 
 try:
     import pandas_market_calendars as mcal
@@ -35,7 +33,7 @@ except ImportError:
 EMAIL_TO           = "cole.w.thompson.01@gmail.com"
 EMAIL_FROM         = "cole.w.thompson.01@gmail.com"
 GMAIL_APP_PASSWORD = os.environ.get("GMAIL_APP_PASSWORD", "")
-SCREENER_PATH      = os.path.expanduser("~/Downloads/bb_screener.py")
+SCREENER_PATH      = os.path.join(os.path.dirname(os.path.abspath(__file__)), "bb_screener.py")
 
 PORTFOLIO = [
     "VST", "CRDO", "CRWV", "SMCI", "MU", "AMAT", "NEM", "META",
@@ -213,6 +211,11 @@ def get_earnings_this_week(tickers):
 
 # ── BB SCREENER ───────────────────────────────────────────────────────────
 def run_screener():
+    # The screener walks the whole S&P 500, including option chains. It does not
+    # finish inside the scheduled brief, and the workflow does not install openpyxl.
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        return ("BB screener is not run from the scheduled brief. "
+                "Run bb_screener.py on its own if you want that list.")
     try:
         result = subprocess.run(
             ["python3", SCREENER_PATH],

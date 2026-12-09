@@ -22,6 +22,10 @@ fits the dollar cap is the one shown.
 Sizing: equity is treated as $15,000. Max loss is 1% ($150), and that loss
 is the full debit because a long call can expire worthless. The debit also
 has to fit in $2,000 of cash. One name per day.
+
+This is not a tested edge. There is no options backtest behind the levels
+above. The daily gap study in backtest_swing.py does not support buying
+these gaps. See REPORT.md.
 """
 
 import math
@@ -49,8 +53,8 @@ CASH_CAP = 2_000
 RISK_CENTS = RISK_DOLLARS * 100
 CASH_CENTS = CASH_CAP * 100
 
-MIN_GAP_PCT = 3.0
-MAX_GAP_PCT = 12.0
+MIN_GAP_PCT = 3.0           # descriptive filter, not a tested edge
+MAX_GAP_PCT = 12.0          # skip if gapped too far (chasing risk)
 MIN_PREMARKET_SHARES = 50_000
 PREMARKET_MAX_AGE = timedelta(minutes=30)
 EARNINGS_BUFFER_DAYS = 5
@@ -64,6 +68,8 @@ MAX_DELTA = 0.50
 MIN_TRADING_DAYS_OUT = 2
 RISK_FREE = 0.04
 
+# Prior close must sit in this band or the day is a no-trade.
+# That band was claimed as a sweet spot. On a broad universe it was not.
 VIX_MIN = 15.0
 VIX_MAX = 25.0
 
@@ -102,6 +108,9 @@ NYSE_HALF_DAYS = {
     date(2027, 11, 26),   # day after Thanksgiving, 13:00 ET
 }
 
+# These five names were kept after a small in-sample options approximation
+# looked better than the mega-caps that were dropped. A broad daily test
+# does not support that selection. See REPORT.md.
 WATCHLIST = {
     "ARM": "Arm Holdings",
     "COIN": "Coinbase",
@@ -481,6 +490,8 @@ def vix_decision(frame, today):
     """Prior completed session only. Today's partial bar is ignored.
 
     Returns (value, reason). reason is set when the day should not trade.
+    A missing close is a no-trade. The 15–25 band is still required.
+    It was claimed as a sweet spot; on a broad universe it was not.
     """
     if frame is None or len(frame) == 0:
         return None, "VIX history is missing, so there is no trade"
@@ -661,6 +672,13 @@ def build_html(trade, held_back, skips, now, headline, detail):
   <h2 style="margin:6px 0 4px">{escape(headline)}</h2>
   <div style="font-size:13px;color:#666">{escape(stamp)}</div>
   {body}
+  <div style="margin-top:16px;padding:12px;background:#fff8e1;border-left:3px solid #c88000;
+       border-radius:4px;font-size:12px;color:#555;line-height:1.6">
+    <b>Not a tested edge.</b> There is no options backtest behind this alert.
+    A broad test of 3–12% up gaps, open to close, was positive in 2018–2022 and
+    negative in 2023–2026. Requiring a prior VIX between 15 and 25 did not fix that.
+    Details are in REPORT.md. This message does not place an order.
+  </div>
 </div>
 </body></html>"""
 
