@@ -17,6 +17,8 @@ from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 from urllib.parse import quote
 
+from scanner_time import ct_today, format_ct
+
 POST_MODE = "--post" in sys.argv
 
 import yfinance as yf
@@ -71,10 +73,11 @@ def build_watchlist(movers, earnings):
 
 # ── MARKET CALENDAR ───────────────────────────────────────────────────────
 def is_market_open_today():
+    today = ct_today()
     if not HAS_CALENDAR:
-        return date.today().weekday() < 5
+        return today.weekday() < 5
     nyse = mcal.get_calendar("NYSE")
-    today_str = date.today().strftime("%Y-%m-%d")
+    today_str = today.strftime("%Y-%m-%d")
     return not nyse.schedule(start_date=today_str, end_date=today_str).empty
 
 # ── MACRO SNAPSHOT ────────────────────────────────────────────────────────
@@ -189,7 +192,7 @@ def get_news(tickers, watchlist=None):
 # ── EARNINGS THIS WEEK ────────────────────────────────────────────────────
 def get_earnings_this_week(tickers):
     upcoming = []
-    today    = date.today()
+    today    = ct_today()
     week_end = today + timedelta(days=7)
     for ticker in tickers:
         try:
@@ -236,8 +239,8 @@ def _sec(title):
 
 # ── FORMAT HTML ───────────────────────────────────────────────────────────
 def format_briefing_html(macro, movers, drivers, news, earnings, screener_output, watchlist=None, post=False):
-    today_str    = datetime.now().strftime("%A, %B %d, %Y")
-    run_time     = datetime.now().strftime("%I:%M %p CT")
+    today_str    = format_ct(fmt="%A, %B %d, %Y")
+    run_time     = format_ct()
     watch_set    = set(watchlist or [])
     header_title = "CLOSING BRIEF" if post else "MORNING BRIEFING"
     news_section = "Today's Headlines" if post else "Overnight News"
@@ -500,9 +503,9 @@ def main():
     body = format_briefing_html(
         macro, movers, drivers, news, earnings, screener, watchlist, post=POST_MODE
     )
-    subject = (f"📈 Market Close — {datetime.now().strftime('%a %b %d')}"
+    subject = (f"📈 Market Close — {format_ct(fmt='%a %b %d')}"
                if POST_MODE else
-               f"📊 Morning Briefing — {datetime.now().strftime('%a %b %d')}")
+               f"📊 Morning Briefing — {format_ct(fmt='%a %b %d')}")
 
     send_email(subject, body)
     print(f"{datetime.now():%Y-%m-%d %H:%M}  {label.capitalize()} emailed to {EMAIL_TO}")

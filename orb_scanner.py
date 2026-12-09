@@ -14,6 +14,8 @@ from datetime import datetime, timedelta
 import warnings
 warnings.filterwarnings('ignore')
 
+from scanner_time import ct_today, format_ct
+
 import yfinance as yf
 import pandas as pd
 import numpy as np
@@ -124,18 +126,20 @@ def check_0dte_liquidity(ticker, price, direction):
         if not exps:
             return False, None, None, None, 0, None
 
-        today = datetime.now().strftime('%Y-%m-%d')
+        today = ct_today()
 
-        # Prefer today's expiry; fall back to nearest within 2 days
+        # Prefer today's expiry; fall back to nearest within 2 days.
+        # Compare dates, not datetimes: subtracting a clock time from midnight
+        # makes .days == -1 for the rest of the session, so "today" never matched.
         target_exp = None
         for e in exps:
-            days = (datetime.strptime(e, '%Y-%m-%d') - datetime.now()).days
+            days = (datetime.strptime(e, '%Y-%m-%d').date() - today).days
             if days == 0:
                 target_exp = e
                 break
         if not target_exp:
             for e in exps:
-                days = (datetime.strptime(e, '%Y-%m-%d') - datetime.now()).days
+                days = (datetime.strptime(e, '%Y-%m-%d').date() - today).days
                 if 0 <= days <= 1:
                     target_exp = e
                     break
@@ -179,7 +183,7 @@ def scan_ticker(ticker, name):
     """Returns candidate dict or None."""
     try:
         # ── Monday filter ─────────────────────────────────────
-        if datetime.now().weekday() == 0:
+        if ct_today().weekday() == 0:
             print(f'    {ticker:6} SKIP — Monday (weekend gaps fade)')
             return None
 
@@ -251,7 +255,7 @@ def scan_ticker(ticker, name):
 # ── HTML Email ───────────────────────────────────────────────
 
 def build_html(candidates):
-    now    = datetime.now().strftime('%A, %B %-d, %Y  ·  %-I:%M %p CT')
+    now    = format_ct(fmt='%A, %B %-d, %Y  ·  %-I:%M %p CT')
     n      = len(candidates)
 
     if not candidates:
@@ -393,7 +397,7 @@ def main():
     print('=' * 58)
 
     # ── Monday check ──────────────────────────────────────────
-    if datetime.now().weekday() == 0:
+    if ct_today().weekday() == 0:
         print('\n  Monday — ORB scanner skipped (weekend gap fade risk)')
         return
 

@@ -16,6 +16,10 @@ from urllib.parse import quote
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 
+from scanner_time import (
+    as_ct, ct_today, format_ct, is_go_signal, go_signals, build_email_subject,
+)
+
 import yfinance as yf
 import pandas as pd
 import numpy as np
@@ -81,7 +85,7 @@ def calc_bb_pctb(series, period=20):
     return round(float(((series - lower) / (upper - lower)).iloc[-1]), 2)
 
 def first_friday(d=None):
-    d = d or date.today()
+    d = d or ct_today()
     first = d.replace(day=1)
     return first + timedelta(days=(4 - first.weekday()) % 7)
 
@@ -107,7 +111,7 @@ def rss_fetch(query, max_items=8):
 
 # ── 1. CATALYSTS ──────────────────────────────────────────────────────────
 def get_catalysts():
-    today     = date.today()
+    today     = ct_today()
     catalysts = []
     score     = 0
 
@@ -310,7 +314,7 @@ def get_analyst_signals():
 def get_spy_0dte_chain(spy_price, direction):
     try:
         spy    = yf.Ticker("SPY")
-        today  = date.today().strftime("%Y-%m-%d")
+        today  = ct_today().strftime("%Y-%m-%d")
         exps   = spy.options
         exp    = today if today in exps else (exps[0] if exps else None)
         if not exp:
@@ -344,7 +348,7 @@ def get_spy_0dte_chain(spy_price, direction):
 def check_0dte_expiry(ticker):
     """Return today's expiry string if 0DTE options exist for this ticker, else None."""
     try:
-        today = date.today().strftime("%Y-%m-%d")
+        today = ct_today().strftime("%Y-%m-%d")
         exps  = yf.Ticker(ticker).options
         return today if today in exps else None
     except Exception:
@@ -425,14 +429,15 @@ def get_ticker_technicals(ticker, market_tech):
                     _amod = _ilu.module_from_spec(_spec)
                     _spec.loader.exec_module(_amod)
                     # Fetch 25 days so RVOL has 20-session history
-                    _start = date.today() - timedelta(days=25)
+                    _today = ct_today()
+                    _start = _today - timedelta(days=25)
                     _bars  = _amod.fetch_minute_bars(ticker, _start,
-                                                     date.today() + timedelta(days=1))
+                                                     _today + timedelta(days=1))
                     if not _bars.empty:
                         _atr_val = result.get("gap_atr")
                         # Pre-compute RVOL for all days in the 25-day window
                         _rvol_lookup = _amod.precompute_rvol(_bars)
-                        _sig = _amod.build_intraday_signals(ticker, _bars, date.today(),
+                        _sig = _amod.build_intraday_signals(ticker, _bars, _today,
                                                             atr14=_atr_val,
                                                             rvol_lookup=_rvol_lookup)
                         if _sig:
@@ -452,7 +457,7 @@ def get_ticker_technicals(ticker, market_tech):
                 dates = cal.get("Earnings Date", []) if isinstance(cal, dict) else []
                 if not isinstance(dates, list):
                     dates = [dates]
-                today = date.today()
+                today = ct_today()
                 for ed in dates:
                     ed_date = ed.date() if hasattr(ed, "date") else ed
                     if isinstance(ed_date, date) and abs((ed_date - today).days) <= 1:
@@ -480,7 +485,7 @@ def get_ticker_news(ticker):
 def get_0dte_chain(ticker, price, direction):
     try:
         t     = yf.Ticker(ticker)
-        today = date.today().strftime("%Y-%m-%d")
+        today = ct_today().strftime("%Y-%m-%d")
         exps  = t.options
         exp   = today if today in exps else (exps[0] if exps else None)
         if not exp:
@@ -839,7 +844,7 @@ def print_report(tech, cross, sectors, catalysts, sentiment, sent_net,
     print(f"  0DTE SPY SCANNER  |  {now}")
     print("=" * W)
 
-    glyph = "✅  GO" if go_nogo == "GO" else "❌  NO TRADE"
+    glyph = "✅  GO" if is_go_signal(go_nogo) else "❌  NO TRADE"
     print(f"\n  {glyph}  —  {direction}  —  Conviction: {conviction}/10\n")
 
     print(f"── CATALYSTS {'─' * (W - 13)}")
@@ -920,11 +925,11 @@ def format_html(tech, cross, sectors, catalysts, sentiment, sent_net,
                 signals, direction, conviction, go_nogo, chain, exp_date,
                 analyst=None):
     POS, NEG, NAV = "#276221", "#9C0006", "#1F4E79"
-    today_str = datetime.now().strftime("%A, %B %d, %Y")
-    run_time  = datetime.now().strftime("%I:%M %p CT")
+    today_str = format_ct(fmt="%A, %B %d, %Y")
+    run_time  = format_ct()
 
-    go_bg    = "#1a7a1a" if go_nogo == "GO" else "#7a1a1a"
-    go_label = (f"GO — {direction}" if go_nogo == "GO" else "NO TRADE — MIXED SIGNALS")
+    go_bg    = "#1a7a1a" if is_go_signal(go_nogo) else "#7a1a1a"
+    go_label = (f"GO — {direction}" if is_go_signal(go_nogo) else "NO TRADE — MIXED SIGNALS")
 
     # Catalysts
     cat_html = "".join(f'<li style="margin-bottom:6px;">{c}</li>' for c in catalysts) \
@@ -1209,22 +1214,21 @@ def format_html(tech, cross, sectors, catalysts, sentiment, sent_net,
 </div></body></html>"""
 
 # ── MULTI-TICKER EMAIL ───────────────────────────────────────────────────
-def format_multi_html(results, market_tech, cross, sectors):
+def format_multi_html(results, market_tech, cross, sectors, when=None):
     NAV, POS, NEG = "#1F4E79", "#276221", "#9C0006"
-    today_str = datetime.now().strftime("%A, %B %d, %Y")
-    run_time  = datetime.now().strftime("%I:%M %p CT")
+    today_str = format_ct(when, "%A, %B %d, %Y")
+    run_time  = format_ct(when)
 
-    go_results        = [r for r in results if r.get("has_0dte") and r["go_nogo"].startswith("GO")]
+    go_results        = go_signals(results)
     watch_results     = [r for r in results if r.get("has_0dte") and r["go_nogo"].startswith("WATCH")]
     overcooked_results= [r for r in results if r.get("has_0dte") and r["go_nogo"].startswith("OVERCOOKED")]
     no_results        = [r for r in results if r.get("has_0dte")
-                         and not r["go_nogo"].startswith("GO")
+                         and not is_go_signal(r["go_nogo"])
                          and not r["go_nogo"].startswith("WATCH")
                          and not r["go_nogo"].startswith("OVERCOOKED")]
     no_expiry         = [r for r in results if not r.get("has_0dte")]
 
-    # Sort GO and WATCH by conviction desc
-    go_results.sort(key=lambda r: r["conviction"], reverse=True)
+    # Sort WATCH by conviction desc (GO is already sorted by go_signals)
     watch_results.sort(key=lambda r: r["conviction"], reverse=True)
     overcooked_results.sort(key=lambda r: r["conviction"], reverse=True)
 
@@ -1573,9 +1577,8 @@ def format_multi_html(results, market_tech, cross, sectors):
 # ── JSON SNAPSHOT ─────────────────────────────────────────────────────────
 def write_json_snapshot(results, market_tech, cross, sectors, catalysts):
     import json
-    go_results    = [r for r in results if r.get("has_0dte") and r.get("go_nogo", "").startswith("GO")]
+    go_results    = go_signals(results)
     watch_results = [r for r in results if r.get("has_0dte") and r.get("go_nogo", "").startswith("WATCH")]
-    go_results.sort(key=lambda r: r["conviction"], reverse=True)
     watch_results.sort(key=lambda r: r["conviction"], reverse=True)
 
     def _build_signal_list(result_list):
@@ -1625,7 +1628,7 @@ def write_json_snapshot(results, market_tech, cross, sectors, catalysts):
     watch_signals = _build_signal_list(watch_results)
 
     snapshot = {
-        "generated_at":  datetime.now().isoformat(timespec="seconds"),
+        "generated_at":  as_ct().isoformat(timespec="seconds"),
         "go_count":      len(go_signals),
         "watch_count":   len(watch_signals),
         "market": {
@@ -1709,8 +1712,7 @@ def main():
         else:
             print(f"{r['go_nogo']} {r['direction']} ({r['conviction']}/10)")
 
-    go_results = [r for r in results if r.get("has_0dte") and r["go_nogo"] == "GO"]
-    go_results.sort(key=lambda r: r["conviction"], reverse=True)
+    go_results = go_signals(results)
 
     print(f"\n  {len(go_results)} GO signal(s) found")
     for r in go_results:
@@ -1719,11 +1721,9 @@ def main():
     write_json_snapshot(results, market_tech, cross, sectors, catalysts)
 
     if SEND_EMAIL:
-        html = format_multi_html(results, market_tech, cross, sectors)
-        go_summary = (", ".join(f"{r['ticker']} {r['direction']}" for r in go_results)
-                      if go_results else "No GO signals")
-        subject = (f"\U0001f3af 0DTE Scanner — {go_summary} — "
-                   f"{datetime.now().strftime('%a %b %d %I:%M %p CT')}")
+        when = as_ct()
+        html = format_multi_html(results, market_tech, cross, sectors, when=when)
+        subject = build_email_subject(results, when)
         send_email(subject, html)
         print(f"{datetime.now():%Y-%m-%d %H:%M}  Emailed to {EMAIL_TO}")
 
