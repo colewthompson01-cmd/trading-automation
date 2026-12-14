@@ -1,0 +1,80 @@
+name: 0DTE slot
+description: Wait for one Chicago scan time, run the 0DTE scanner, and publish the snapshot.
+inputs:
+  slot:
+    description: "Chicago time HH:MM, 08:45 or 09:30"
+    required: true
+  gmail_app_password:
+    description: "Gmail app password"
+    required: false
+    default: ""
+  alpaca_api_key:
+    description: "Alpaca API key"
+    required: false
+    default: ""
+  alpaca_secret_key:
+    description: "Alpaca secret key"
+    required: false
+    default: ""
+runs:
+  using: composite
+  steps:
+    # A queued backup is pinned to the commit it was created with, which is
+    # before this slot's marker was pushed. Copy that file from latest main.
+    - name: Read slot markers from main
+      shell: bash
+      run: |
+        git fetch --depth=1 origin main
+        if git show origin/main:0dte_sent_slots.txt > /tmp/0dte_sent_slots.txt 2>/dev/null; then
+          cp /tmp/0dte_sent_slots.txt 0dte_sent_slots.txt
+        fi
+
+    - name: See if this Chicago slot already emailed today
+      id: guard
+      shell: bash
+      env:
+        SCAN_AT: ${{ inputs.slot }}
+      run: |
+        python3 - << 'PY'
+        import os
+        from scanner_time import scheduled_slot_should_run
+        should_run = scheduled_slot_should_run()
+        slot = os.environ.get("SCAN_AT", "")
+        if should_run:
+            print(f"0DTE {slot} CT has not emailed today.")
+        else:
+            print(f"0DTE {slot} CT already emailed today; not scanning again.")
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as handle:
+            handle.write(f"run={'true' if should_run else 'false'}\n")
+        PY
+
+    - name: Set up Python
+      if: steps.guard.outputs.run == 'true'
+      uses: actions/setup-python@v5
+      with:
+        python-version: "3.11"
+
+    - name: Install dependencies
+      if: steps.guard.outputs.run == 'true'
+      shell: bash
+      run: |
+        pip install --quiet \
+          yfinance pandas numpy \
+          vaderSentiment \
+          alpaca-py \
+          pyarrow
+
+    - name: Run scanner
+      if: steps.guard.outputs.run == 'true'
+      shell: bash
+      env:
+        GMAIL_APP_PASSWORD: ${{ inputs.gmail_app_password }}
+        ALPACA_API_KEY: ${{ inputs.alpaca_api_key }}
+        ALPACA_SECRET_KEY: ${{ inputs.alpaca_secret_key }}
+        SCAN_AT: ${{ inputs.slot }}
+      run: python3 0dte_scanner.py --email
+
+    - name: Publish scan results
+      if: steps.guard.outputs.run == 'true'
+      shell: bash
+      run: bash scripts/publish_0dte_scan.sh

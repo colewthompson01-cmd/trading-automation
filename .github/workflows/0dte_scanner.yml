@@ -2,46 +2,77 @@ name: 0DTE Scanner
 
 on:
   schedule:
-    - cron: '45 14 * * 1-5'  # 8:45 AM CST (UTC-6) Mon-Fri
-    - cron: '30 15 * * 1-5'  # 9:30 AM CST (UTC-6) Mon-Fri
-  workflow_dispatch:            # manual trigger button on GitHub
+    # Two scans, 8:45 AM and 9:30 AM America/Chicago. GitHub has been starting
+    # the old 14:45 and 15:30 UTC crons one to two hours late, so the emails
+    # landed around 10:15 AM and 11:00 AM CT. These crons are early enough to
+    # absorb that. The script waits until the Chicago slot, which follows
+    # daylight time. A second run of the same slot does not email again.
+    #
+    # 8:45 AM CT slot. On time this is 4:17 AM CST / 5:17 AM CDT
+    # (5:17 AM EST / 6:17 AM EDT).
+    - cron: '17 10 * * 1-5'
+    # Backup for the 8:45 slot if the first cron is dropped.
+    - cron: '47 11 * * 1-5'
+    # 9:30 AM CT slot. On time this is 5:23 AM CST / 6:23 AM CDT
+    # (6:23 AM EST / 7:23 AM EDT).
+    - cron: '23 11 * * 1-5'
+    # Backup for the 9:30 slot.
+    - cron: '53 12 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Chicago time for this manual run"
+        required: true
+        default: "08:45"
+        type: choice
+        options:
+          - "08:45"
+          - "09:30"
 
 permissions:
-  contents: write               # needed to commit latest_scan.json back
+  contents: write
 
 jobs:
-  scan:
+  scan-0845:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.event.inputs.slot != '09:30')
+      || github.event.schedule == '17 10 * * 1-5'
+      || github.event.schedule == '47 11 * * 1-5'
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
+    timeout-minutes: 360
+    concurrency:
+      group: 0dte-0845-ct
+      cancel-in-progress: false
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Scan the 8:45 CT slot
+        uses: ./.github/actions/0dte-slot
         with:
-          python-version: '3.11'
+          slot: "08:45"
+          gmail_app_password: ${{ secrets.GMAIL_APP_PASSWORD }}
+          alpaca_api_key: ${{ secrets.ALPACA_API_KEY }}
+          alpaca_secret_key: ${{ secrets.ALPACA_SECRET_KEY }}
 
-      - name: Install dependencies
-        run: |
-          pip install --quiet \
-            yfinance pandas numpy \
-            vaderSentiment \
-            alpaca-py \
-            pyarrow
+  scan-0930:
+    if: >-
+      (github.event_name == 'workflow_dispatch' && github.event.inputs.slot == '09:30')
+      || github.event.schedule == '23 11 * * 1-5'
+      || github.event.schedule == '53 12 * * 1-5'
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    concurrency:
+      group: 0dte-0930-ct
+      cancel-in-progress: false
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
 
-      - name: Run scanner
-        env:
-          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
-          ALPACA_API_KEY:     ${{ secrets.ALPACA_API_KEY }}
-          ALPACA_SECRET_KEY:  ${{ secrets.ALPACA_SECRET_KEY }}
-        run: python3 0dte_scanner.py --email
-
-      - name: Publish scan results
-        run: |
-          git config user.name  "0DTE Scanner Bot"
-          git config user.email "noreply@github.com"
-          git add latest_scan.json
-          git diff --staged --quiet || git commit -m "chore: update scan results [skip ci]"
-          git push
+      - name: Scan the 9:30 CT slot
+        uses: ./.github/actions/0dte-slot
+        with:
+          slot: "09:30"
+          gmail_app_password: ${{ secrets.GMAIL_APP_PASSWORD }}
+          alpaca_api_key: ${{ secrets.ALPACA_API_KEY }}
+          alpaca_secret_key: ${{ secrets.ALPACA_SECRET_KEY }}

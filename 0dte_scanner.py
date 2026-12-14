@@ -18,6 +18,7 @@ from email.mime.multipart import MIMEMultipart
 
 from scanner_time import (
     as_ct, ct_today, format_ct, is_go_signal, go_signals, build_email_subject,
+    prepare_scheduled_slot, record_scheduled_slot,
 )
 
 import yfinance as yf
@@ -1575,8 +1576,11 @@ def format_multi_html(results, market_tech, cross, sectors, when=None):
 </div></body></html>"""
 
 # ── JSON SNAPSHOT ─────────────────────────────────────────────────────────
-def write_json_snapshot(results, market_tech, cross, sectors, catalysts):
+def write_json_snapshot(results, market_tech, cross, sectors, catalysts, dest=None):
     import json
+    # Call the imported go_signals() before any local list is built. A local
+    # named go_signals would shadow that function for the whole body and raise
+    # UnboundLocalError here, which is what stopped the email after PR #7.
     go_results    = go_signals(results)
     watch_results = [r for r in results if r.get("has_0dte") and r.get("go_nogo", "").startswith("WATCH")]
     watch_results.sort(key=lambda r: r["conviction"], reverse=True)
@@ -1624,13 +1628,13 @@ def write_json_snapshot(results, market_tech, cross, sectors, catalysts):
             })
         return out
 
-    go_signals    = _build_signal_list(go_results)
-    watch_signals = _build_signal_list(watch_results)
+    go_signal_rows    = _build_signal_list(go_results)
+    watch_signal_rows = _build_signal_list(watch_results)
 
     snapshot = {
         "generated_at":  as_ct().isoformat(timespec="seconds"),
-        "go_count":      len(go_signals),
-        "watch_count":   len(watch_signals),
+        "go_count":      len(go_signal_rows),
+        "watch_count":   len(watch_signal_rows),
         "market": {
             "vix":           market_tech.get("vix"),
             "vix_chg":       market_tech.get("vix_chg", 0),
@@ -1643,8 +1647,8 @@ def write_json_snapshot(results, market_tech, cross, sectors, catalysts):
         "cross":       cross,
         "sectors":     sectors,
         "catalysts":   catalysts,
-        "go_signals":    go_signals,
-        "watch_signals": watch_signals,
+        "go_signals":    go_signal_rows,
+        "watch_signals": watch_signal_rows,
         "all_results": [
             {
                 "ticker":     r["ticker"],
@@ -1658,7 +1662,8 @@ def write_json_snapshot(results, market_tech, cross, sectors, catalysts):
         ],
     }
 
-    out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "latest_scan.json")
+    if dest is None:
+        dest = os.path.join(os.path.dirname(os.path.abspath(__file__)), "latest_scan.json")
 
     def _json_safe(value):
         if isinstance(value, dict):
@@ -1671,9 +1676,9 @@ def write_json_snapshot(results, market_tech, cross, sectors, catalysts):
             return None
         return value
 
-    with open(out, "w") as f:
+    with open(dest, "w") as f:
         json.dump(_json_safe(snapshot), f, indent=2, default=str, allow_nan=False)
-    print(f"  Wrote latest_scan.json ({len(go_signals)} GO signals)")
+    print(f"  Wrote latest_scan.json ({len(go_signal_rows)} GO signals)")
 
 
 # ── SEND EMAIL ────────────────────────────────────────────────────────────
@@ -1692,6 +1697,20 @@ def send_email(subject, html_body):
 
 # ── MAIN ──────────────────────────────────────────────────────────────────
 def main():
+    # SCAN_AT is set by the workflow (08:45 or 09:30 Chicago). Early Actions
+    # starts wait for that clock. A second run of the same slot does not email.
+    # Unset SCAN_AT (a local run) scans immediately, as before.
+    prepared = prepare_scheduled_slot()
+    if prepared == "skip":
+        print(
+            f"0DTE {os.environ.get('SCAN_AT', '').strip()} CT already ran today"
+            " — not sending another email"
+        )
+        return
+    if prepared == "too_early":
+        print("0DTE slot is too far before the scan time to wait — leaving it for a later run")
+        return
+
     print(f"{datetime.now():%Y-%m-%d %H:%M}  Running 0DTE multi-ticker scanner...")
 
     # Fetch market-wide data once
@@ -1726,6 +1745,8 @@ def main():
         subject = build_email_subject(results, when)
         send_email(subject, html)
         print(f"{datetime.now():%Y-%m-%d %H:%M}  Emailed to {EMAIL_TO}")
+        if os.environ.get("SCAN_AT", "").strip() and GMAIL_APP_PASSWORD:
+            record_scheduled_slot()
 
 if __name__ == "__main__":
     main()
