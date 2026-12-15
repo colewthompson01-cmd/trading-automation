@@ -20,12 +20,17 @@ Hard filters: above the 200-day average · 50-day above 200-day · RSI < 68
 
 A 10% stop and a 30% target are shown as an illustrative bracket. The 30%
 target was an idea, and the test did not establish it as an exit rule.
+
+Each candidate also shows ATR(14) risk: a stop 2.0 ATRs from the last close,
+and a whole-share count that risks 1% of a $14,500 account to that stop.
+That block is informational. It is not part of the score and it does not
+change which name is selected.
 """
 
 import yfinance as yf
 import pandas as pd
 import numpy as np
-import json, os, smtplib, argparse
+import json, os, smtplib, argparse, math
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from datetime import datetime, timedelta
@@ -41,8 +46,10 @@ STOP_PCT       = 0.10      # illustrative 10% stop, not a tested edge
 TARGET_PCT     = 0.30      # illustrative only; not a validated exit
 TIME_STOP_DAYS = 252       # about one year of trading sessions
 MAX_SECTOR     = 2
-ACCOUNT_SIZE   = 14_000    # used only to illustrate 1% risk sizing
+ACCOUNT_SIZE   = 14_500    # 1% risk budget for ATR sizing and the 10% illustration
 RISK_PCT       = 0.01
+ATR_PERIOD     = 14        # daily true-range average
+ATR_STOP_MULT  = 2.0       # suggested stop is this many ATRs from the last close
 
 # Scoring weights (sum to 1.0)
 W_TREND_SPREAD = 0.25   # 50MA vs 200MA gap
@@ -113,6 +120,144 @@ def calc_bb_width(prices, period=20):
     upper = sma + 2 * sigma
     lower = sma - 2 * sigma
     return (upper - lower) / sma * 100  # % width
+
+def _finite(value):
+    try:
+        return math.isfinite(float(value))
+    except (TypeError, ValueError):
+        return False
+
+def true_range(high, low, close):
+    """True range. A gap past the prior close widens the range past high-low."""
+    prev_close = close.shift(1)
+    parts = pd.concat(
+        [
+            high - low,
+            (high - prev_close).abs(),
+            (low - prev_close).abs(),
+        ],
+        axis=1,
+    )
+    return parts.max(axis=1)
+
+def atr_from_true_range(true_ranges, period=ATR_PERIOD):
+    """Simple mean of `period` true ranges. Same ATR the backtest stores as atr14."""
+    return true_ranges.rolling(period).mean()
+
+def average_true_range(high, low, close, period=ATR_PERIOD):
+    """ATR from daily bars. The first bar has no prior close, so its range is high-low."""
+    return atr_from_true_range(true_range(high, low, close), period)
+
+def suggested_stop(entry, atr, side="long", multiplier=None):
+    """Stop `multiplier` ATRs from the entry. Longs subtract, shorts add."""
+    if multiplier is None:
+        multiplier = ATR_STOP_MULT
+    if side not in ("long", "short"):
+        raise ValueError(f"side must be 'long' or 'short', got {side!r}")
+    if not _finite(entry) or not _finite(atr):
+        return None
+    distance = float(multiplier) * float(atr)
+    if side == "short":
+        return float(entry) + distance
+    return float(entry) - distance
+
+def size_position(entry, stop, account_size=None, risk_pct=None):
+    """Whole shares that risk account_size * risk_pct between entry and stop.
+
+    Share count is floor(risk budget / stop distance). Position value
+    (shares times entry) is then capped at account_size by dropping shares.
+    Dollar risk is the cash lost if that stop fills after the cap.
+
+    The scanner only emits longs. Distance is absolute so a short, whose stop
+    sits above the entry, still gets a positive share count.
+    """
+    if account_size is None:
+        account_size = ACCOUNT_SIZE
+    if risk_pct is None:
+        risk_pct = RISK_PCT
+    empty = {"shares": 0, "dollar_risk": 0.0, "position_value": 0.0}
+    if not all(_finite(v) for v in (entry, stop, account_size, risk_pct)):
+        return empty
+    entry = float(entry)
+    stop = float(stop)
+    account_size = float(account_size)
+    risk_pct = float(risk_pct)
+    if entry <= 0 or account_size <= 0 or risk_pct < 0:
+        return empty
+    distance = abs(entry - stop)
+    if distance <= 0:
+        return empty
+    shares = math.floor((account_size * risk_pct) / distance)
+    if shares < 1:
+        return empty
+    max_shares = math.floor(account_size / entry)
+    # floor() can land one share high when entry * n is a hair over the account.
+    if max_shares >= 1 and (max_shares * entry) > account_size + 1e-6:
+        max_shares -= 1
+    if shares > max_shares:
+        shares = max_shares
+    if shares < 1:
+        return empty
+    return {
+        "shares": int(shares),
+        "dollar_risk": float(shares * distance),
+        "position_value": float(shares * entry),
+    }
+
+def atr_risk_snapshot(entry, atr, side="long"):
+    """Fields added to each candidate. None when ATR cannot be used.
+
+    Shares are sized from the unrounded last close and the unrounded stop.
+    Dollar amounts are then rounded for the email and the JSON snapshot.
+    """
+    blank = {
+        "atr14": None,
+        "atr_pct": None,
+        "atr_stop": None,
+        "suggested_shares": None,
+        "dollar_risk": None,
+        "position_value": None,
+    }
+    if not _finite(entry) or not _finite(atr) or float(entry) <= 0 or float(atr) < 0:
+        return blank
+    entry = float(entry)
+    atr = float(atr)
+    stop = suggested_stop(entry, atr, side=side)
+    if stop is None:
+        return blank
+    sized = size_position(entry, stop)
+    position_value = round(sized["position_value"], 2)
+    if position_value > ACCOUNT_SIZE:
+        position_value = round(float(ACCOUNT_SIZE), 2)
+    return {
+        "atr14": round(atr, 4),
+        "atr_pct": round(atr / entry * 100.0, 2),
+        "atr_stop": round(stop, 2),
+        "suggested_shares": sized["shares"],
+        "dollar_risk": round(sized["dollar_risk"], 2),
+        "position_value": position_value,
+    }
+
+def format_atr_risk_line(candidate):
+    """One plain-text line of ATR risk for the console log and the email."""
+    atr14 = candidate.get("atr14")
+    atr_pct = candidate.get("atr_pct")
+    stop = candidate.get("atr_stop")
+    shares = candidate.get("suggested_shares")
+    dollar_risk = candidate.get("dollar_risk")
+    position_value = candidate.get("position_value")
+    if any(v is None for v in (atr14, atr_pct, stop, shares, dollar_risk, position_value)):
+        return (
+            "ATR n/a | suggested stop n/a | shares n/a | "
+            "dollar risk n/a | position value n/a"
+        )
+    return (
+        f"ATR ${atr14:.4f} ({atr_pct:.2f}% of price) | "
+        f"suggested stop ${stop:.2f} | "
+        f"{shares} shares | "
+        f"dollar risk ${dollar_risk:,.2f} | "
+        f"position value ${position_value:,.2f}"
+    )
 
 # ── Score a single ticker ────────────────────────────────────
 
@@ -191,12 +336,9 @@ def score_ticker(ticker, spy_returns):
             quiet_score = min(100, quiet_score + 15)
 
         # ── Signal 4: ATR compression (15%) ──────────────────
-        # Recent ATR (10d) vs prior ATR (10-30d ago). Compression < 1 = tight base
-        tr = pd.concat([
-            hist['High'] - hist['Low'],
-            (hist['High'] - hist['Close'].shift()).abs(),
-            (hist['Low']  - hist['Close'].shift()).abs(),
-        ], axis=1).max(axis=1)
+        # Recent ATR (10d) vs prior ATR (10-30d ago). Compression < 1 = tight base.
+        # Same true-range series is reused below for ATR(14). No extra fetch.
+        tr = true_range(hist['High'], hist['Low'], hist['Close'])
         atr_recent = float(tr.tail(10).mean())
         atr_prior  = float(tr.iloc[-30:-10].mean()) if len(tr) >= 30 else float(tr.mean())
         compression = atr_recent / atr_prior if atr_prior > 0 else 1.0
@@ -243,6 +385,13 @@ def score_ticker(ticker, spy_returns):
         risk_dollars = ACCOUNT_SIZE * RISK_PCT
         dollars = risk_dollars / STOP_PCT
         shares = round(dollars / price, 2) if price else 0
+        # ATR(14) is reported only. It is not a filter and it is not in the score.
+        # A failure here must not drop a name the score already accepted.
+        try:
+            atr14 = float(atr_from_true_range(tr).iloc[-1])
+            atr_risk = atr_risk_snapshot(price, atr14, side="long")
+        except Exception:
+            atr_risk = atr_risk_snapshot(float("nan"), float("nan"))
 
         return {
             'ticker':            ticker,
@@ -265,6 +414,7 @@ def score_ticker(ticker, spy_returns):
             'time_stop_date':    time_stop.strftime('%Y-%m-%d'),
             'illustrative_shares': shares,
             'illustrative_dollars': round(dollars, 0),
+            **atr_risk,
         }
     except Exception:
         return None
@@ -403,6 +553,11 @@ def build_html(candidates, exits, still_open):
           <td style="padding:12px 8px;text-align:center;color:{rr_color};font-weight:bold">{c['rr']}:1</td>
           <td style="padding:12px 8px;text-align:center;font-size:12px">{c['time_stop_date']}<br>
               <span style="color:#888">${c.get('illustrative_dollars', 0):,.0f} · {c.get('illustrative_shares', 0)} sh</span></td>
+        </tr>
+        <tr style="background:{'#f9f9f9' if i%2==0 else '#ffffff'}">
+          <td colspan="13" style="padding:0 8px 12px 8px;font-size:12px;color:#333;font-family:monospace">
+            {format_atr_risk_line(c)}
+          </td>
         </tr>"""
 
     exit_section = ''
@@ -505,7 +660,7 @@ def build_html(candidates, exits, still_open):
         <th style="padding:10px 8px;text-align:center">ATR Cmp</th>
         <th style="padding:10px 8px;text-align:center">RSI</th>
         <th style="padding:10px 8px;text-align:center">4wk Ret</th>
-        <th style="padding:10px 8px;text-align:center">Stop</th>
+        <th style="padding:10px 8px;text-align:center">10% Stop</th>
         <th style="padding:10px 8px;text-align:center">Target</th>
         <th style="padding:10px 8px;text-align:center">R:R</th>
         <th style="padding:10px 8px;text-align:center">Time Stop</th>
@@ -516,7 +671,10 @@ def build_html(candidates, exits, still_open):
 
     <div style="margin-top:20px;padding:12px;background:#f9f9f9;border-radius:6px;font-size:11px;color:#888;line-height:1.6">
       Not a trade recommendation. The screen lost to SPY and to simply buying the strongest 6-month relative-strength name with the same stop and target.
-      Illustrative size is 1% of a $14,000 account divided by the 10% stop, about $1,400 of stock. Most of the account stays in cash at that size.
+      Illustrative size on the 10% stop is 1% of a $14,500 account divided by that stop, about $1,450 of stock. Most of the account stays in cash at that size.
+      ATR(14) is the 14-day average true range, gaps included. The suggested stop is the last close minus 2.0 times that ATR.
+      Share count is the whole shares that risk 1% of $14,500 down to that stop. Position value is capped at $14,500, and dollar risk is what those shares lose if the stop fills.
+      This ATR block does not change the score or which name is picked.
       Score = 50/200-day spread (25%) · 6-month RS (20%) · 4-week quietness (20%) · ATR compression (15%) · RSI zone (10%) · 1-year RS (10%).
       There is no +40% relative-strength floor. Full numbers are in REPORT.md.
     </div>
@@ -618,6 +776,7 @@ def main():
               f"MA spread {c.get('ma_spread',0):+.1f}% | "
               f"RSI {c['rsi']} | ATR cmp {c.get('atr_compression',1):.2f} | "
               f"Stop ${c['stop']} | Target ${c['target']} | {c.get('sector','')}")
+        print(f"           {format_atr_risk_line(c)}")
 
     # Check open positions for exits
     print('\n[4] Checking open positions...')
