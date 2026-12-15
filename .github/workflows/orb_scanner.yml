@@ -2,34 +2,91 @@ name: ORB Pre-Market Scanner
 
 on:
   schedule:
-    # GitHub cron is UTC and does not follow US daylight time. One of these
-    # two hours lands inside 8:45–9:25 AM New York time; the other does not.
-    #   Standard time: 14:00 UTC = 9:00 AM ET. 13:00 UTC = 8:00 AM ET (too early).
-    #   Daylight time: 13:00 UTC = 9:00 AM ET. 14:00 UTC = 10:00 AM ET (too late).
-    # orb_scanner.py keeps the window, skips holidays and half-days, and
-    # refuses to run after 9:25 AM ET. This file does not place orders.
-    - cron: '0 13 * * 1-5'
-    - cron: '0 14 * * 1-5'
-  workflow_dispatch:           # manual trigger; the script still enforces the ET window
+    # GitHub starts scheduled runs late. Since Nov 23 every ORB run began at
+    # 9:44 AM ET or later, so the 8:45–9:25 AM ET window never happened.
+    # These three UTC times are early enough that one of them is awake before
+    # 9:25 AM New York time even after a multi-hour delay. The script waits
+    # until 8:45 AM ET if it woke up early, then scans once.
+    #
+    # The same UTC clock is correct in both EST and EDT because the wait uses
+    # America/New_York, not a fixed offset.
+    #
+    # If the job actually starts at the cron time:
+    #   09:17 UTC = 4:17 AM EST / 3:17 AM CST, or 5:17 AM EDT / 4:17 AM CDT
+    #   10:47 UTC = 5:47 AM EST / 4:47 AM CST, or 6:47 AM EDT / 5:47 AM CDT
+    #   12:17 UTC = 7:17 AM EST / 6:17 AM CST, or 8:17 AM EDT / 7:17 AM CDT
+    # Minutes are off the top of the hour, which is when GitHub drops runs.
+    - cron: '17 9 * * 1-5'
+    - cron: '47 10 * * 1-5'
+    - cron: '17 12 * * 1-5'
+  workflow_dispatch:
+
+# One run at a time. A later cron queues, then sees today's alert already
+# went out. cancel-in-progress stays false so a backup cannot kill the run
+# that is waiting for 8:45.
+concurrency:
+  group: orb-premarket
+  cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    # The earliest cron can wait until 8:45 AM ET for a bit over four hours,
+    # plus checkout and the scan. 360 is the hosted-runner maximum.
+    timeout-minutes: 360
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # A queued backup is pinned to the commit it was created with, which is
+      # before today's marker was pushed. Copy the marker from latest main
+      # without replacing this run's scanner.
+      - name: Read today's marker from main
+        run: |
+          git fetch --depth=1 origin main
+          if git show origin/main:orb_sent_on.txt > /tmp/orb_sent_on.txt 2>/dev/null; then
+            cp /tmp/orb_sent_on.txt orb_sent_on.txt
+          fi
+
+      - name: See if today's alert already went out
+        id: guard
+        run: |
+          python3 - << 'PY'
+          import os
+          from datetime import datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          from scanner_time import marker_matches_date
+          today = datetime.now(ZoneInfo("America/New_York")).date()
+          sent = marker_matches_date(Path("orb_sent_on.txt"), today)
+          if sent:
+              print(f"ORB alert already sent for {today.isoformat()}; not scanning again.")
+          else:
+              print(f"No ORB alert recorded for {today.isoformat()}.")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as handle:
+              handle.write(f"run={'false' if sent else 'true'}\n")
+          PY
+
       - name: Set up Python
+        if: steps.guard.outputs.run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Install dependencies
+        if: steps.guard.outputs.run == 'true'
         run: pip install --quiet yfinance pandas numpy
 
       - name: Run ORB scanner
+        if: steps.guard.outputs.run == 'true'
         env:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python3 orb_scanner.py --email
+
+      - name: Record that today's alert was sent
+        if: steps.guard.outputs.run == 'true'
+        run: bash scripts/publish_orb_marker.sh

@@ -464,6 +464,175 @@ def test_source_and_workflow_do_not_keep_the_old_claims():
     assert "+29%" not in source
     assert "0DTE" not in source
     workflow = Path(__file__).with_name(".github").joinpath("workflows", "orb_scanner.yml").read_text()
-    assert "0 13 * * 1-5" in workflow
-    assert "0 14 * * 1-5" in workflow
+    # Early UTC crons, off the top of the hour. The old :00 pair started after
+    # the window once GitHub's delay was included.
+    assert "17 9 * * 1-5" in workflow
+    assert "47 10 * * 1-5" in workflow
+    assert "17 12 * * 1-5" in workflow
+    assert "0 13 * * 1-5" not in workflow
+    assert "0 14 * * 1-5" not in workflow
+    assert "group: orb-premarket" in workflow
+    assert "cancel-in-progress: false" in workflow
+    assert "timeout-minutes: 360" in workflow
     assert "GMAIL_APP_PASSWORD" in workflow
+    assert "secrets.ALPACA" not in workflow
+    assert workflow.index("git show origin/main:orb_sent_on.txt") < workflow.index("marker_matches_date")
+
+
+def _wait_sum(start):
+    local = start.astimezone(ET)
+    target = local.replace(hour=8, minute=45, second=0, microsecond=0)
+    return (target - local).total_seconds()
+
+
+def test_scheduled_run_waits_for_new_york_time_then_emails_once(tmp_path):
+    marker = tmp_path / "orb_sent_on.txt"
+    sent = []
+
+    def drive(start):
+        state = {"now": start}
+
+        def sleep(seconds):
+            state["slept"] = state.get("slept", 0) + seconds
+            state["chunks"] = state.get("chunks", []) + [seconds]
+            state["now"] = state["now"] + timedelta(seconds=seconds)
+
+        def clock():
+            return state["now"]
+
+        def vix_for(today):
+            state["vix_at"] = state["now"]
+            return None, "below the band"
+
+        result = orb.run_scheduled(
+            start,
+            send=True,
+            sleep=sleep,
+            clock=clock,
+            marker_path=marker,
+            mailer=lambda html, subject: sent.append(subject) or True,
+            info_for=lambda ticker: (_ for _ in ()).throw(AssertionError(ticker)),
+            vix_for=vix_for,
+        )
+        return result, state
+
+    winter = utc(2026, 12, 3, 11, 0)  # 6:00 AM EST
+    result, state = drive(winter)
+    assert result["status"] == "vix"
+    assert state["slept"] == _wait_sum(winter)
+    assert max(state["chunks"]) <= 600
+    assert state["vix_at"].astimezone(ET).strftime("%H:%M") == "08:45"
+    assert state["vix_at"].astimezone(ET).utcoffset() == timedelta(hours=-5)
+    assert marker.read_text(encoding="utf-8").strip() == "2026-12-03"
+    assert sent == ["ORB: no trade, VIX filter"]
+
+    # Same New York day, still inside the window: no second email and no wait.
+    again = orb.run_scheduled(
+        et(2026, 12, 3, 9, 0),
+        send=True,
+        sleep=lambda seconds: (_ for _ in ()).throw(AssertionError("slept")),
+        marker_path=marker,
+        mailer=lambda html, subject: sent.append(subject) or True,
+        info_for=lambda ticker: (_ for _ in ()).throw(AssertionError(ticker)),
+        vix_for=lambda today: (_ for _ in ()).throw(AssertionError("vix")),
+    )
+    assert again["status"] == "already_sent"
+    assert again["emailed"] is False
+    assert sent == ["ORB: no trade, VIX filter"]
+
+    summer = utc(2026, 7, 15, 11, 0)  # 7:00 AM EDT, a different day
+    marker.unlink()
+    sent.clear()
+    result, state = drive(summer)
+    assert result["status"] == "vix"
+    assert state["slept"] == _wait_sum(summer)
+    assert state["slept"] < _wait_sum(winter)
+    assert state["vix_at"].astimezone(ET).strftime("%H:%M") == "08:45"
+    assert state["vix_at"].astimezone(ET).utcoffset() == timedelta(hours=-4)
+    assert marker.read_text(encoding="utf-8").strip() == "2026-07-15"
+
+
+def test_holiday_and_half_day_do_not_wait_and_a_second_run_stays_quiet(tmp_path):
+    marker = tmp_path / "orb_sent_on.txt"
+    sent = []
+
+    def mailer(html, subject):
+        sent.append(subject)
+        return True
+
+    holiday = orb.run_scheduled(
+        et(2026, 11, 26, 6, 0),
+        send=True,
+        sleep=lambda seconds: (_ for _ in ()).throw(AssertionError("slept")),
+        marker_path=marker,
+        mailer=mailer,
+        info_for=lambda ticker: (_ for _ in ()).throw(AssertionError(ticker)),
+    )
+    assert holiday["status"] == "holiday"
+    assert "holiday" in sent[0].lower()
+    assert marker.read_text(encoding="utf-8").strip() == "2026-11-26"
+
+    # Later cron the same morning must not send the holiday note again.
+    duplicate = orb.run_scheduled(
+        et(2026, 11, 26, 8, 50),
+        send=True,
+        sleep=lambda seconds: (_ for _ in ()).throw(AssertionError("slept")),
+        marker_path=marker,
+        mailer=mailer,
+        info_for=lambda ticker: (_ for _ in ()).throw(AssertionError(ticker)),
+    )
+    assert duplicate["status"] == "already_sent"
+    assert len(sent) == 1
+
+    # A late holiday used to say "scan stopped". It is still a holiday.
+    late = orb.run(
+        now=et(2026, 11, 26, 11, 0),
+        send=False,
+        info_for=lambda ticker: (_ for _ in ()).throw(AssertionError(ticker)),
+    )
+    assert late["status"] == "holiday"
+
+    marker.write_text("1999-01-01\n", encoding="utf-8")
+    sent.clear()
+    half = orb.run_scheduled(
+        et(2026, 11, 27, 6, 30),
+        send=True,
+        sleep=lambda seconds: (_ for _ in ()).throw(AssertionError("slept")),
+        marker_path=marker,
+        mailer=mailer,
+        info_for=lambda ticker: (_ for _ in ()).throw(AssertionError(ticker)),
+    )
+    assert half["status"] == "half_day"
+    assert marker.read_text(encoding="utf-8").strip() == "2026-11-27"
+
+
+def test_a_start_hours_before_the_window_does_not_hold_the_runner(tmp_path):
+    sent = []
+    result = orb.run_scheduled(
+        et(2026, 12, 3, 1, 0),
+        send=True,
+        sleep=lambda seconds: (_ for _ in ()).throw(AssertionError("slept")),
+        marker_path=tmp_path / "orb_sent_on.txt",
+        mailer=lambda html, subject: sent.append(subject) or True,
+        info_for=lambda ticker: (_ for _ in ()).throw(AssertionError(ticker)),
+    )
+    assert result["status"] == "too_early"
+    assert result["emailed"] is False
+    assert sent == []
+    assert not (tmp_path / "orb_sent_on.txt").exists()
+
+
+def test_inside_the_window_scans_without_waiting(tmp_path):
+    sent = []
+    result = orb.run_scheduled(
+        et(2026, 12, 3, 9, 0),
+        send=True,
+        sleep=lambda seconds: (_ for _ in ()).throw(AssertionError("slept")),
+        marker_path=tmp_path / "orb_sent_on.txt",
+        mailer=lambda html, subject: sent.append(subject) or True,
+        info_for=lambda ticker: (_ for _ in ()).throw(AssertionError(ticker)),
+        vix_for=lambda today: (None, "missing"),
+    )
+    assert result["status"] == "vix"
+    assert sent == ["ORB: no trade, VIX filter"]
+    assert (tmp_path / "orb_sent_on.txt").read_text(encoding="utf-8").strip() == "2026-12-03"

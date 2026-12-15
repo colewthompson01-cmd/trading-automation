@@ -5,6 +5,11 @@ orb_scanner.py — pre-market alert for a next-Friday call.
 This does not place orders. It emails at most one call idea, and only when
 the New York clock is between 8:45 and 9:25 AM on a full NYSE session.
 
+GitHub often starts the scheduled job hours early or hours late. main()
+waits until 8:45 AM ET when it woke up early, then scans. A date marker
+stops a second run from emailing again the same day. run() itself does
+not wait, so a direct call before 8:45 still sends nothing.
+
 The entry is not the premarket price. The email tells you to mark the
 9:30–9:45 AM ET high and low, buy only on a break of that high, and stop
 at that low, with a flat exit at 11:00 AM ET.
@@ -36,9 +41,12 @@ from datetime import date, datetime, timedelta, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from html import escape
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import yfinance as yf
+
+from scanner_time import marker_matches_date, wait_until_local
 
 ET = ZoneInfo("America/New_York")
 
@@ -132,6 +140,23 @@ def as_et(now):
     if now.tzinfo is None:
         return now.replace(tzinfo=ET)
     return now.astimezone(ET)
+
+
+def marker_file():
+    return Path(__file__).resolve().with_name("orb_sent_on.txt")
+
+
+def alert_already_sent(today, path):
+    return marker_matches_date(path, today)
+
+
+def record_alert_sent(today, path):
+    Path(path).write_text(today.isoformat() + "\n", encoding="utf-8")
+
+
+def wait_until_window(now, sleep=None, clock=None):
+    """Block until 8:45 AM ET. A start past the wait cap comes back unchanged."""
+    return wait_until_local(now, 8, 45, ET, sleep=sleep, clock=clock)
 
 
 def window_status(now):
@@ -740,9 +765,12 @@ def run(now=None, *, send=False, mailer=None, info_for=None, expirations_for=Non
         calls_for=None, vix_for=None):
     """Scan once. Returns a result dict and optionally sends one email.
 
-    Before 8:45 AM ET the early UTC cron is expected. That path does not email.
-    After 9:25 AM ET the scan stops and does email, so a late Actions run is
-    visible and does not describe the live price as a gap.
+    A holiday, half-day, weekend, or unknown date emails that reason and does
+    not fetch quotes, whatever the clock says. On a full session, before
+    8:45 AM ET this does not email. The scheduled entry point waits until
+    8:45 first; a direct call does not. After 9:25 AM ET the scan stops and
+    does email, so a late Actions run is visible and does not describe the
+    live price as a gap.
     """
     now = as_et(now or datetime.now(ET))
     today = now.date()
@@ -783,22 +811,9 @@ def run(now=None, *, send=False, mailer=None, info_for=None, expirations_for=Non
         }
 
     print(f"ORB scanner {now.strftime('%Y-%m-%d %H:%M ET')}")
-    window = window_status(now)
-    if window == "too_early":
-        print("  before 8:45 AM ET — this cron slot is the early one, no email")
-        return finish(
-            "too_early",
-            "ORB: before the scan window",
-            "The scan window is 8:45–9:25 AM ET.",
-            notify=False,
-        )
-    if window == "too_late":
-        return finish(
-            "too_late",
-            "ORB: scan stopped after 9:25 AM ET",
-            "No trade. A price after 9:25 AM ET is not a premarket gap, and this alert will not use it.",
-        )
-
+    # Closed sessions are decided before the clock. An early holiday job can
+    # say so immediately instead of waiting until 8:45 or, after 9:25, sending
+    # the "scan stopped" note for a day that was never going to trade.
     session = session_status(today)
     if session == "holiday":
         return finish(
@@ -826,6 +841,22 @@ def run(now=None, *, send=False, mailer=None, info_for=None, expirations_for=Non
                 f"{today.isoformat()} is outside the NYSE calendar loaded through "
                 f"{CALENDAR_THROUGH.isoformat()}. The scan stops instead of assuming a normal session."
             ),
+        )
+
+    window = window_status(now)
+    if window == "too_early":
+        print("  before 8:45 AM ET — no email")
+        return finish(
+            "too_early",
+            "ORB: before the scan window",
+            "The scan window is 8:45–9:25 AM ET.",
+            notify=False,
+        )
+    if window == "too_late":
+        return finish(
+            "too_late",
+            "ORB: scan stopped after 9:25 AM ET",
+            "No trade. A price after 9:25 AM ET is not a premarket gap, and this alert will not use it.",
         )
 
     vix_val, vix_err = vix_for(today)
@@ -892,10 +923,48 @@ def run(now=None, *, send=False, mailer=None, info_for=None, expirations_for=Non
     )
 
 
+def _already_sent_result(today):
+    detail = f"An alert for {today.isoformat()} was already sent."
+    print(f"  already_sent: {detail}")
+    return {
+        "status": "already_sent",
+        "headline": "ORB: alert already sent today",
+        "detail": detail,
+        "html": None,
+        "subject": None,
+        "emailed": False,
+        "trade": None,
+        "held_back": [],
+        "skips": [],
+    }
+
+
+def run_scheduled(now=None, *, send=False, sleep=None, clock=None, marker_path=None,
+                  **run_kwargs):
+    """Wait until the scan window when needed, then scan once per New York day.
+
+    A holiday, half-day, weekend, or unknown date does not wait: that email
+    goes out as soon as the job starts, and the marker keeps the later crons
+    quiet. A start more than a few hours early does not wait either.
+    """
+    now = as_et(now or datetime.now(ET))
+    path = Path(marker_path) if marker_path is not None else marker_file()
+    if alert_already_sent(now.date(), path):
+        return _already_sent_result(now.date())
+    if session_status(now.date()) == "open" and window_status(now) == "too_early":
+        now = wait_until_window(now, sleep=sleep, clock=clock)
+        if alert_already_sent(now.date(), path):
+            return _already_sent_result(now.date())
+    result = run(now=now, send=send, **run_kwargs)
+    if result.get("emailed"):
+        record_alert_sent(as_et(now).date(), path)
+    return result
+
+
 def main(argv=None):
     argv = list(sys.argv[1:] if argv is None else argv)
     send = "--email" in argv
-    run(send=send)
+    run_scheduled(send=send)
 
 
 if __name__ == "__main__":
