@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-17T10:39:09-06:00",
+  "generated_at": "2026-12-17T11:17:00-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 20.9,
-    "vix_chg": -2.87,
-    "futures_pct": 3.54,
-    "futures_price": 7219.2,
-    "spy_price": 714.91,
-    "spy_premkt": 2.69,
-    "spy_rsi": 43.2
+    "vix": 20.84,
+    "vix_chg": -2.93,
+    "futures_pct": 3.83,
+    "futures_price": 7239.2,
+    "spy_price": 715.22,
+    "spy_premkt": 2.74,
+    "spy_rsi": 43.4
   },
   "cross": {
     "10Y Yield": {
-      "price": 4.97,
-      "pct": 1.55
+      "price": 4.98,
+      "pct": 1.68
     },
     "DXY": {
-      "price": 106.18,
-      "pct": -0.41
+      "price": 106.13,
+      "pct": -0.46
     },
     "Oil (WTI)": {
-      "price": 80.84,
-      "pct": 3.19
+      "price": 81.01,
+      "pct": 3.41
     },
     "Gold": {
-      "price": 3692.2,
-      "pct": 1.47
+      "price": 3707.3,
+      "pct": 1.88
     },
     "Bitcoin": {
-      "price": 45670.03,
-      "pct": 3.82
+      "price": 46062.43,
+      "pct": 4.71
     }
   },
   "sectors": {
-    "Tech": 4.63,
-    "Financials": 1.52,
-    "Energy": 2.36,
-    "Healthcare": 0.62,
-    "Comms": 1.99,
-    "Industrials": 1.96
+    "Tech": 4.7,
+    "Financials": 1.55,
+    "Energy": 2.45,
+    "Healthcare": 0.64,
+    "Comms": 1.88,
+    "Industrials": 1.95
   },
   "catalysts": [],
   "go_signals": [],
