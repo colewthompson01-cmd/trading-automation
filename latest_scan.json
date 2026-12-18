@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-17T11:17:00-06:00",
+  "generated_at": "2026-12-18T10:17:51-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 20.84,
-    "vix_chg": -2.93,
-    "futures_pct": 3.83,
-    "futures_price": 7239.2,
-    "spy_price": 715.22,
-    "spy_premkt": 2.74,
-    "spy_rsi": 43.4
+    "vix": 18.39,
+    "vix_chg": -1.99,
+    "futures_pct": 2.08,
+    "futures_price": 7345.8,
+    "spy_price": 725.69,
+    "spy_premkt": 0.91,
+    "spy_rsi": 46.6
   },
   "cross": {
     "10Y Yield": {
-      "price": 4.98,
-      "pct": 1.68
+      "price": 4.99,
+      "pct": 0.32
     },
     "DXY": {
-      "price": 106.13,
-      "pct": -0.46
+      "price": 106.39,
+      "pct": 0.32
     },
     "Oil (WTI)": {
-      "price": 81.01,
-      "pct": 3.41
+      "price": 81.26,
+      "pct": -0.31
     },
     "Gold": {
-      "price": 3707.3,
-      "pct": 1.88
+      "price": 3654.3,
+      "pct": -2.15
     },
     "Bitcoin": {
-      "price": 46062.43,
-      "pct": 4.71
+      "price": 45275.62,
+      "pct": 1.12
     }
   },
   "sectors": {
-    "Tech": 4.7,
-    "Financials": 1.55,
-    "Energy": 2.45,
-    "Healthcare": 0.64,
-    "Comms": 1.88,
-    "Industrials": 1.95
+    "Tech": 0.85,
+    "Financials": 1.59,
+    "Energy": 2.2,
+    "Healthcare": 0.39,
+    "Comms": 2.46,
+    "Industrials": 1.48
   },
   "catalysts": [],
   "go_signals": [],
@@ -47,123 +47,123 @@
   "all_results": [
     {
       "ticker": "NVDA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.2,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "TSLA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 5.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "META",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "AMZN",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.7,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "MU",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 1.9,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "NFLX",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.7,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "MSTR",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
-    },
-    {
-      "ticker": "HOOD",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
-    },
-    {
-      "ticker": "QQQ",
       "direction": "CALL",
-      "conviction": 2.8,
+      "conviction": 2.5,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
+      "ticker": "HOOD",
+      "direction": "CALL",
+      "conviction": 4.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
+    },
+    {
+      "ticker": "QQQ",
+      "direction": "CALL",
+      "conviction": 3.7,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
+    },
+    {
       "ticker": "PLTR",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "CRWD",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 5.2,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "ARM",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 3.4,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "COIN",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 3.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "SMCI",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "UVXY",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 3.8,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     }
   ]
 }
