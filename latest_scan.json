@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-22T11:35:23-06:00",
+  "generated_at": "2026-12-22T12:03:47-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 18.1,
-    "vix_chg": 1.1,
-    "futures_pct": -0.88,
-    "futures_price": 7349.2,
-    "spy_price": 724.92,
-    "spy_premkt": -0.9,
-    "spy_rsi": 44.9
+    "vix": 17.67,
+    "vix_chg": 0.67,
+    "futures_pct": -0.74,
+    "futures_price": 7360.0,
+    "spy_price": 726.3,
+    "spy_premkt": -0.71,
+    "spy_rsi": 45.5
   },
   "cross": {
     "10Y Yield": {
       "price": 5.01,
-      "pct": -0.06
+      "pct": 0.02
     },
     "DXY": {
-      "price": 106.16,
-      "pct": -0.0
+      "price": 106.14,
+      "pct": -0.02
     },
     "Oil (WTI)": {
-      "price": 84.21,
-      "pct": 2.77
+      "price": 84.27,
+      "pct": 2.84
     },
     "Gold": {
-      "price": 3606.6,
-      "pct": -0.81
+      "price": 3604.9,
+      "pct": -0.85
     },
     "Bitcoin": {
-      "price": 44978.86,
-      "pct": -0.01
+      "price": 45050.47,
+      "pct": 0.15
     }
   },
   "sectors": {
-    "Tech": -3.09,
-    "Financials": 0.08,
-    "Energy": 1.31,
-    "Healthcare": 0.25,
-    "Comms": 0.26,
-    "Industrials": -0.59
+    "Tech": -2.8,
+    "Financials": 0.17,
+    "Energy": 1.37,
+    "Healthcare": 0.42,
+    "Comms": 0.46,
+    "Industrials": -0.45
   },
   "catalysts": [
     "Fed rate decision / FOMC"
@@ -114,7 +114,7 @@
     {
       "ticker": "QQQ",
       "direction": "PUT",
-      "conviction": 4.9,
+      "conviction": 4.5,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
