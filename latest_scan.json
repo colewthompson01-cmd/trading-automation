@@ -1,91 +1,76 @@
 {
-  "generated_at": "2026-12-22T12:03:47-06:00",
+  "generated_at": "2026-12-23T11:23:43-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 17.67,
-    "vix_chg": 0.67,
-    "futures_pct": -0.74,
-    "futures_price": 7360.0,
-    "spy_price": 726.3,
-    "spy_premkt": -0.71,
-    "spy_rsi": 45.5
+    "vix": 16.33,
+    "vix_chg": -0.67,
+    "futures_pct": 0.25,
+    "futures_price": 7402.0,
+    "spy_price": null,
+    "spy_premkt": 0,
+    "spy_rsi": null
   },
   "cross": {
-    "10Y Yield": {
-      "price": 5.01,
-      "pct": 0.02
-    },
-    "DXY": {
-      "price": 106.14,
-      "pct": -0.02
-    },
     "Oil (WTI)": {
-      "price": 84.27,
-      "pct": 2.84
+      "price": 81.67,
+      "pct": -3.17
     },
     "Gold": {
-      "price": 3604.9,
-      "pct": -0.85
+      "price": 3613.0,
+      "pct": 0.16
     },
     "Bitcoin": {
-      "price": 45050.47,
-      "pct": 0.15
+      "price": 46913.2,
+      "pct": -2.23
     }
   },
-  "sectors": {
-    "Tech": -2.8,
-    "Financials": 0.17,
-    "Energy": 1.37,
-    "Healthcare": 0.42,
-    "Comms": 0.46,
-    "Industrials": -0.45
-  },
+  "sectors": {},
   "catalysts": [
-    "Fed rate decision / FOMC"
+    "CPI inflation data"
   ],
   "go_signals": [],
   "watch_signals": [],
   "all_results": [
     {
       "ticker": "NVDA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 9.5,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "TSLA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 8.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "META",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 10.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "AMZN",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 10.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "MU",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 9.5,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "NFLX",
@@ -113,10 +98,10 @@
     },
     {
       "ticker": "QQQ",
-      "direction": "PUT",
-      "conviction": 4.5,
+      "direction": "CALL",
+      "conviction": 9.5,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
