@@ -1,28 +1,28 @@
 {
-  "generated_at": "2026-12-23T11:23:43-06:00",
+  "generated_at": "2026-12-23T12:00:13-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 16.33,
-    "vix_chg": -0.67,
-    "futures_pct": 0.25,
-    "futures_price": 7402.0,
+    "vix": 16.11,
+    "vix_chg": -0.89,
+    "futures_pct": 0.44,
+    "futures_price": 7415.8,
     "spy_price": null,
     "spy_premkt": 0,
     "spy_rsi": null
   },
   "cross": {
     "Oil (WTI)": {
-      "price": 81.67,
-      "pct": -3.17
+      "price": 81.33,
+      "pct": -3.57
     },
     "Gold": {
-      "price": 3613.0,
-      "pct": 0.16
+      "price": 3623.2,
+      "pct": 0.44
     },
     "Bitcoin": {
-      "price": 46913.2,
-      "pct": -2.23
+      "price": 46881.21,
+      "pct": -2.3
     }
   },
   "sectors": {},
@@ -99,7 +99,7 @@
     {
       "ticker": "QQQ",
       "direction": "CALL",
-      "conviction": 9.5,
+      "conviction": 8.0,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
