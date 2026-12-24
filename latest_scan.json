@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24T11:18:48-06:00",
+  "generated_at": "2026-12-24T11:51:03-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 14.88,
-    "vix_chg": -0.8,
-    "futures_pct": 0.75,
-    "futures_price": 7497.0,
-    "spy_price": 740.04,
-    "spy_premkt": 0.76,
-    "spy_rsi": 56.5
+    "vix": 14.95,
+    "vix_chg": -0.73,
+    "futures_pct": 0.64,
+    "futures_price": 7489.2,
+    "spy_price": 739.46,
+    "spy_premkt": 0.68,
+    "spy_rsi": 56.3
   },
   "cross": {
     "10Y Yield": {
@@ -17,29 +17,29 @@
       "pct": 0.08
     },
     "DXY": {
-      "price": 106.07,
-      "pct": -0.29
+      "price": 106.05,
+      "pct": -0.3
     },
     "Oil (WTI)": {
-      "price": 80.99,
-      "pct": -0.37
+      "price": 80.92,
+      "pct": -0.46
     },
     "Gold": {
-      "price": 3646.6,
-      "pct": 0.77
+      "price": 3648.2,
+      "pct": 0.82
     },
     "Bitcoin": {
-      "price": 49842.3,
-      "pct": 6.05
+      "price": 49685.98,
+      "pct": 5.72
     }
   },
   "sectors": {
-    "Tech": 0.64,
-    "Financials": 0.93,
-    "Energy": 0.88,
-    "Healthcare": 0.78,
-    "Comms": 1.05,
-    "Industrials": 0.76
+    "Tech": 0.4,
+    "Financials": 0.86,
+    "Energy": 0.79,
+    "Healthcare": 0.85,
+    "Comms": 1.13,
+    "Industrials": 0.62
   },
   "catalysts": [],
   "go_signals": [],
@@ -80,9 +80,9 @@
     {
       "ticker": "MU",
       "direction": "CALL",
-      "conviction": 6.9,
+      "conviction": 5.3,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
@@ -128,9 +128,9 @@
     {
       "ticker": "CRWD",
       "direction": "CALL",
-      "conviction": 6.4,
+      "conviction": 6.8,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
@@ -144,7 +144,7 @@
     {
       "ticker": "COIN",
       "direction": "CALL",
-      "conviction": 4.9,
+      "conviction": 5.5,
       "tier": "NO",
       "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
