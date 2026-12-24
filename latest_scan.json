@@ -1,156 +1,169 @@
 {
-  "generated_at": "2026-12-23T12:00:13-06:00",
+  "generated_at": "2026-12-24T11:18:48-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 16.11,
-    "vix_chg": -0.89,
-    "futures_pct": 0.44,
-    "futures_price": 7415.8,
-    "spy_price": null,
-    "spy_premkt": 0,
-    "spy_rsi": null
+    "vix": 14.88,
+    "vix_chg": -0.8,
+    "futures_pct": 0.75,
+    "futures_price": 7497.0,
+    "spy_price": 740.04,
+    "spy_premkt": 0.76,
+    "spy_rsi": 56.5
   },
   "cross": {
+    "10Y Yield": {
+      "price": 5.03,
+      "pct": 0.08
+    },
+    "DXY": {
+      "price": 106.07,
+      "pct": -0.29
+    },
     "Oil (WTI)": {
-      "price": 81.33,
-      "pct": -3.57
+      "price": 80.99,
+      "pct": -0.37
     },
     "Gold": {
-      "price": 3623.2,
-      "pct": 0.44
+      "price": 3646.6,
+      "pct": 0.77
     },
     "Bitcoin": {
-      "price": 46881.21,
-      "pct": -2.3
+      "price": 49842.3,
+      "pct": 6.05
     }
   },
-  "sectors": {},
-  "catalysts": [
-    "CPI inflation data"
-  ],
+  "sectors": {
+    "Tech": 0.64,
+    "Financials": 0.93,
+    "Energy": 0.88,
+    "Healthcare": 0.78,
+    "Comms": 1.05,
+    "Industrials": 0.76
+  },
+  "catalysts": [],
   "go_signals": [],
   "watch_signals": [],
   "all_results": [
     {
       "ticker": "NVDA",
       "direction": "CALL",
-      "conviction": 9.5,
+      "conviction": 5.8,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
       "ticker": "TSLA",
       "direction": "CALL",
-      "conviction": 8.0,
+      "conviction": 5.4,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
       "ticker": "META",
       "direction": "CALL",
-      "conviction": 10.0,
+      "conviction": 5.4,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
       "ticker": "AMZN",
       "direction": "CALL",
-      "conviction": 10.0,
+      "conviction": 4.8,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
       "ticker": "MU",
       "direction": "CALL",
-      "conviction": 9.5,
+      "conviction": 6.9,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
       "ticker": "NFLX",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 5.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "MSTR",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.6,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "HOOD",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "QQQ",
       "direction": "CALL",
-      "conviction": 8.0,
+      "conviction": 5.0,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
       "ticker": "PLTR",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 5.4,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "CRWD",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 6.4,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "ARM",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 3.5,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "COIN",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.9,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "SMCI",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 5.3,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "UVXY",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "CALL",
+      "conviction": 4.0,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f VIX LOW REGIME BLOCK \u26a0\ufe0f GATE FAIL \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     }
   ]
 }
