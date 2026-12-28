@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-28T14:51:23-06:00",
+  "generated_at": "2026-12-28T15:36:51-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 15.49,
-    "vix_chg": 0.67,
+    "vix": 15.43,
+    "vix_chg": 0.61,
     "futures_pct": 0,
-    "futures_price": 7481.0,
-    "spy_price": 737.9,
-    "spy_premkt": -0.31,
-    "spy_rsi": 59.1
+    "futures_price": 7483.5,
+    "spy_price": 738.92,
+    "spy_premkt": -0.18,
+    "spy_rsi": 59.5
   },
   "cross": {
     "10Y Yield": {
@@ -17,17 +17,17 @@
       "pct": 0.16
     },
     "Bitcoin": {
-      "price": 48573.73,
-      "pct": -1.35
+      "price": 48727.69,
+      "pct": -1.03
     }
   },
   "sectors": {
-    "Tech": -0.32,
-    "Financials": -0.29,
-    "Energy": 0.19,
-    "Healthcare": -0.12,
-    "Comms": -0.97,
-    "Industrials": -0.19
+    "Tech": -0.13,
+    "Financials": -0.21,
+    "Energy": 0.35,
+    "Healthcare": -0.07,
+    "Comms": -0.87,
+    "Industrials": 0.0
   },
   "catalysts": [],
   "go_signals": [],
@@ -44,9 +44,9 @@
     {
       "ticker": "TSLA",
       "direction": "PUT",
-      "conviction": 2.9,
+      "conviction": 3.3,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
