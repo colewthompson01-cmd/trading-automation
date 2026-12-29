@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-29T12:05:48-06:00",
+  "generated_at": "2026-12-29T12:57:25-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 15.76,
-    "vix_chg": 0.33,
-    "futures_pct": -0.34,
-    "futures_price": 7454.5,
-    "spy_price": 735.8,
-    "spy_premkt": -0.38,
-    "spy_rsi": 56.6
+    "vix": 16.0,
+    "vix_chg": 0.57,
+    "futures_pct": -0.52,
+    "futures_price": 7441.5,
+    "spy_price": 735.26,
+    "spy_premkt": -0.45,
+    "spy_rsi": 56.3
   },
   "cross": {
     "10Y Yield": {
       "price": 5.06,
-      "pct": 0.48
+      "pct": 0.52
     },
     "DXY": {
-      "price": 106.73,
-      "pct": 0.31
+      "price": 106.77,
+      "pct": 0.34
     },
     "Oil (WTI)": {
-      "price": 79.23,
-      "pct": -0.83
+      "price": 79.01,
+      "pct": -1.1
     },
     "Gold": {
-      "price": 3562.6,
-      "pct": -1.12
+      "price": 3560.5,
+      "pct": -1.18
     },
     "Bitcoin": {
-      "price": 47943.78,
+      "price": 47939.47,
       "pct": -2.09
     }
   },
   "sectors": {
-    "Tech": -0.58,
-    "Financials": -0.13,
-    "Energy": 1.24,
-    "Healthcare": -0.02,
-    "Comms": -0.74,
-    "Industrials": -0.42
+    "Tech": -0.65,
+    "Financials": -0.19,
+    "Energy": 1.15,
+    "Healthcare": 0.04,
+    "Comms": -0.92,
+    "Industrials": -0.52
   },
   "catalysts": [],
   "go_signals": [],
@@ -112,9 +112,9 @@
     {
       "ticker": "QQQ",
       "direction": "PUT",
-      "conviction": 4.9,
+      "conviction": 7.1,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f YIELD VETO \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
