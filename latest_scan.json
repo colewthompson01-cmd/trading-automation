@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-30T11:42:07-06:00",
+  "generated_at": "2026-12-30T12:35:13-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 16.32,
-    "vix_chg": 0.77,
+    "vix": 16.91,
+    "vix_chg": 1.36,
     "futures_pct": 0,
     "futures_price": null,
-    "spy_price": 731.16,
-    "spy_premkt": -0.69,
-    "spy_rsi": 54.1
+    "spy_price": 729.81,
+    "spy_premkt": -0.88,
+    "spy_rsi": 53.4
   },
   "cross": {
     "10Y Yield": {
       "price": 5.06,
-      "pct": -0.04
+      "pct": -0.08
     },
     "DXY": {
-      "price": 106.97,
-      "pct": 0.15
+      "price": 106.95,
+      "pct": 0.13
     },
     "Bitcoin": {
-      "price": 48560.69,
-      "pct": 1.1
+      "price": 48357.8,
+      "pct": 0.68
     }
   },
   "sectors": {
-    "Tech": -0.31,
-    "Financials": -0.78,
-    "Energy": -0.69,
-    "Healthcare": -0.32,
-    "Comms": -1.12,
-    "Industrials": -0.79
+    "Tech": -0.68,
+    "Financials": -0.75,
+    "Energy": -0.74,
+    "Healthcare": -0.35,
+    "Comms": -1.34,
+    "Industrials": -0.82
   },
   "catalysts": [],
   "go_signals": [],
@@ -42,7 +42,7 @@
       "direction": "PUT",
       "conviction": 3.2,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE",
       "has_0dte": true
     },
     {
@@ -50,15 +50,15 @@
       "direction": "PUT",
       "conviction": 3.6,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE",
       "has_0dte": true
     },
     {
       "ticker": "META",
       "direction": "PUT",
-      "conviction": 2.7,
+      "conviction": 3.1,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE",
       "has_0dte": true
     },
     {
@@ -66,7 +66,7 @@
       "direction": "PUT",
       "conviction": 2.1,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS",
       "has_0dte": true
     },
     {
@@ -74,7 +74,7 @@
       "direction": "PUT",
       "conviction": 4.1,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE",
       "has_0dte": true
     },
     {
@@ -106,7 +106,7 @@
       "direction": "PUT",
       "conviction": 4.0,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE",
       "has_0dte": true
     },
     {
