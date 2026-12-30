@@ -1,45 +1,37 @@
 {
-  "generated_at": "2026-12-29T12:57:25-06:00",
+  "generated_at": "2026-12-30T11:42:07-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
-    "vix": 16.0,
-    "vix_chg": 0.57,
-    "futures_pct": -0.52,
-    "futures_price": 7441.5,
-    "spy_price": 735.26,
-    "spy_premkt": -0.45,
-    "spy_rsi": 56.3
+    "vix": 16.32,
+    "vix_chg": 0.77,
+    "futures_pct": 0,
+    "futures_price": null,
+    "spy_price": 731.16,
+    "spy_premkt": -0.69,
+    "spy_rsi": 54.1
   },
   "cross": {
     "10Y Yield": {
       "price": 5.06,
-      "pct": 0.52
+      "pct": -0.04
     },
     "DXY": {
-      "price": 106.77,
-      "pct": 0.34
-    },
-    "Oil (WTI)": {
-      "price": 79.01,
-      "pct": -1.1
-    },
-    "Gold": {
-      "price": 3560.5,
-      "pct": -1.18
+      "price": 106.97,
+      "pct": 0.15
     },
     "Bitcoin": {
-      "price": 47939.47,
-      "pct": -2.09
+      "price": 48560.69,
+      "pct": 1.1
     }
   },
   "sectors": {
-    "Tech": -0.65,
-    "Financials": -0.19,
-    "Energy": 1.15,
-    "Healthcare": 0.04,
-    "Comms": -0.92,
-    "Industrials": -0.52
+    "Tech": -0.31,
+    "Financials": -0.78,
+    "Energy": -0.69,
+    "Healthcare": -0.32,
+    "Comms": -1.12,
+    "Industrials": -0.79
   },
   "catalysts": [],
   "go_signals": [],
@@ -47,43 +39,43 @@
   "all_results": [
     {
       "ticker": "NVDA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 3.2,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "TSLA",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 3.6,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "META",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 2.7,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "AMZN",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 2.1,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f MIXED SIGNALS \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "MU",
-      "direction": "\u2014",
-      "conviction": 0,
-      "tier": "\u2014",
-      "go_nogo": "\u2014",
-      "has_0dte": false
+      "direction": "PUT",
+      "conviction": 4.1,
+      "tier": "NO",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
+      "has_0dte": true
     },
     {
       "ticker": "NFLX",
@@ -112,9 +104,9 @@
     {
       "ticker": "QQQ",
       "direction": "PUT",
-      "conviction": 7.1,
+      "conviction": 4.0,
       "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f YIELD VETO \u26a0\ufe0f FOMC DAY",
+      "go_nogo": "NO TRADE \u26a0\ufe0f FOMC DAY",
       "has_0dte": true
     },
     {
