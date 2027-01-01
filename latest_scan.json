@@ -1,944 +1,163 @@
 {
-  "generated_at": "2026-12-31T12:56:16-06:00",
+  "generated_at": "2027-01-01T12:16:16-06:00",
   "go_count": 0,
-  "watch_count": 7,
+  "watch_count": 0,
   "market": {
-    "vix": 18.64,
-    "vix_chg": 1.82,
+    "vix": 17.69,
+    "vix_chg": 0.87,
     "futures_pct": 0,
     "futures_price": null,
-    "spy_price": 720.69,
-    "spy_premkt": -1.22,
-    "spy_rsi": 60.0
+    "spy_price": 722.47,
+    "spy_premkt": -0.98,
+    "spy_rsi": 61.7
   },
   "cross": {
     "10Y Yield": {
-      "price": 5.21,
-      "pct": 2.97
+      "price": 5.2,
+      "pct": 2.85
     },
     "DXY": {
-      "price": 107.42,
-      "pct": 0.39
+      "price": 107.44,
+      "pct": 0.41
     },
     "Bitcoin": {
-      "price": 49113.27,
-      "pct": -1.65
+      "price": 49005.76,
+      "pct": -0.64
     }
   },
   "sectors": {
-    "Tech": -1.77,
-    "Financials": -1.06,
-    "Energy": -0.05,
-    "Healthcare": -0.84,
-    "Comms": -1.14,
-    "Industrials": -1.72
+    "Tech": -1.37,
+    "Financials": -0.96,
+    "Energy": 0.11,
+    "Healthcare": -0.58,
+    "Comms": -0.51,
+    "Industrials": -1.49
   },
-  "catalysts": [],
-  "go_signals": [],
-  "watch_signals": [
-    {
-      "ticker": "TSLA",
-      "direction": "PUT",
-      "conviction": 6.2,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "price": 386.42,
-      "premkt": -0.05,
-      "intraday": -0.24,
-      "exp_date": "2026-12-31",
-      "signals": [
-        {
-          "label": "S&P Futures",
-          "value": "+0.00%",
-          "vote": 0
-        },
-        {
-          "label": "Intraday Move",
-          "value": "-0.24%",
-          "vote": -1
-        },
-        {
-          "label": "VIX Direction",
-          "value": "+1.82",
-          "vote": -1
-        },
-        {
-          "label": "10Y Yield",
-          "value": "+2.97%",
-          "vote": -1
-        },
-        {
-          "label": "DXY",
-          "value": "+0.39%",
-          "vote": -1
-        },
-        {
-          "label": "News Sentiment",
-          "value": "NEUTRAL",
-          "vote": 0
-        },
-        {
-          "label": "Sector Pulse",
-          "value": "0 up / 6 dn",
-          "vote": -1
-        },
-        {
-          "label": "RSI (14)",
-          "value": "77.9",
-          "vote": -1
-        },
-        {
-          "label": "BB %B",
-          "value": "0.58",
-          "vote": 0
-        },
-        {
-          "label": "VIX IVR",
-          "value": "20th pctile",
-          "vote": 1
-        },
-        {
-          "label": "Put/Call Ratio",
-          "value": "2.10",
-          "vote": -1
-        },
-        {
-          "label": "Gap ATR",
-          "value": "-0.01x ATR (small)",
-          "vote": 0
-        }
-      ],
-      "chain": [
-        {
-          "strike": 385.0,
-          "lastPrice": 0.67,
-          "bid": 0.66,
-          "ask": 0.68,
-          "volume": 132266,
-          "openInterest": 5098,
-          "iv": 15.7
-        },
-        {
-          "strike": 382.5,
-          "lastPrice": 0.18,
-          "bid": 0.17,
-          "ask": 0.18,
-          "volume": 77670,
-          "openInterest": 1993,
-          "iv": 16.2
-        },
-        {
-          "strike": 380.0,
-          "lastPrice": 0.06,
-          "bid": 0.06,
-          "ask": 0.07,
-          "volume": 48956,
-          "openInterest": 3979,
-          "iv": 18.8
-        },
-        {
-          "strike": 377.5,
-          "lastPrice": 0.01,
-          "bid": 0.01,
-          "ask": 0.03,
-          "volume": 11001,
-          "openInterest": 1555,
-          "iv": 21.5
-        }
-      ],
-      "recommended": {
-        "strike": 385.0,
-        "direction": "PUT",
-        "limit": 0.67,
-        "cost_per_contract": 67.0,
-        "stop": 0.34,
-        "target_50": 1.01,
-        "target_100": 1.34
-      }
-    },
-    {
-      "ticker": "QQQ",
-      "direction": "PUT",
-      "conviction": 6.2,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "price": 659.35,
-      "premkt": -0.19,
-      "intraday": -1.35,
-      "exp_date": "2026-12-31",
-      "signals": [
-        {
-          "label": "S&P Futures",
-          "value": "+0.00%",
-          "vote": 0
-        },
-        {
-          "label": "Intraday Move",
-          "value": "-1.35%",
-          "vote": -1
-        },
-        {
-          "label": "VIX Direction",
-          "value": "+1.82",
-          "vote": -1
-        },
-        {
-          "label": "10Y Yield",
-          "value": "+2.97%",
-          "vote": -1
-        },
-        {
-          "label": "DXY",
-          "value": "+0.39%",
-          "vote": -1
-        },
-        {
-          "label": "News Sentiment",
-          "value": "NEUTRAL",
-          "vote": 0
-        },
-        {
-          "label": "Sector Pulse",
-          "value": "0 up / 6 dn",
-          "vote": -1
-        },
-        {
-          "label": "RSI (14)",
-          "value": "62.0",
-          "vote": -1
-        },
-        {
-          "label": "BB %B",
-          "value": "0.52",
-          "vote": 0
-        },
-        {
-          "label": "VIX IVR",
-          "value": "20th pctile",
-          "vote": 1
-        },
-        {
-          "label": "Put/Call Ratio",
-          "value": "2.10",
-          "vote": -1
-        },
-        {
-          "label": "Gap ATR",
-          "value": "-0.09x ATR (small)",
-          "vote": 0
-        }
-      ],
-      "chain": [
-        {
-          "strike": 659.0,
-          "lastPrice": 0.85,
-          "bid": 0.85,
-          "ask": 0.86,
-          "volume": 233254,
-          "openInterest": 4945,
-          "iv": 7.7
-        },
-        {
-          "strike": 660.0,
-          "lastPrice": 1.28,
-          "bid": 1.28,
-          "ask": 1.29,
-          "volume": 248464,
-          "openInterest": 14006,
-          "iv": 7.1
-        },
-        {
-          "strike": 658.0,
-          "lastPrice": 0.56,
-          "bid": 0.53,
-          "ask": 0.55,
-          "volume": 234317,
-          "openInterest": 3248,
-          "iv": 8.2
-        },
-        {
-          "strike": 657.0,
-          "lastPrice": 0.35,
-          "bid": 0.34,
-          "ask": 0.35,
-          "volume": 194094,
-          "openInterest": 2574,
-          "iv": 8.7
-        }
-      ],
-      "recommended": {
-        "strike": 659.0,
-        "direction": "PUT",
-        "limit": 0.85,
-        "cost_per_contract": 85.0,
-        "stop": 0.42,
-        "target_50": 1.27,
-        "target_100": 1.7
-      }
-    },
-    {
-      "ticker": "ARM",
-      "direction": "PUT",
-      "conviction": 6.2,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "price": 170.52,
-      "premkt": -1.33,
-      "intraday": -1.47,
-      "exp_date": "2026-12-31",
-      "signals": [
-        {
-          "label": "S&P Futures",
-          "value": "+0.00%",
-          "vote": 0
-        },
-        {
-          "label": "Intraday Move",
-          "value": "-1.47%",
-          "vote": -1
-        },
-        {
-          "label": "VIX Direction",
-          "value": "+1.82",
-          "vote": -1
-        },
-        {
-          "label": "10Y Yield",
-          "value": "+2.97%",
-          "vote": -1
-        },
-        {
-          "label": "DXY",
-          "value": "+0.39%",
-          "vote": -1
-        },
-        {
-          "label": "News Sentiment",
-          "value": "NEUTRAL",
-          "vote": 0
-        },
-        {
-          "label": "Sector Pulse",
-          "value": "0 up / 6 dn",
-          "vote": -1
-        },
-        {
-          "label": "RSI (14)",
-          "value": "60.5",
-          "vote": -1
-        },
-        {
-          "label": "BB %B",
-          "value": "0.46",
-          "vote": 0
-        },
-        {
-          "label": "VIX IVR",
-          "value": "20th pctile",
-          "vote": 1
-        },
-        {
-          "label": "Put/Call Ratio",
-          "value": "2.10",
-          "vote": -1
-        },
-        {
-          "label": "Gap ATR",
-          "value": "-0.22x ATR (small)",
-          "vote": 0
-        }
-      ],
-      "chain": [
-        {
-          "strike": 170.0,
-          "lastPrice": 0.47,
-          "bid": 0.27,
-          "ask": 0.58,
-          "volume": 486,
-          "openInterest": 458,
-          "iv": 22.9
-        },
-        {
-          "strike": 167.5,
-          "lastPrice": 0.05,
-          "bid": 0.01,
-          "ask": 0.07,
-          "volume": 305,
-          "openInterest": 42,
-          "iv": 23.6
-        }
-      ],
-      "recommended": {
-        "strike": 170.0,
-        "direction": "PUT",
-        "limit": 0.42,
-        "cost_per_contract": 42.0,
-        "stop": 0.21,
-        "target_50": 0.63,
-        "target_100": 0.84
-      }
-    },
-    {
-      "ticker": "SMCI",
-      "direction": "PUT",
-      "conviction": 6.2,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "price": 25.36,
-      "premkt": -1.07,
-      "intraday": -1.65,
-      "exp_date": "2026-12-31",
-      "signals": [
-        {
-          "label": "S&P Futures",
-          "value": "+0.00%",
-          "vote": 0
-        },
-        {
-          "label": "Intraday Move",
-          "value": "-1.65%",
-          "vote": -1
-        },
-        {
-          "label": "VIX Direction",
-          "value": "+1.82",
-          "vote": -1
-        },
-        {
-          "label": "10Y Yield",
-          "value": "+2.97%",
-          "vote": -1
-        },
-        {
-          "label": "DXY",
-          "value": "+0.39%",
-          "vote": -1
-        },
-        {
-          "label": "News Sentiment",
-          "value": "NEUTRAL",
-          "vote": 0
-        },
-        {
-          "label": "Sector Pulse",
-          "value": "0 up / 6 dn",
-          "vote": -1
-        },
-        {
-          "label": "RSI (14)",
-          "value": "63.5",
-          "vote": -1
-        },
-        {
-          "label": "BB %B",
-          "value": "0.59",
-          "vote": 0
-        },
-        {
-          "label": "VIX IVR",
-          "value": "20th pctile",
-          "vote": 1
-        },
-        {
-          "label": "Put/Call Ratio",
-          "value": "2.10",
-          "vote": -1
-        },
-        {
-          "label": "Gap ATR",
-          "value": "-0.21x ATR (small)",
-          "vote": 0
-        }
-      ],
-      "chain": [
-        {
-          "strike": 25.0,
-          "lastPrice": 0.02,
-          "bid": 0.02,
-          "ask": 0.03,
-          "volume": 1297,
-          "openInterest": 2145,
-          "iv": 27.7
-        }
-      ],
-      "recommended": {
-        "strike": 25.0,
-        "direction": "PUT",
-        "limit": 0.03,
-        "cost_per_contract": 3.0,
-        "stop": 0.01,
-        "target_50": 0.04,
-        "target_100": 0.06
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "direction": "PUT",
-      "conviction": 5.9,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "price": 134.13,
-      "premkt": -0.89,
-      "intraday": -0.98,
-      "exp_date": "2026-12-31",
-      "signals": [
-        {
-          "label": "S&P Futures",
-          "value": "+0.00%",
-          "vote": 0
-        },
-        {
-          "label": "Intraday Move",
-          "value": "-0.98%",
-          "vote": -1
-        },
-        {
-          "label": "VIX Direction",
-          "value": "+1.82",
-          "vote": -1
-        },
-        {
-          "label": "10Y Yield",
-          "value": "+2.97%",
-          "vote": -1
-        },
-        {
-          "label": "DXY",
-          "value": "+0.39%",
-          "vote": -1
-        },
-        {
-          "label": "News Sentiment",
-          "value": "NEUTRAL",
-          "vote": 0
-        },
-        {
-          "label": "Sector Pulse",
-          "value": "0 up / 6 dn",
-          "vote": -1
-        },
-        {
-          "label": "RSI (14)",
-          "value": "58.0",
-          "vote": 0
-        },
-        {
-          "label": "BB %B",
-          "value": "0.48",
-          "vote": 0
-        },
-        {
-          "label": "VIX IVR",
-          "value": "20th pctile",
-          "vote": 1
-        },
-        {
-          "label": "Put/Call Ratio",
-          "value": "2.10",
-          "vote": -1
-        },
-        {
-          "label": "Gap ATR",
-          "value": "-0.19x ATR (small)",
-          "vote": 0
-        }
-      ],
-      "chain": [
-        {
-          "strike": 134.0,
-          "lastPrice": 0.25,
-          "bid": 0.24,
-          "ask": 0.25,
-          "volume": 166282,
-          "openInterest": 8501,
-          "iv": 11.4
-        },
-        {
-          "strike": 133.0,
-          "lastPrice": 0.07,
-          "bid": 0.06,
-          "ask": 0.07,
-          "volume": 79851,
-          "openInterest": 7663,
-          "iv": 14.8
-        },
-        {
-          "strike": 132.0,
-          "lastPrice": 0.03,
-          "bid": 0.03,
-          "ask": 0.04,
-          "volume": 39445,
-          "openInterest": 7707,
-          "iv": 20.3
-        },
-        {
-          "strike": 131.0,
-          "lastPrice": 0.02,
-          "bid": 0.02,
-          "ask": 0.03,
-          "volume": 6097,
-          "openInterest": 4262,
-          "iv": 26.2
-        }
-      ],
-      "recommended": {
-        "strike": 134.0,
-        "direction": "PUT",
-        "limit": 0.24,
-        "cost_per_contract": 24.0,
-        "stop": 0.12,
-        "target_50": 0.36,
-        "target_100": 0.48
-      }
-    },
-    {
-      "ticker": "MU",
-      "direction": "PUT",
-      "conviction": 5.9,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "price": 679.08,
-      "premkt": -1.81,
-      "intraday": -0.95,
-      "exp_date": "2026-12-31",
-      "signals": [
-        {
-          "label": "S&P Futures",
-          "value": "+0.00%",
-          "vote": 0
-        },
-        {
-          "label": "Intraday Move",
-          "value": "-0.95%",
-          "vote": -1
-        },
-        {
-          "label": "VIX Direction",
-          "value": "+1.82",
-          "vote": -1
-        },
-        {
-          "label": "10Y Yield",
-          "value": "+2.97%",
-          "vote": -1
-        },
-        {
-          "label": "DXY",
-          "value": "+0.39%",
-          "vote": -1
-        },
-        {
-          "label": "News Sentiment",
-          "value": "NEUTRAL",
-          "vote": 0
-        },
-        {
-          "label": "Sector Pulse",
-          "value": "0 up / 6 dn",
-          "vote": -1
-        },
-        {
-          "label": "RSI (14)",
-          "value": "45.8",
-          "vote": 0
-        },
-        {
-          "label": "BB %B",
-          "value": "0.16",
-          "vote": 1
-        },
-        {
-          "label": "VIX IVR",
-          "value": "20th pctile",
-          "vote": 1
-        },
-        {
-          "label": "Put/Call Ratio",
-          "value": "2.10",
-          "vote": -1
-        },
-        {
-          "label": "Gap ATR",
-          "value": "-0.25x ATR",
-          "vote": -1
-        },
-        {
-          "label": "Trend Regime",
-          "value": "Bearish",
-          "vote": -1
-        }
-      ],
-      "chain": [
-        {
-          "strike": 680.0,
-          "lastPrice": 2.59,
-          "bid": 2.64,
-          "ask": 2.79,
-          "volume": 53176,
-          "openInterest": 2124,
-          "iv": 16.3
-        },
-        {
-          "strike": 677.5,
-          "lastPrice": 1.55,
-          "bid": 1.47,
-          "ask": 1.56,
-          "volume": 17993,
-          "openInterest": 202,
-          "iv": 16.0
-        },
-        {
-          "strike": 675.0,
-          "lastPrice": 0.99,
-          "bid": 0.96,
-          "ask": 1.02,
-          "volume": 23638,
-          "openInterest": 1567,
-          "iv": 18.1
-        },
-        {
-          "strike": 672.5,
-          "lastPrice": 0.5,
-          "bid": 0.46,
-          "ask": 0.52,
-          "volume": 7279,
-          "openInterest": 439,
-          "iv": 18.3
-        }
-      ],
-      "recommended": {
-        "strike": 680.0,
-        "direction": "PUT",
-        "limit": 2.71,
-        "cost_per_contract": 271.0,
-        "stop": 1.35,
-        "target_50": 4.06,
-        "target_100": 5.42
-      }
-    },
-    {
-      "ticker": "NFLX",
-      "direction": "PUT",
-      "conviction": 5.9,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "price": 61.81,
-      "premkt": -0.33,
-      "intraday": -0.43,
-      "exp_date": "2026-12-31",
-      "signals": [
-        {
-          "label": "S&P Futures",
-          "value": "+0.00%",
-          "vote": 0
-        },
-        {
-          "label": "Intraday Move",
-          "value": "-0.43%",
-          "vote": -1
-        },
-        {
-          "label": "VIX Direction",
-          "value": "+1.82",
-          "vote": -1
-        },
-        {
-          "label": "10Y Yield",
-          "value": "+2.97%",
-          "vote": -1
-        },
-        {
-          "label": "DXY",
-          "value": "+0.39%",
-          "vote": -1
-        },
-        {
-          "label": "News Sentiment",
-          "value": "NEUTRAL",
-          "vote": 0
-        },
-        {
-          "label": "Sector Pulse",
-          "value": "0 up / 6 dn",
-          "vote": -1
-        },
-        {
-          "label": "RSI (14)",
-          "value": "55.7",
-          "vote": 0
-        },
-        {
-          "label": "BB %B",
-          "value": "0.56",
-          "vote": 0
-        },
-        {
-          "label": "VIX IVR",
-          "value": "20th pctile",
-          "vote": 1
-        },
-        {
-          "label": "Put/Call Ratio",
-          "value": "2.10",
-          "vote": -1
-        },
-        {
-          "label": "Gap ATR",
-          "value": "-0.11x ATR (small)",
-          "vote": 0
-        }
-      ],
-      "chain": [
-        {
-          "strike": 61.0,
-          "lastPrice": 0.02,
-          "bid": 0.01,
-          "ask": 0.02,
-          "volume": 8628,
-          "openInterest": 2051,
-          "iv": 17.6
-        },
-        {
-          "strike": 60.0,
-          "lastPrice": 0.01,
-          "bid": 0.0,
-          "ask": 0.01,
-          "volume": 98,
-          "openInterest": 1624,
-          "iv": 29.7
-        }
-      ],
-      "recommended": {
-        "strike": 61.0,
-        "direction": "PUT",
-        "limit": 0.01,
-        "cost_per_contract": 1.0,
-        "stop": 0.01,
-        "target_50": 0.01,
-        "target_100": 0.02
-      }
-    }
+  "catalysts": [
+    "Non-Farm Payrolls (Jobs Report)"
   ],
+  "go_signals": [],
+  "watch_signals": [],
   "all_results": [
     {
       "ticker": "NVDA",
-      "direction": "PUT",
-      "conviction": 5.9,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "TSLA",
-      "direction": "PUT",
-      "conviction": 6.2,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "META",
-      "direction": "PUT",
-      "conviction": 4.6,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "AMZN",
-      "direction": "PUT",
-      "conviction": 4.6,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "MU",
-      "direction": "PUT",
-      "conviction": 5.9,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "NFLX",
-      "direction": "PUT",
-      "conviction": 5.9,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "MSTR",
-      "direction": "PUT",
-      "conviction": 4.8,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "HOOD",
-      "direction": "PUT",
-      "conviction": 5.2,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "QQQ",
-      "direction": "PUT",
-      "conviction": 6.2,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "PLTR",
-      "direction": "PUT",
-      "conviction": 4.6,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "CRWD",
-      "direction": "PUT",
-      "conviction": 4.6,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "ARM",
-      "direction": "PUT",
-      "conviction": 6.2,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "COIN",
-      "direction": "PUT",
-      "conviction": 4.6,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "SMCI",
-      "direction": "PUT",
-      "conviction": 6.2,
-      "tier": "WATCH",
-      "go_nogo": "WATCH \u26a0\ufe0f YIELD VETO",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     },
     {
       "ticker": "UVXY",
-      "direction": "PUT",
-      "conviction": 4.2,
-      "tier": "NO",
-      "go_nogo": "NO TRADE \u26a0\ufe0f GATE FAIL",
-      "has_0dte": true
+      "direction": "\u2014",
+      "conviction": 0,
+      "tier": "\u2014",
+      "go_nogo": "\u2014",
+      "has_0dte": false
     }
   ]
 }
