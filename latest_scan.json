@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:16:16-06:00",
+  "generated_at": "2027-01-01T12:56:40-06:00",
   "go_count": 0,
   "watch_count": 0,
   "market": {
@@ -21,8 +21,8 @@
       "pct": 0.41
     },
     "Bitcoin": {
-      "price": 49005.76,
-      "pct": -0.64
+      "price": 48990.95,
+      "pct": -0.67
     }
   },
   "sectors": {
